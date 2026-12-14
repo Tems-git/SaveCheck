@@ -1,5 +1,5 @@
 window.SAVECHECK_DEMO = {
-  "generated_for": "2026-12-12",
+  "generated_for": "2026-12-13",
   "base_currency": "BGN",
   "products": [
     {
@@ -17,7 +17,7 @@ window.SAVECHECK_DEMO = {
       "max_90": 1.73,
       "min_30_prior": 1.23,
       "lowest_day": "2026-11-19",
-      "highest_day": "2026-12-09",
+      "highest_day": "2026-12-10",
       "series": [
         {
           "day": "2026-09-18",
@@ -353,7 +353,7 @@ window.SAVECHECK_DEMO = {
         },
         {
           "day": "2026-12-10",
-          "price": 1.29
+          "price": 1.73
         },
         {
           "day": "2026-12-11",
@@ -361,6 +361,10 @@ window.SAVECHECK_DEMO = {
         },
         {
           "day": "2026-12-12",
+          "price": 1.29
+        },
+        {
+          "day": "2026-12-13",
           "price": 1.29
         }
       ],
@@ -389,29 +393,9 @@ window.SAVECHECK_DEMO = {
           "min_90": 1.35,
           "max_90": 1.35,
           "min_30_prior": 1.35,
-          "lowest_day": "2026-12-12",
-          "highest_day": "2026-12-12",
+          "lowest_day": "2026-12-13",
+          "highest_day": "2026-12-13",
           "series": [
-            {
-              "day": "2026-09-13",
-              "price": 1.35
-            },
-            {
-              "day": "2026-09-14",
-              "price": 1.35
-            },
-            {
-              "day": "2026-09-15",
-              "price": 1.35
-            },
-            {
-              "day": "2026-09-16",
-              "price": 1.35
-            },
-            {
-              "day": "2026-09-17",
-              "price": 1.35
-            },
             {
               "day": "2026-09-18",
               "price": 1.35
@@ -754,6 +738,10 @@ window.SAVECHECK_DEMO = {
             },
             {
               "day": "2026-12-12",
+              "price": 1.35
+            },
+            {
+              "day": "2026-12-13",
               "price": 1.35
             }
           ],
@@ -770,7 +758,7 @@ window.SAVECHECK_DEMO = {
           "max_90": 1.35,
           "min_30_prior": 1.02,
           "lowest_day": "2026-12-06",
-          "highest_day": "2026-12-12",
+          "highest_day": "2026-12-13",
           "series": [
             {
               "day": "2026-09-19",
@@ -1110,6 +1098,10 @@ window.SAVECHECK_DEMO = {
             },
             {
               "day": "2026-12-12",
+              "price": 1.35
+            },
+            {
+              "day": "2026-12-13",
               "price": 1.35
             }
           ],
@@ -1126,7 +1118,7 @@ window.SAVECHECK_DEMO = {
           "max_90": 1.73,
           "min_30_prior": 1.23,
           "lowest_day": "2026-11-19",
-          "highest_day": "2026-12-09",
+          "highest_day": "2026-12-10",
           "series": [
             {
               "day": "2026-09-18",
@@ -1462,7 +1454,7 @@ window.SAVECHECK_DEMO = {
             },
             {
               "day": "2026-12-10",
-              "price": 1.29
+              "price": 1.73
             },
             {
               "day": "2026-12-11",
@@ -1470,6 +1462,10 @@ window.SAVECHECK_DEMO = {
             },
             {
               "day": "2026-12-12",
+              "price": 1.29
+            },
+            {
+              "day": "2026-12-13",
               "price": 1.29
             }
           ],
@@ -1485,29 +1481,9 @@ window.SAVECHECK_DEMO = {
           "min_90": 1.39,
           "max_90": 1.56,
           "min_30_prior": 1.39,
-          "lowest_day": "2026-12-12",
-          "highest_day": "2026-12-09",
+          "lowest_day": "2026-12-13",
+          "highest_day": "2026-12-10",
           "series": [
-            {
-              "day": "2026-09-13",
-              "price": 1.39
-            },
-            {
-              "day": "2026-09-14",
-              "price": 1.39
-            },
-            {
-              "day": "2026-09-15",
-              "price": 1.39
-            },
-            {
-              "day": "2026-09-16",
-              "price": 1.39
-            },
-            {
-              "day": "2026-09-17",
-              "price": 1.39
-            },
             {
               "day": "2026-09-18",
               "price": 1.56
@@ -1842,7 +1818,7 @@ window.SAVECHECK_DEMO = {
             },
             {
               "day": "2026-12-10",
-              "price": 1.39
+              "price": 1.56
             },
             {
               "day": "2026-12-11",
@@ -1850,6 +1826,10 @@ window.SAVECHECK_DEMO = {
             },
             {
               "day": "2026-12-12",
+              "price": 1.39
+            },
+            {
+              "day": "2026-12-13",
               "price": 1.39
             }
           ],
@@ -1872,7 +1852,7 @@ window.SAVECHECK_DEMO = {
       "max_90": 1.42,
       "min_30_prior": 1.42,
       "lowest_day": "2026-11-05",
-      "highest_day": "2026-12-12",
+      "highest_day": "2026-12-13",
       "series": [
         {
           "day": "2026-09-19",
@@ -2213,6 +2193,10 @@ window.SAVECHECK_DEMO = {
         {
           "day": "2026-12-12",
           "price": 1.42
+        },
+        {
+          "day": "2026-12-13",
+          "price": 1.42
         }
       ],
       "offers": [
@@ -2241,28 +2225,8 @@ window.SAVECHECK_DEMO = {
           "max_90": 1.68,
           "min_30_prior": 1.42,
           "lowest_day": "2026-10-29",
-          "highest_day": "2026-12-12",
+          "highest_day": "2026-12-13",
           "series": [
-            {
-              "day": "2026-09-13",
-              "price": 1.42
-            },
-            {
-              "day": "2026-09-14",
-              "price": 1.42
-            },
-            {
-              "day": "2026-09-15",
-              "price": 1.42
-            },
-            {
-              "day": "2026-09-16",
-              "price": 1.42
-            },
-            {
-              "day": "2026-09-17",
-              "price": 1.42
-            },
             {
               "day": "2026-09-18",
               "price": 1.42
@@ -2606,6 +2570,10 @@ window.SAVECHECK_DEMO = {
             {
               "day": "2026-12-12",
               "price": 1.68
+            },
+            {
+              "day": "2026-12-13",
+              "price": 1.68
             }
           ],
           "current_unit_price": 1.68
@@ -2621,7 +2589,7 @@ window.SAVECHECK_DEMO = {
           "max_90": 1.42,
           "min_30_prior": 1.42,
           "lowest_day": "2026-11-05",
-          "highest_day": "2026-12-12",
+          "highest_day": "2026-12-13",
           "series": [
             {
               "day": "2026-09-19",
@@ -2961,6 +2929,10 @@ window.SAVECHECK_DEMO = {
             },
             {
               "day": "2026-12-12",
+              "price": 1.42
+            },
+            {
+              "day": "2026-12-13",
               "price": 1.42
             }
           ],
@@ -2992,28 +2964,8 @@ window.SAVECHECK_DEMO = {
           "max_90": 2.04,
           "min_30_prior": 1.69,
           "lowest_day": "2026-10-01",
-          "highest_day": "2026-12-12",
+          "highest_day": "2026-12-13",
           "series": [
-            {
-              "day": "2026-09-13",
-              "price": 2.04
-            },
-            {
-              "day": "2026-09-14",
-              "price": 2.04
-            },
-            {
-              "day": "2026-09-15",
-              "price": 2.04
-            },
-            {
-              "day": "2026-09-16",
-              "price": 2.04
-            },
-            {
-              "day": "2026-09-17",
-              "price": 2.04
-            },
             {
               "day": "2026-09-18",
               "price": 2.04
@@ -3357,6 +3309,10 @@ window.SAVECHECK_DEMO = {
             {
               "day": "2026-12-12",
               "price": 2.04
+            },
+            {
+              "day": "2026-12-13",
+              "price": 2.04
             }
           ],
           "current_unit_price": 2.04
@@ -3377,29 +3333,9 @@ window.SAVECHECK_DEMO = {
       "min_90": 2.92,
       "max_90": 4.25,
       "min_30_prior": 2.92,
-      "lowest_day": "2026-12-12",
-      "highest_day": "2026-12-09",
+      "lowest_day": "2026-12-13",
+      "highest_day": "2026-12-10",
       "series": [
-        {
-          "day": "2026-09-13",
-          "price": 3.57
-        },
-        {
-          "day": "2026-09-14",
-          "price": 3.57
-        },
-        {
-          "day": "2026-09-15",
-          "price": 3.57
-        },
-        {
-          "day": "2026-09-16",
-          "price": 3.57
-        },
-        {
-          "day": "2026-09-17",
-          "price": 3.57
-        },
         {
           "day": "2026-09-18",
           "price": 2.99
@@ -3734,7 +3670,7 @@ window.SAVECHECK_DEMO = {
         },
         {
           "day": "2026-12-10",
-          "price": 2.92
+          "price": 4.25
         },
         {
           "day": "2026-12-11",
@@ -3742,6 +3678,10 @@ window.SAVECHECK_DEMO = {
         },
         {
           "day": "2026-12-12",
+          "price": 2.92
+        },
+        {
+          "day": "2026-12-13",
           "price": 2.92
         }
       ],
@@ -3778,29 +3718,9 @@ window.SAVECHECK_DEMO = {
           "min_90": 5.55,
           "max_90": 6.13,
           "min_30_prior": 5.55,
-          "lowest_day": "2026-12-12",
+          "lowest_day": "2026-12-13",
           "highest_day": "2026-12-03",
           "series": [
-            {
-              "day": "2026-09-13",
-              "price": 6.13
-            },
-            {
-              "day": "2026-09-14",
-              "price": 6.13
-            },
-            {
-              "day": "2026-09-15",
-              "price": 6.13
-            },
-            {
-              "day": "2026-09-16",
-              "price": 6.13
-            },
-            {
-              "day": "2026-09-17",
-              "price": 6.13
-            },
             {
               "day": "2026-09-18",
               "price": 6.13
@@ -4143,6 +4063,10 @@ window.SAVECHECK_DEMO = {
             },
             {
               "day": "2026-12-12",
+              "price": 5.55
+            },
+            {
+              "day": "2026-12-13",
               "price": 5.55
             }
           ],
@@ -4491,7 +4415,7 @@ window.SAVECHECK_DEMO = {
             },
             {
               "day": "2026-12-10",
-              "price": 3.06
+              "price": 5.29
             },
             {
               "day": "2026-12-11",
@@ -4499,6 +4423,10 @@ window.SAVECHECK_DEMO = {
             },
             {
               "day": "2026-12-12",
+              "price": 3.06
+            },
+            {
+              "day": "2026-12-13",
               "price": 3.06
             }
           ],
@@ -4851,7 +4779,7 @@ window.SAVECHECK_DEMO = {
             },
             {
               "day": "2026-12-10",
-              "price": 3.59
+              "price": 3.69
             },
             {
               "day": "2026-12-11",
@@ -4859,6 +4787,10 @@ window.SAVECHECK_DEMO = {
             },
             {
               "day": "2026-12-12",
+              "price": 3.59
+            },
+            {
+              "day": "2026-12-13",
               "price": 3.59
             }
           ],
@@ -4874,29 +4806,9 @@ window.SAVECHECK_DEMO = {
           "min_90": 2.92,
           "max_90": 4.25,
           "min_30_prior": 2.92,
-          "lowest_day": "2026-12-12",
-          "highest_day": "2026-12-09",
+          "lowest_day": "2026-12-13",
+          "highest_day": "2026-12-10",
           "series": [
-            {
-              "day": "2026-09-13",
-              "price": 3.57
-            },
-            {
-              "day": "2026-09-14",
-              "price": 3.57
-            },
-            {
-              "day": "2026-09-15",
-              "price": 3.57
-            },
-            {
-              "day": "2026-09-16",
-              "price": 3.57
-            },
-            {
-              "day": "2026-09-17",
-              "price": 3.57
-            },
             {
               "day": "2026-09-18",
               "price": 2.99
@@ -5231,7 +5143,7 @@ window.SAVECHECK_DEMO = {
             },
             {
               "day": "2026-12-10",
-              "price": 2.92
+              "price": 4.25
             },
             {
               "day": "2026-12-11",
@@ -5239,6 +5151,10 @@ window.SAVECHECK_DEMO = {
             },
             {
               "day": "2026-12-12",
+              "price": 2.92
+            },
+            {
+              "day": "2026-12-13",
               "price": 2.92
             }
           ],
@@ -5258,26 +5174,6 @@ window.SAVECHECK_DEMO = {
           "highest_day": "2026-11-26",
           "series": [
             {
-              "day": "2026-09-13",
-              "price": 3.99
-            },
-            {
-              "day": "2026-09-14",
-              "price": 3.99
-            },
-            {
-              "day": "2026-09-15",
-              "price": 3.99
-            },
-            {
-              "day": "2026-09-16",
-              "price": 3.99
-            },
-            {
-              "day": "2026-09-17",
-              "price": 3.99
-            },
-            {
               "day": "2026-09-18",
               "price": 3.39
             },
@@ -5611,7 +5507,7 @@ window.SAVECHECK_DEMO = {
             },
             {
               "day": "2026-12-10",
-              "price": 3.59
+              "price": 3.69
             },
             {
               "day": "2026-12-11",
@@ -5619,6 +5515,10 @@ window.SAVECHECK_DEMO = {
             },
             {
               "day": "2026-12-12",
+              "price": 3.59
+            },
+            {
+              "day": "2026-12-13",
               "price": 3.59
             }
           ],
@@ -5986,6 +5886,10 @@ window.SAVECHECK_DEMO = {
         {
           "day": "2026-12-12",
           "price": 0.99
+        },
+        {
+          "day": "2026-12-13",
+          "price": 0.99
         }
       ],
       "offers": [
@@ -6014,28 +5918,8 @@ window.SAVECHECK_DEMO = {
           "max_90": 1.39,
           "min_30_prior": 1.39,
           "lowest_day": "2026-10-22",
-          "highest_day": "2026-12-12",
+          "highest_day": "2026-12-13",
           "series": [
-            {
-              "day": "2026-09-13",
-              "price": 1.39
-            },
-            {
-              "day": "2026-09-14",
-              "price": 1.39
-            },
-            {
-              "day": "2026-09-15",
-              "price": 1.39
-            },
-            {
-              "day": "2026-09-16",
-              "price": 1.39
-            },
-            {
-              "day": "2026-09-17",
-              "price": 1.39
-            },
             {
               "day": "2026-09-18",
               "price": 1.39
@@ -6378,6 +6262,10 @@ window.SAVECHECK_DEMO = {
             },
             {
               "day": "2026-12-12",
+              "price": 1.39
+            },
+            {
+              "day": "2026-12-13",
               "price": 1.39
             }
           ],
@@ -6734,6 +6622,10 @@ window.SAVECHECK_DEMO = {
             },
             {
               "day": "2026-12-12",
+              "price": 2.49
+            },
+            {
+              "day": "2026-12-13",
               "price": 2.49
             }
           ],
@@ -7095,6 +6987,10 @@ window.SAVECHECK_DEMO = {
             {
               "day": "2026-12-12",
               "price": 0.99
+            },
+            {
+              "day": "2026-12-13",
+              "price": 0.99
             }
           ],
           "current_unit_price": 3.96
@@ -7110,28 +7006,8 @@ window.SAVECHECK_DEMO = {
           "max_90": 1.88,
           "min_30_prior": 1.88,
           "lowest_day": "2026-11-12",
-          "highest_day": "2026-12-12",
+          "highest_day": "2026-12-13",
           "series": [
-            {
-              "day": "2026-09-13",
-              "price": 1.88
-            },
-            {
-              "day": "2026-09-14",
-              "price": 1.88
-            },
-            {
-              "day": "2026-09-15",
-              "price": 1.88
-            },
-            {
-              "day": "2026-09-16",
-              "price": 1.88
-            },
-            {
-              "day": "2026-09-17",
-              "price": 1.88
-            },
             {
               "day": "2026-09-18",
               "price": 1.88
@@ -7475,6 +7351,10 @@ window.SAVECHECK_DEMO = {
             {
               "day": "2026-12-12",
               "price": 1.88
+            },
+            {
+              "day": "2026-12-13",
+              "price": 1.88
             }
           ],
           "current_unit_price": 7.52
@@ -7495,7 +7375,7 @@ window.SAVECHECK_DEMO = {
       "min_90": 0.86,
       "max_90": 0.99,
       "min_30_prior": 0.86,
-      "lowest_day": "2026-12-12",
+      "lowest_day": "2026-12-13",
       "highest_day": "2026-09-26",
       "series": [
         {
@@ -7841,6 +7721,10 @@ window.SAVECHECK_DEMO = {
         {
           "day": "2026-12-12",
           "price": 0.86
+        },
+        {
+          "day": "2026-12-13",
+          "price": 0.86
         }
       ],
       "offers": [
@@ -7868,8 +7752,8 @@ window.SAVECHECK_DEMO = {
           "min_90": 0.95,
           "max_90": 0.95,
           "min_30_prior": 0.95,
-          "lowest_day": "2026-12-12",
-          "highest_day": "2026-12-12",
+          "lowest_day": "2026-12-13",
+          "highest_day": "2026-12-13",
           "series": [
             {
               "day": "2026-11-06",
@@ -8018,6 +7902,10 @@ window.SAVECHECK_DEMO = {
             {
               "day": "2026-12-12",
               "price": 0.95
+            },
+            {
+              "day": "2026-12-13",
+              "price": 0.95
             }
           ],
           "current_unit_price": 0.95
@@ -8032,7 +7920,7 @@ window.SAVECHECK_DEMO = {
           "min_90": 0.86,
           "max_90": 0.99,
           "min_30_prior": 0.86,
-          "lowest_day": "2026-12-12",
+          "lowest_day": "2026-12-13",
           "highest_day": "2026-09-26",
           "series": [
             {
@@ -8378,6 +8266,10 @@ window.SAVECHECK_DEMO = {
             {
               "day": "2026-12-12",
               "price": 0.86
+            },
+            {
+              "day": "2026-12-13",
+              "price": 0.86
             }
           ],
           "current_unit_price": 0.86
@@ -8393,28 +8285,8 @@ window.SAVECHECK_DEMO = {
           "max_90": 1.14,
           "min_30_prior": 0.89,
           "lowest_day": "2026-10-15",
-          "highest_day": "2026-12-12",
+          "highest_day": "2026-12-13",
           "series": [
-            {
-              "day": "2026-09-13",
-              "price": 0.69
-            },
-            {
-              "day": "2026-09-14",
-              "price": 0.69
-            },
-            {
-              "day": "2026-09-15",
-              "price": 0.69
-            },
-            {
-              "day": "2026-09-16",
-              "price": 0.69
-            },
-            {
-              "day": "2026-09-17",
-              "price": 0.69
-            },
             {
               "day": "2026-09-18",
               "price": 0.95
@@ -8757,6 +8629,10 @@ window.SAVECHECK_DEMO = {
             },
             {
               "day": "2026-12-12",
+              "price": 1.14
+            },
+            {
+              "day": "2026-12-13",
               "price": 1.14
             }
           ],
@@ -8773,28 +8649,8 @@ window.SAVECHECK_DEMO = {
           "max_90": 1.19,
           "min_30_prior": 0.79,
           "lowest_day": "2026-11-26",
-          "highest_day": "2026-12-12",
+          "highest_day": "2026-12-13",
           "series": [
-            {
-              "day": "2026-09-13",
-              "price": 1.02
-            },
-            {
-              "day": "2026-09-14",
-              "price": 1.02
-            },
-            {
-              "day": "2026-09-15",
-              "price": 1.02
-            },
-            {
-              "day": "2026-09-16",
-              "price": 1.02
-            },
-            {
-              "day": "2026-09-17",
-              "price": 1.02
-            },
             {
               "day": "2026-09-18",
               "price": 1.02
@@ -9129,7 +8985,7 @@ window.SAVECHECK_DEMO = {
             },
             {
               "day": "2026-12-10",
-              "price": 1.19
+              "price": 0.85
             },
             {
               "day": "2026-12-11",
@@ -9137,6 +8993,10 @@ window.SAVECHECK_DEMO = {
             },
             {
               "day": "2026-12-12",
+              "price": 1.19
+            },
+            {
+              "day": "2026-12-13",
               "price": 1.19
             }
           ],
@@ -9158,29 +9018,9 @@ window.SAVECHECK_DEMO = {
       "min_90": 0.57,
       "max_90": 0.57,
       "min_30_prior": 0.57,
-      "lowest_day": "2026-12-12",
-      "highest_day": "2026-12-12",
+      "lowest_day": "2026-12-13",
+      "highest_day": "2026-12-13",
       "series": [
-        {
-          "day": "2026-09-13",
-          "price": 0.57
-        },
-        {
-          "day": "2026-09-14",
-          "price": 0.57
-        },
-        {
-          "day": "2026-09-15",
-          "price": 0.57
-        },
-        {
-          "day": "2026-09-16",
-          "price": 0.57
-        },
-        {
-          "day": "2026-09-17",
-          "price": 0.57
-        },
         {
           "day": "2026-09-18",
           "price": 0.57
@@ -9523,6 +9363,10 @@ window.SAVECHECK_DEMO = {
         },
         {
           "day": "2026-12-12",
+          "price": 0.57
+        },
+        {
+          "day": "2026-12-13",
           "price": 0.57
         }
       ],
@@ -9897,6 +9741,10 @@ window.SAVECHECK_DEMO = {
             {
               "day": "2026-12-12",
               "price": 0.59
+            },
+            {
+              "day": "2026-12-13",
+              "price": 0.59
             }
           ],
           "current_unit_price": 0.59
@@ -10248,7 +10096,7 @@ window.SAVECHECK_DEMO = {
             },
             {
               "day": "2026-12-10",
-              "price": 0.75
+              "price": 0.82
             },
             {
               "day": "2026-12-11",
@@ -10256,6 +10104,10 @@ window.SAVECHECK_DEMO = {
             },
             {
               "day": "2026-12-12",
+              "price": 0.75
+            },
+            {
+              "day": "2026-12-13",
               "price": 0.75
             }
           ],
@@ -10271,29 +10123,9 @@ window.SAVECHECK_DEMO = {
           "min_90": 0.57,
           "max_90": 0.57,
           "min_30_prior": 0.57,
-          "lowest_day": "2026-12-12",
-          "highest_day": "2026-12-12",
+          "lowest_day": "2026-12-13",
+          "highest_day": "2026-12-13",
           "series": [
-            {
-              "day": "2026-09-13",
-              "price": 0.57
-            },
-            {
-              "day": "2026-09-14",
-              "price": 0.57
-            },
-            {
-              "day": "2026-09-15",
-              "price": 0.57
-            },
-            {
-              "day": "2026-09-16",
-              "price": 0.57
-            },
-            {
-              "day": "2026-09-17",
-              "price": 0.57
-            },
             {
               "day": "2026-09-18",
               "price": 0.57
@@ -10636,6 +10468,10 @@ window.SAVECHECK_DEMO = {
             },
             {
               "day": "2026-12-12",
+              "price": 0.57
+            },
+            {
+              "day": "2026-12-13",
               "price": 0.57
             }
           ],
@@ -10652,28 +10488,8 @@ window.SAVECHECK_DEMO = {
           "max_90": 0.97,
           "min_30_prior": 0.69,
           "lowest_day": "2026-11-19",
-          "highest_day": "2026-12-12",
+          "highest_day": "2026-12-13",
           "series": [
-            {
-              "day": "2026-09-13",
-              "price": 0.97
-            },
-            {
-              "day": "2026-09-14",
-              "price": 0.97
-            },
-            {
-              "day": "2026-09-15",
-              "price": 0.97
-            },
-            {
-              "day": "2026-09-16",
-              "price": 0.97
-            },
-            {
-              "day": "2026-09-17",
-              "price": 0.97
-            },
             {
               "day": "2026-09-18",
               "price": 0.97
@@ -11016,6 +10832,10 @@ window.SAVECHECK_DEMO = {
             },
             {
               "day": "2026-12-12",
+              "price": 0.97
+            },
+            {
+              "day": "2026-12-13",
               "price": 0.97
             }
           ],
@@ -11036,30 +10856,10 @@ window.SAVECHECK_DEMO = {
       "median_90": 1.38,
       "min_90": 0.99,
       "max_90": 1.38,
-      "min_30_prior": 1.38,
-      "lowest_day": "2026-12-12",
+      "min_30_prior": 0.99,
+      "lowest_day": "2026-12-13",
       "highest_day": "2026-12-11",
       "series": [
-        {
-          "day": "2026-09-13",
-          "price": 1.38
-        },
-        {
-          "day": "2026-09-14",
-          "price": 1.38
-        },
-        {
-          "day": "2026-09-15",
-          "price": 1.38
-        },
-        {
-          "day": "2026-09-16",
-          "price": 1.38
-        },
-        {
-          "day": "2026-09-17",
-          "price": 1.38
-        },
         {
           "day": "2026-09-18",
           "price": 1.38
@@ -11403,6 +11203,10 @@ window.SAVECHECK_DEMO = {
         {
           "day": "2026-12-12",
           "price": 0.99
+        },
+        {
+          "day": "2026-12-13",
+          "price": 0.99
         }
       ],
       "offers": [
@@ -11433,30 +11237,10 @@ window.SAVECHECK_DEMO = {
           "median_90": 1.38,
           "min_90": 0.99,
           "max_90": 1.38,
-          "min_30_prior": 1.38,
-          "lowest_day": "2026-12-12",
+          "min_30_prior": 0.99,
+          "lowest_day": "2026-12-13",
           "highest_day": "2026-12-11",
           "series": [
-            {
-              "day": "2026-09-13",
-              "price": 1.38
-            },
-            {
-              "day": "2026-09-14",
-              "price": 1.38
-            },
-            {
-              "day": "2026-09-15",
-              "price": 1.38
-            },
-            {
-              "day": "2026-09-16",
-              "price": 1.38
-            },
-            {
-              "day": "2026-09-17",
-              "price": 1.38
-            },
             {
               "day": "2026-09-18",
               "price": 1.38
@@ -11800,6 +11584,10 @@ window.SAVECHECK_DEMO = {
             {
               "day": "2026-12-12",
               "price": 0.99
+            },
+            {
+              "day": "2026-12-13",
+              "price": 0.99
             }
           ],
           "current_unit_price": 0.99
@@ -11814,7 +11602,7 @@ window.SAVECHECK_DEMO = {
           "min_90": 0.99,
           "max_90": 1.59,
           "min_30_prior": 0.99,
-          "lowest_day": "2026-12-12",
+          "lowest_day": "2026-12-13",
           "highest_day": "2026-10-09",
           "series": [
             {
@@ -12156,6 +11944,10 @@ window.SAVECHECK_DEMO = {
             {
               "day": "2026-12-12",
               "price": 0.99
+            },
+            {
+              "day": "2026-12-13",
+              "price": 0.99
             }
           ],
           "current_unit_price": 0.99
@@ -12182,32 +11974,12 @@ window.SAVECHECK_DEMO = {
           "discount_pct": 0,
           "current_price": 1.8,
           "median_90": 1.8,
-          "min_90": 1.07,
+          "min_90": 1.8,
           "max_90": 1.8,
           "min_30_prior": 1.8,
-          "lowest_day": "2026-09-17",
-          "highest_day": "2026-12-12",
+          "lowest_day": "2026-12-13",
+          "highest_day": "2026-12-13",
           "series": [
-            {
-              "day": "2026-09-13",
-              "price": 1.07
-            },
-            {
-              "day": "2026-09-14",
-              "price": 1.07
-            },
-            {
-              "day": "2026-09-15",
-              "price": 1.07
-            },
-            {
-              "day": "2026-09-16",
-              "price": 1.07
-            },
-            {
-              "day": "2026-09-17",
-              "price": 1.07
-            },
             {
               "day": "2026-09-18",
               "price": 1.8
@@ -12550,6 +12322,10 @@ window.SAVECHECK_DEMO = {
             },
             {
               "day": "2026-12-12",
+              "price": 1.8
+            },
+            {
+              "day": "2026-12-13",
               "price": 1.8
             }
           ],
@@ -12565,29 +12341,9 @@ window.SAVECHECK_DEMO = {
           "min_90": 1.79,
           "max_90": 2.28,
           "min_30_prior": 1.79,
-          "lowest_day": "2026-12-12",
-          "highest_day": "2026-12-09",
+          "lowest_day": "2026-12-13",
+          "highest_day": "2026-12-10",
           "series": [
-            {
-              "day": "2026-09-13",
-              "price": 2.04
-            },
-            {
-              "day": "2026-09-14",
-              "price": 2.04
-            },
-            {
-              "day": "2026-09-15",
-              "price": 2.04
-            },
-            {
-              "day": "2026-09-16",
-              "price": 2.04
-            },
-            {
-              "day": "2026-09-17",
-              "price": 2.04
-            },
             {
               "day": "2026-09-18",
               "price": 2.28
@@ -12922,7 +12678,7 @@ window.SAVECHECK_DEMO = {
             },
             {
               "day": "2026-12-10",
-              "price": 1.79
+              "price": 2.28
             },
             {
               "day": "2026-12-11",
@@ -12930,6 +12686,10 @@ window.SAVECHECK_DEMO = {
             },
             {
               "day": "2026-12-12",
+              "price": 1.79
+            },
+            {
+              "day": "2026-12-13",
               "price": 1.79
             }
           ],
@@ -12980,28 +12740,8 @@ window.SAVECHECK_DEMO = {
           "max_90": 2.95,
           "min_30_prior": 2.35,
           "lowest_day": "2026-11-26",
-          "highest_day": "2026-12-12",
+          "highest_day": "2026-12-13",
           "series": [
-            {
-              "day": "2026-09-13",
-              "price": 2.95
-            },
-            {
-              "day": "2026-09-14",
-              "price": 2.95
-            },
-            {
-              "day": "2026-09-15",
-              "price": 2.95
-            },
-            {
-              "day": "2026-09-16",
-              "price": 2.95
-            },
-            {
-              "day": "2026-09-17",
-              "price": 2.95
-            },
             {
               "day": "2026-09-18",
               "price": 2.95
@@ -13345,6 +13085,10 @@ window.SAVECHECK_DEMO = {
             {
               "day": "2026-12-12",
               "price": 2.95
+            },
+            {
+              "day": "2026-12-13",
+              "price": 2.95
             }
           ],
           "current_unit_price": 0.295
@@ -13360,7 +13104,7 @@ window.SAVECHECK_DEMO = {
           "max_90": 2.29,
           "min_30_prior": 2.29,
           "lowest_day": "2026-11-27",
-          "highest_day": "2026-12-12",
+          "highest_day": "2026-12-13",
           "series": [
             {
               "day": "2026-09-19",
@@ -13700,6 +13444,10 @@ window.SAVECHECK_DEMO = {
             },
             {
               "day": "2026-12-12",
+              "price": 2.29
+            },
+            {
+              "day": "2026-12-13",
               "price": 2.29
             }
           ],
@@ -13730,29 +13478,9 @@ window.SAVECHECK_DEMO = {
           "min_90": 2.49,
           "max_90": 3.24,
           "min_30_prior": 2.49,
-          "lowest_day": "2026-12-12",
+          "lowest_day": "2026-12-13",
           "highest_day": "2026-12-03",
           "series": [
-            {
-              "day": "2026-09-13",
-              "price": 3.24
-            },
-            {
-              "day": "2026-09-14",
-              "price": 3.24
-            },
-            {
-              "day": "2026-09-15",
-              "price": 3.24
-            },
-            {
-              "day": "2026-09-16",
-              "price": 3.24
-            },
-            {
-              "day": "2026-09-17",
-              "price": 3.24
-            },
             {
               "day": "2026-09-18",
               "price": 2.49
@@ -14096,6 +13824,10 @@ window.SAVECHECK_DEMO = {
             {
               "day": "2026-12-12",
               "price": 2.49
+            },
+            {
+              "day": "2026-12-13",
+              "price": 2.49
             }
           ],
           "current_unit_price": 0.249
@@ -14116,29 +13848,9 @@ window.SAVECHECK_DEMO = {
       "min_90": 2.29,
       "max_90": 3.06,
       "min_30_prior": 2.29,
-      "lowest_day": "2026-12-12",
+      "lowest_day": "2026-12-13",
       "highest_day": "2026-09-24",
       "series": [
-        {
-          "day": "2026-09-13",
-          "price": 3.06
-        },
-        {
-          "day": "2026-09-14",
-          "price": 3.06
-        },
-        {
-          "day": "2026-09-15",
-          "price": 3.06
-        },
-        {
-          "day": "2026-09-16",
-          "price": 3.06
-        },
-        {
-          "day": "2026-09-17",
-          "price": 3.06
-        },
         {
           "day": "2026-09-18",
           "price": 3.06
@@ -14481,6 +14193,10 @@ window.SAVECHECK_DEMO = {
         },
         {
           "day": "2026-12-12",
+          "price": 2.29
+        },
+        {
+          "day": "2026-12-13",
           "price": 2.29
         }
       ],
@@ -14509,29 +14225,9 @@ window.SAVECHECK_DEMO = {
           "min_90": 2.29,
           "max_90": 3.06,
           "min_30_prior": 2.29,
-          "lowest_day": "2026-12-12",
+          "lowest_day": "2026-12-13",
           "highest_day": "2026-09-24",
           "series": [
-            {
-              "day": "2026-09-13",
-              "price": 3.06
-            },
-            {
-              "day": "2026-09-14",
-              "price": 3.06
-            },
-            {
-              "day": "2026-09-15",
-              "price": 3.06
-            },
-            {
-              "day": "2026-09-16",
-              "price": 3.06
-            },
-            {
-              "day": "2026-09-17",
-              "price": 3.06
-            },
             {
               "day": "2026-09-18",
               "price": 3.06
@@ -14874,6 +14570,10 @@ window.SAVECHECK_DEMO = {
             },
             {
               "day": "2026-12-12",
+              "price": 2.29
+            },
+            {
+              "day": "2026-12-13",
               "price": 2.29
             }
           ],
@@ -14890,7 +14590,7 @@ window.SAVECHECK_DEMO = {
           "max_90": 3.99,
           "min_30_prior": 0.8,
           "lowest_day": "2026-12-06",
-          "highest_day": "2026-12-12",
+          "highest_day": "2026-12-13",
           "series": [
             {
               "day": "2026-09-19",
@@ -15231,6 +14931,10 @@ window.SAVECHECK_DEMO = {
             {
               "day": "2026-12-12",
               "price": 3.99
+            },
+            {
+              "day": "2026-12-13",
+              "price": 3.99
             }
           ],
           "current_unit_price": 15.96
@@ -15245,7 +14949,7 @@ window.SAVECHECK_DEMO = {
           "min_90": 2.69,
           "max_90": 4.09,
           "min_30_prior": 2.69,
-          "lowest_day": "2026-12-09",
+          "lowest_day": "2026-12-10",
           "highest_day": "2026-09-24",
           "series": [
             {
@@ -15582,7 +15286,7 @@ window.SAVECHECK_DEMO = {
             },
             {
               "day": "2026-12-10",
-              "price": 2.99
+              "price": 2.69
             },
             {
               "day": "2026-12-11",
@@ -15590,6 +15294,10 @@ window.SAVECHECK_DEMO = {
             },
             {
               "day": "2026-12-12",
+              "price": 2.99
+            },
+            {
+              "day": "2026-12-13",
               "price": 2.99
             }
           ],
@@ -15609,31 +15317,11 @@ window.SAVECHECK_DEMO = {
       "current_unit_price": 0.8286,
       "median_90": 0.58,
       "min_90": 0.49,
-      "max_90": 0.76,
+      "max_90": 0.75,
       "min_30_prior": 0.49,
       "lowest_day": "2026-11-26",
-      "highest_day": "2026-09-17",
+      "highest_day": "2026-12-04",
       "series": [
-        {
-          "day": "2026-09-13",
-          "price": 0.76
-        },
-        {
-          "day": "2026-09-14",
-          "price": 0.76
-        },
-        {
-          "day": "2026-09-15",
-          "price": 0.76
-        },
-        {
-          "day": "2026-09-16",
-          "price": 0.76
-        },
-        {
-          "day": "2026-09-17",
-          "price": 0.76
-        },
         {
           "day": "2026-09-18",
           "price": 0.49
@@ -15976,6 +15664,10 @@ window.SAVECHECK_DEMO = {
         },
         {
           "day": "2026-12-12",
+          "price": 0.58
+        },
+        {
+          "day": "2026-12-13",
           "price": 0.58
         }
       ],
@@ -16010,31 +15702,11 @@ window.SAVECHECK_DEMO = {
           "current_price": 0.58,
           "median_90": 0.58,
           "min_90": 0.49,
-          "max_90": 0.76,
+          "max_90": 0.75,
           "min_30_prior": 0.49,
           "lowest_day": "2026-11-26",
-          "highest_day": "2026-09-17",
+          "highest_day": "2026-12-04",
           "series": [
-            {
-              "day": "2026-09-13",
-              "price": 0.76
-            },
-            {
-              "day": "2026-09-14",
-              "price": 0.76
-            },
-            {
-              "day": "2026-09-15",
-              "price": 0.76
-            },
-            {
-              "day": "2026-09-16",
-              "price": 0.76
-            },
-            {
-              "day": "2026-09-17",
-              "price": 0.76
-            },
             {
               "day": "2026-09-18",
               "price": 0.49
@@ -16377,6 +16049,10 @@ window.SAVECHECK_DEMO = {
             },
             {
               "day": "2026-12-12",
+              "price": 0.58
+            },
+            {
+              "day": "2026-12-13",
               "price": 0.58
             }
           ],
@@ -16734,6 +16410,10 @@ window.SAVECHECK_DEMO = {
             {
               "day": "2026-12-12",
               "price": 0.59
+            },
+            {
+              "day": "2026-12-13",
+              "price": 0.59
             }
           ],
           "current_unit_price": 0.8429
@@ -16748,8 +16428,8 @@ window.SAVECHECK_DEMO = {
           "min_90": 0.74,
           "max_90": 0.74,
           "min_30_prior": 0.74,
-          "lowest_day": "2026-12-12",
-          "highest_day": "2026-12-12",
+          "lowest_day": "2026-12-13",
+          "highest_day": "2026-12-13",
           "series": [
             {
               "day": "2026-09-18",
@@ -17093,6 +16773,10 @@ window.SAVECHECK_DEMO = {
             },
             {
               "day": "2026-12-12",
+              "price": 0.74
+            },
+            {
+              "day": "2026-12-13",
               "price": 0.74
             }
           ],
@@ -17109,28 +16793,8 @@ window.SAVECHECK_DEMO = {
           "max_90": 0.76,
           "min_30_prior": 0.64,
           "lowest_day": "2026-11-12",
-          "highest_day": "2026-12-09",
+          "highest_day": "2026-12-10",
           "series": [
-            {
-              "day": "2026-09-13",
-              "price": 0.76
-            },
-            {
-              "day": "2026-09-14",
-              "price": 0.76
-            },
-            {
-              "day": "2026-09-15",
-              "price": 0.76
-            },
-            {
-              "day": "2026-09-16",
-              "price": 0.76
-            },
-            {
-              "day": "2026-09-17",
-              "price": 0.76
-            },
             {
               "day": "2026-09-18",
               "price": 0.76
@@ -17465,7 +17129,7 @@ window.SAVECHECK_DEMO = {
             },
             {
               "day": "2026-12-10",
-              "price": 0.64
+              "price": 0.76
             },
             {
               "day": "2026-12-11",
@@ -17473,6 +17137,10 @@ window.SAVECHECK_DEMO = {
             },
             {
               "day": "2026-12-12",
+              "price": 0.64
+            },
+            {
+              "day": "2026-12-13",
               "price": 0.64
             }
           ],
@@ -17488,29 +17156,9 @@ window.SAVECHECK_DEMO = {
           "min_90": 0.71,
           "max_90": 0.71,
           "min_30_prior": 0.71,
-          "lowest_day": "2026-12-12",
-          "highest_day": "2026-12-12",
+          "lowest_day": "2026-12-13",
+          "highest_day": "2026-12-13",
           "series": [
-            {
-              "day": "2026-09-13",
-              "price": 0.71
-            },
-            {
-              "day": "2026-09-14",
-              "price": 0.71
-            },
-            {
-              "day": "2026-09-15",
-              "price": 0.71
-            },
-            {
-              "day": "2026-09-16",
-              "price": 0.71
-            },
-            {
-              "day": "2026-09-17",
-              "price": 0.71
-            },
             {
               "day": "2026-09-18",
               "price": 0.71
@@ -17853,6 +17501,10 @@ window.SAVECHECK_DEMO = {
             },
             {
               "day": "2026-12-12",
+              "price": 0.71
+            },
+            {
+              "day": "2026-12-13",
               "price": 0.71
             }
           ],
@@ -17874,8 +17526,8 @@ window.SAVECHECK_DEMO = {
       "min_90": 0.39,
       "max_90": 0.51,
       "min_30_prior": 0.39,
-      "lowest_day": "2026-12-12",
-      "highest_day": "2026-12-09",
+      "lowest_day": "2026-12-13",
+      "highest_day": "2026-12-10",
       "series": [
         {
           "day": "2026-09-18",
@@ -18211,7 +17863,7 @@ window.SAVECHECK_DEMO = {
         },
         {
           "day": "2026-12-10",
-          "price": 0.41
+          "price": 0.51
         },
         {
           "day": "2026-12-11",
@@ -18219,6 +17871,10 @@ window.SAVECHECK_DEMO = {
         },
         {
           "day": "2026-12-12",
+          "price": 0.39
+        },
+        {
+          "day": "2026-12-13",
           "price": 0.39
         }
       ],
@@ -18251,29 +17907,9 @@ window.SAVECHECK_DEMO = {
           "min_90": 0.46,
           "max_90": 0.46,
           "min_30_prior": 0.46,
-          "lowest_day": "2026-12-12",
-          "highest_day": "2026-12-12",
+          "lowest_day": "2026-12-13",
+          "highest_day": "2026-12-13",
           "series": [
-            {
-              "day": "2026-09-13",
-              "price": 0.46
-            },
-            {
-              "day": "2026-09-14",
-              "price": 0.46
-            },
-            {
-              "day": "2026-09-15",
-              "price": 0.46
-            },
-            {
-              "day": "2026-09-16",
-              "price": 0.46
-            },
-            {
-              "day": "2026-09-17",
-              "price": 0.46
-            },
             {
               "day": "2026-09-18",
               "price": 0.46
@@ -18617,6 +18253,10 @@ window.SAVECHECK_DEMO = {
             {
               "day": "2026-12-12",
               "price": 0.46
+            },
+            {
+              "day": "2026-12-13",
+              "price": 0.46
             }
           ],
           "current_unit_price": 1.15
@@ -18631,7 +18271,7 @@ window.SAVECHECK_DEMO = {
           "min_90": 0.49,
           "max_90": 0.65,
           "min_30_prior": 0.49,
-          "lowest_day": "2026-12-12",
+          "lowest_day": "2026-12-13",
           "highest_day": "2026-12-06",
           "series": [
             {
@@ -18973,6 +18613,10 @@ window.SAVECHECK_DEMO = {
             {
               "day": "2026-12-12",
               "price": 0.49
+            },
+            {
+              "day": "2026-12-13",
+              "price": 0.49
             }
           ],
           "current_unit_price": 1.225
@@ -18987,8 +18631,8 @@ window.SAVECHECK_DEMO = {
           "min_90": 0.39,
           "max_90": 0.51,
           "min_30_prior": 0.39,
-          "lowest_day": "2026-12-12",
-          "highest_day": "2026-12-09",
+          "lowest_day": "2026-12-13",
+          "highest_day": "2026-12-10",
           "series": [
             {
               "day": "2026-09-18",
@@ -19324,7 +18968,7 @@ window.SAVECHECK_DEMO = {
             },
             {
               "day": "2026-12-10",
-              "price": 0.41
+              "price": 0.51
             },
             {
               "day": "2026-12-11",
@@ -19332,6 +18976,10 @@ window.SAVECHECK_DEMO = {
             },
             {
               "day": "2026-12-12",
+              "price": 0.39
+            },
+            {
+              "day": "2026-12-13",
               "price": 0.39
             }
           ],
@@ -19348,28 +18996,8 @@ window.SAVECHECK_DEMO = {
           "max_90": 0.58,
           "min_30_prior": 0.49,
           "lowest_day": "2026-12-03",
-          "highest_day": "2026-12-12",
+          "highest_day": "2026-12-13",
           "series": [
-            {
-              "day": "2026-09-13",
-              "price": 0.58
-            },
-            {
-              "day": "2026-09-14",
-              "price": 0.58
-            },
-            {
-              "day": "2026-09-15",
-              "price": 0.58
-            },
-            {
-              "day": "2026-09-16",
-              "price": 0.58
-            },
-            {
-              "day": "2026-09-17",
-              "price": 0.58
-            },
             {
               "day": "2026-09-18",
               "price": 0.58
@@ -19712,6 +19340,10 @@ window.SAVECHECK_DEMO = {
             },
             {
               "day": "2026-12-12",
+              "price": 0.58
+            },
+            {
+              "day": "2026-12-13",
               "price": 0.58
             }
           ],
@@ -19730,32 +19362,12 @@ window.SAVECHECK_DEMO = {
       "current_price": 2.37,
       "current_unit_price": 9.48,
       "median_90": 2.37,
-      "min_90": 1.89,
+      "min_90": 2.05,
       "max_90": 2.37,
       "min_30_prior": 2.19,
-      "lowest_day": "2026-09-17",
-      "highest_day": "2026-12-12",
+      "lowest_day": "2026-11-05",
+      "highest_day": "2026-12-13",
       "series": [
-        {
-          "day": "2026-09-13",
-          "price": 1.89
-        },
-        {
-          "day": "2026-09-14",
-          "price": 1.89
-        },
-        {
-          "day": "2026-09-15",
-          "price": 1.89
-        },
-        {
-          "day": "2026-09-16",
-          "price": 1.89
-        },
-        {
-          "day": "2026-09-17",
-          "price": 1.89
-        },
         {
           "day": "2026-09-18",
           "price": 2.37
@@ -20099,6 +19711,10 @@ window.SAVECHECK_DEMO = {
         {
           "day": "2026-12-12",
           "price": 2.37
+        },
+        {
+          "day": "2026-12-13",
+          "price": 2.37
         }
       ],
       "offers": [
@@ -20134,29 +19750,9 @@ window.SAVECHECK_DEMO = {
           "min_90": 3.57,
           "max_90": 3.57,
           "min_30_prior": 3.57,
-          "lowest_day": "2026-12-12",
-          "highest_day": "2026-12-12",
+          "lowest_day": "2026-12-13",
+          "highest_day": "2026-12-13",
           "series": [
-            {
-              "day": "2026-09-13",
-              "price": 3.57
-            },
-            {
-              "day": "2026-09-14",
-              "price": 3.57
-            },
-            {
-              "day": "2026-09-15",
-              "price": 3.57
-            },
-            {
-              "day": "2026-09-16",
-              "price": 3.57
-            },
-            {
-              "day": "2026-09-17",
-              "price": 3.57
-            },
             {
               "day": "2026-09-18",
               "price": 3.57
@@ -20499,6 +20095,10 @@ window.SAVECHECK_DEMO = {
             },
             {
               "day": "2026-12-12",
+              "price": 3.57
+            },
+            {
+              "day": "2026-12-13",
               "price": 3.57
             }
           ],
@@ -20856,6 +20456,10 @@ window.SAVECHECK_DEMO = {
             {
               "day": "2026-12-12",
               "price": 4.99
+            },
+            {
+              "day": "2026-12-13",
+              "price": 4.99
             }
           ],
           "current_unit_price": 19.96
@@ -20871,7 +20475,7 @@ window.SAVECHECK_DEMO = {
           "max_90": 6.13,
           "min_30_prior": 6.13,
           "lowest_day": "2026-09-26",
-          "highest_day": "2026-12-12",
+          "highest_day": "2026-12-13",
           "series": [
             {
               "day": "2026-09-18",
@@ -21216,6 +20820,10 @@ window.SAVECHECK_DEMO = {
             {
               "day": "2026-12-12",
               "price": 6.13
+            },
+            {
+              "day": "2026-12-13",
+              "price": 6.13
             }
           ],
           "current_unit_price": 24.52
@@ -21227,32 +20835,12 @@ window.SAVECHECK_DEMO = {
           "discount_pct": 0,
           "current_price": 2.37,
           "median_90": 2.37,
-          "min_90": 1.89,
+          "min_90": 2.05,
           "max_90": 2.37,
           "min_30_prior": 2.19,
-          "lowest_day": "2026-09-17",
-          "highest_day": "2026-12-12",
+          "lowest_day": "2026-11-05",
+          "highest_day": "2026-12-13",
           "series": [
-            {
-              "day": "2026-09-13",
-              "price": 1.89
-            },
-            {
-              "day": "2026-09-14",
-              "price": 1.89
-            },
-            {
-              "day": "2026-09-15",
-              "price": 1.89
-            },
-            {
-              "day": "2026-09-16",
-              "price": 1.89
-            },
-            {
-              "day": "2026-09-17",
-              "price": 1.89
-            },
             {
               "day": "2026-09-18",
               "price": 2.37
@@ -21595,6 +21183,10 @@ window.SAVECHECK_DEMO = {
             },
             {
               "day": "2026-12-12",
+              "price": 2.37
+            },
+            {
+              "day": "2026-12-13",
               "price": 2.37
             }
           ],
@@ -21611,28 +21203,8 @@ window.SAVECHECK_DEMO = {
           "max_90": 2.75,
           "min_30_prior": 2.2,
           "lowest_day": "2026-12-06",
-          "highest_day": "2026-12-12",
+          "highest_day": "2026-12-13",
           "series": [
-            {
-              "day": "2026-09-13",
-              "price": 2.75
-            },
-            {
-              "day": "2026-09-14",
-              "price": 2.75
-            },
-            {
-              "day": "2026-09-15",
-              "price": 2.75
-            },
-            {
-              "day": "2026-09-16",
-              "price": 2.75
-            },
-            {
-              "day": "2026-09-17",
-              "price": 2.75
-            },
             {
               "day": "2026-09-18",
               "price": 2.75
@@ -21975,6 +21547,10 @@ window.SAVECHECK_DEMO = {
             },
             {
               "day": "2026-12-12",
+              "price": 2.75
+            },
+            {
+              "day": "2026-12-13",
               "price": 2.75
             }
           ],
@@ -22342,6 +21918,10 @@ window.SAVECHECK_DEMO = {
         {
           "day": "2026-12-12",
           "price": 1.68
+        },
+        {
+          "day": "2026-12-13",
+          "price": 1.68
         }
       ],
       "offers": [
@@ -22376,26 +21956,6 @@ window.SAVECHECK_DEMO = {
           "lowest_day": "2026-11-19",
           "highest_day": "2026-11-07",
           "series": [
-            {
-              "day": "2026-09-13",
-              "price": 1.69
-            },
-            {
-              "day": "2026-09-14",
-              "price": 1.69
-            },
-            {
-              "day": "2026-09-15",
-              "price": 1.69
-            },
-            {
-              "day": "2026-09-16",
-              "price": 1.69
-            },
-            {
-              "day": "2026-09-17",
-              "price": 1.69
-            },
             {
               "day": "2026-09-18",
               "price": 1.69
@@ -22738,6 +22298,10 @@ window.SAVECHECK_DEMO = {
             },
             {
               "day": "2026-12-12",
+              "price": 1.69
+            },
+            {
+              "day": "2026-12-13",
               "price": 1.69
             }
           ],
@@ -23094,6 +22658,10 @@ window.SAVECHECK_DEMO = {
             },
             {
               "day": "2026-12-12",
+              "price": 1.99
+            },
+            {
+              "day": "2026-12-13",
               "price": 1.99
             }
           ],
@@ -23455,6 +23023,10 @@ window.SAVECHECK_DEMO = {
             {
               "day": "2026-12-12",
               "price": 1.68
+            },
+            {
+              "day": "2026-12-13",
+              "price": 1.68
             }
           ],
           "current_unit_price": 1.68
@@ -23470,28 +23042,8 @@ window.SAVECHECK_DEMO = {
           "max_90": 6.95,
           "min_30_prior": 4.99,
           "lowest_day": "2026-11-29",
-          "highest_day": "2026-12-12",
+          "highest_day": "2026-12-13",
           "series": [
-            {
-              "day": "2026-09-13",
-              "price": 4.99
-            },
-            {
-              "day": "2026-09-14",
-              "price": 4.99
-            },
-            {
-              "day": "2026-09-15",
-              "price": 4.99
-            },
-            {
-              "day": "2026-09-16",
-              "price": 4.99
-            },
-            {
-              "day": "2026-09-17",
-              "price": 4.99
-            },
             {
               "day": "2026-09-18",
               "price": 5.59
@@ -23835,6 +23387,10 @@ window.SAVECHECK_DEMO = {
             {
               "day": "2026-12-12",
               "price": 6.95
+            },
+            {
+              "day": "2026-12-13",
+              "price": 6.95
             }
           ],
           "current_unit_price": 6.95
@@ -23852,32 +23408,12 @@ window.SAVECHECK_DEMO = {
       "current_price": 1.65,
       "current_unit_price": 1.65,
       "median_90": 1.89,
-      "min_90": 0.99,
+      "min_90": 1.19,
       "max_90": 2.69,
       "min_30_prior": 1.65,
-      "lowest_day": "2026-09-17",
+      "lowest_day": "2026-09-24",
       "highest_day": "2026-11-26",
       "series": [
-        {
-          "day": "2026-09-13",
-          "price": 0.99
-        },
-        {
-          "day": "2026-09-14",
-          "price": 0.99
-        },
-        {
-          "day": "2026-09-15",
-          "price": 0.99
-        },
-        {
-          "day": "2026-09-16",
-          "price": 0.99
-        },
-        {
-          "day": "2026-09-17",
-          "price": 0.99
-        },
         {
           "day": "2026-09-18",
           "price": 1.89
@@ -24221,6 +23757,10 @@ window.SAVECHECK_DEMO = {
         {
           "day": "2026-12-12",
           "price": 1.65
+        },
+        {
+          "day": "2026-12-13",
+          "price": 1.65
         }
       ],
       "offers": [
@@ -24230,7 +23770,7 @@ window.SAVECHECK_DEMO = {
         },
         {
           "chain": "Kaufland",
-          "price": 1.69
+          "price": 1.75
         },
         {
           "chain": "T Market",
@@ -24245,32 +23785,12 @@ window.SAVECHECK_DEMO = {
           "discount_pct": 13,
           "current_price": 1.65,
           "median_90": 1.89,
-          "min_90": 0.99,
+          "min_90": 1.19,
           "max_90": 2.69,
           "min_30_prior": 1.65,
-          "lowest_day": "2026-09-17",
+          "lowest_day": "2026-09-24",
           "highest_day": "2026-11-26",
           "series": [
-            {
-              "day": "2026-09-13",
-              "price": 0.99
-            },
-            {
-              "day": "2026-09-14",
-              "price": 0.99
-            },
-            {
-              "day": "2026-09-15",
-              "price": 0.99
-            },
-            {
-              "day": "2026-09-16",
-              "price": 0.99
-            },
-            {
-              "day": "2026-09-17",
-              "price": 0.99
-            },
             {
               "day": "2026-09-18",
               "price": 1.89
@@ -24614,16 +24134,20 @@ window.SAVECHECK_DEMO = {
             {
               "day": "2026-12-12",
               "price": 1.65
+            },
+            {
+              "day": "2026-12-13",
+              "price": 1.65
             }
           ],
           "current_unit_price": 1.65
         },
         "Kaufland": {
           "is_promo": true,
-          "verdict": "yellow",
-          "reason_code": "cosmetic",
-          "discount_pct": 11,
-          "current_price": 1.69,
+          "verdict": "red",
+          "reason_code": "fake_not_below",
+          "discount_pct": 7,
+          "current_price": 1.75,
           "median_90": 1.89,
           "min_90": 1.29,
           "max_90": 2.99,
@@ -24970,9 +24494,13 @@ window.SAVECHECK_DEMO = {
             {
               "day": "2026-12-12",
               "price": 1.69
+            },
+            {
+              "day": "2026-12-13",
+              "price": 1.75
             }
           ],
-          "current_unit_price": 1.69
+          "current_unit_price": 1.75
         },
         "Billa": {
           "is_promo": false,
@@ -24993,35 +24521,15 @@ window.SAVECHECK_DEMO = {
           "is_promo": false,
           "verdict": "yellow",
           "reason_code": "cosmetic",
-          "discount_pct": -15,
+          "discount_pct": -7,
           "current_price": 2.29,
-          "median_90": 1.99,
-          "min_90": 1.19,
+          "median_90": 2.14,
+          "min_90": 1.39,
           "max_90": 2.29,
           "min_30_prior": 1.99,
-          "lowest_day": "2026-09-17",
-          "highest_day": "2026-12-12",
+          "lowest_day": "2026-10-22",
+          "highest_day": "2026-12-13",
           "series": [
-            {
-              "day": "2026-09-13",
-              "price": 1.19
-            },
-            {
-              "day": "2026-09-14",
-              "price": 1.19
-            },
-            {
-              "day": "2026-09-15",
-              "price": 1.19
-            },
-            {
-              "day": "2026-09-16",
-              "price": 1.19
-            },
-            {
-              "day": "2026-09-17",
-              "price": 1.19
-            },
             {
               "day": "2026-09-18",
               "price": 2.29
@@ -25356,7 +24864,7 @@ window.SAVECHECK_DEMO = {
             },
             {
               "day": "2026-12-10",
-              "price": 2.29
+              "price": 1.99
             },
             {
               "day": "2026-12-11",
@@ -25364,6 +24872,10 @@ window.SAVECHECK_DEMO = {
             },
             {
               "day": "2026-12-12",
+              "price": 2.29
+            },
+            {
+              "day": "2026-12-13",
               "price": 2.29
             }
           ],
@@ -25703,6 +25215,10 @@ window.SAVECHECK_DEMO = {
         {
           "day": "2026-12-12",
           "price": 1.35
+        },
+        {
+          "day": "2026-12-13",
+          "price": 1.35
         }
       ],
       "offers": [
@@ -25727,28 +25243,8 @@ window.SAVECHECK_DEMO = {
           "max_90": 1.99,
           "min_30_prior": 1.09,
           "lowest_day": "2026-09-24",
-          "highest_day": "2026-12-12",
+          "highest_day": "2026-12-13",
           "series": [
-            {
-              "day": "2026-09-13",
-              "price": 1.69
-            },
-            {
-              "day": "2026-09-14",
-              "price": 1.69
-            },
-            {
-              "day": "2026-09-15",
-              "price": 1.69
-            },
-            {
-              "day": "2026-09-16",
-              "price": 1.69
-            },
-            {
-              "day": "2026-09-17",
-              "price": 1.69
-            },
             {
               "day": "2026-09-18",
               "price": 0.89
@@ -26091,6 +25587,10 @@ window.SAVECHECK_DEMO = {
             },
             {
               "day": "2026-12-12",
+              "price": 1.99
+            },
+            {
+              "day": "2026-12-13",
               "price": 1.99
             }
           ],
@@ -26424,6 +25924,10 @@ window.SAVECHECK_DEMO = {
             {
               "day": "2026-12-12",
               "price": 1.35
+            },
+            {
+              "day": "2026-12-13",
+              "price": 1.35
             }
           ],
           "current_unit_price": 1.35
@@ -26447,26 +25951,6 @@ window.SAVECHECK_DEMO = {
       "lowest_day": "2026-12-03",
       "highest_day": "2026-11-26",
       "series": [
-        {
-          "day": "2026-09-13",
-          "price": 0.39
-        },
-        {
-          "day": "2026-09-14",
-          "price": 0.39
-        },
-        {
-          "day": "2026-09-15",
-          "price": 0.39
-        },
-        {
-          "day": "2026-09-16",
-          "price": 0.39
-        },
-        {
-          "day": "2026-09-17",
-          "price": 0.39
-        },
         {
           "day": "2026-09-18",
           "price": 0.49
@@ -26810,6 +26294,10 @@ window.SAVECHECK_DEMO = {
         {
           "day": "2026-12-12",
           "price": 0.55
+        },
+        {
+          "day": "2026-12-13",
+          "price": 0.55
         }
       ],
       "offers": [
@@ -26842,28 +26330,8 @@ window.SAVECHECK_DEMO = {
           "max_90": 1.84,
           "min_30_prior": 1.84,
           "lowest_day": "2026-11-05",
-          "highest_day": "2026-12-12",
+          "highest_day": "2026-12-13",
           "series": [
-            {
-              "day": "2026-09-13",
-              "price": 1.84
-            },
-            {
-              "day": "2026-09-14",
-              "price": 1.84
-            },
-            {
-              "day": "2026-09-15",
-              "price": 1.84
-            },
-            {
-              "day": "2026-09-16",
-              "price": 1.84
-            },
-            {
-              "day": "2026-09-17",
-              "price": 1.84
-            },
             {
               "day": "2026-09-18",
               "price": 1.84
@@ -27206,6 +26674,10 @@ window.SAVECHECK_DEMO = {
             },
             {
               "day": "2026-12-12",
+              "price": 1.84
+            },
+            {
+              "day": "2026-12-13",
               "price": 1.84
             }
           ],
@@ -27539,6 +27011,10 @@ window.SAVECHECK_DEMO = {
             {
               "day": "2026-12-12",
               "price": 0.99
+            },
+            {
+              "day": "2026-12-13",
+              "price": 0.99
             }
           ],
           "current_unit_price": 2.475
@@ -27553,8 +27029,8 @@ window.SAVECHECK_DEMO = {
           "min_90": 1.49,
           "max_90": 1.49,
           "min_30_prior": null,
-          "lowest_day": "2026-12-12",
-          "highest_day": "2026-12-12",
+          "lowest_day": "2026-12-13",
+          "highest_day": "2026-12-13",
           "series": [
             {
               "day": "2026-09-26",
@@ -27867,6 +27343,10 @@ window.SAVECHECK_DEMO = {
             {
               "day": "2026-12-12",
               "price": 1.49
+            },
+            {
+              "day": "2026-12-13",
+              "price": 1.49
             }
           ],
           "current_unit_price": 3.725
@@ -27882,28 +27362,8 @@ window.SAVECHECK_DEMO = {
           "max_90": 0.61,
           "min_30_prior": 0.54,
           "lowest_day": "2026-10-15",
-          "highest_day": "2026-12-12",
+          "highest_day": "2026-12-13",
           "series": [
-            {
-              "day": "2026-09-13",
-              "price": 0.61
-            },
-            {
-              "day": "2026-09-14",
-              "price": 0.61
-            },
-            {
-              "day": "2026-09-15",
-              "price": 0.61
-            },
-            {
-              "day": "2026-09-16",
-              "price": 0.61
-            },
-            {
-              "day": "2026-09-17",
-              "price": 0.61
-            },
             {
               "day": "2026-09-18",
               "price": 0.61
@@ -28246,6 +27706,10 @@ window.SAVECHECK_DEMO = {
             },
             {
               "day": "2026-12-12",
+              "price": 0.61
+            },
+            {
+              "day": "2026-12-13",
               "price": 0.61
             }
           ],
@@ -28265,26 +27729,6 @@ window.SAVECHECK_DEMO = {
           "highest_day": "2026-11-26",
           "series": [
             {
-              "day": "2026-09-13",
-              "price": 0.39
-            },
-            {
-              "day": "2026-09-14",
-              "price": 0.39
-            },
-            {
-              "day": "2026-09-15",
-              "price": 0.39
-            },
-            {
-              "day": "2026-09-16",
-              "price": 0.39
-            },
-            {
-              "day": "2026-09-17",
-              "price": 0.39
-            },
-            {
               "day": "2026-09-18",
               "price": 0.49
             },
@@ -28627,6 +28071,10 @@ window.SAVECHECK_DEMO = {
             {
               "day": "2026-12-12",
               "price": 0.55
+            },
+            {
+              "day": "2026-12-13",
+              "price": 0.55
             }
           ],
           "current_unit_price": 1.375
@@ -28645,31 +28093,11 @@ window.SAVECHECK_DEMO = {
       "current_unit_price": 0.2,
       "median_90": 0.3,
       "min_90": 0.3,
-      "max_90": 0.35,
+      "max_90": 0.3,
       "min_30_prior": 0.3,
-      "lowest_day": "2026-12-12",
-      "highest_day": "2026-09-17",
+      "lowest_day": "2026-12-13",
+      "highest_day": "2026-12-13",
       "series": [
-        {
-          "day": "2026-09-13",
-          "price": 0.35
-        },
-        {
-          "day": "2026-09-14",
-          "price": 0.35
-        },
-        {
-          "day": "2026-09-15",
-          "price": 0.35
-        },
-        {
-          "day": "2026-09-16",
-          "price": 0.35
-        },
-        {
-          "day": "2026-09-17",
-          "price": 0.35
-        },
         {
           "day": "2026-09-18",
           "price": 0.3
@@ -29013,6 +28441,10 @@ window.SAVECHECK_DEMO = {
         {
           "day": "2026-12-12",
           "price": 0.3
+        },
+        {
+          "day": "2026-12-13",
+          "price": 0.3
         }
       ],
       "offers": [
@@ -29042,31 +28474,11 @@ window.SAVECHECK_DEMO = {
           "current_price": 0.3,
           "median_90": 0.3,
           "min_90": 0.3,
-          "max_90": 0.35,
+          "max_90": 0.3,
           "min_30_prior": 0.3,
-          "lowest_day": "2026-12-12",
-          "highest_day": "2026-09-17",
+          "lowest_day": "2026-12-13",
+          "highest_day": "2026-12-13",
           "series": [
-            {
-              "day": "2026-09-13",
-              "price": 0.35
-            },
-            {
-              "day": "2026-09-14",
-              "price": 0.35
-            },
-            {
-              "day": "2026-09-15",
-              "price": 0.35
-            },
-            {
-              "day": "2026-09-16",
-              "price": 0.35
-            },
-            {
-              "day": "2026-09-17",
-              "price": 0.35
-            },
             {
               "day": "2026-09-18",
               "price": 0.3
@@ -29409,6 +28821,10 @@ window.SAVECHECK_DEMO = {
             },
             {
               "day": "2026-12-12",
+              "price": 0.3
+            },
+            {
+              "day": "2026-12-13",
               "price": 0.3
             }
           ],
@@ -29425,7 +28841,7 @@ window.SAVECHECK_DEMO = {
           "max_90": 2.55,
           "min_30_prior": 0.32,
           "lowest_day": "2026-11-29",
-          "highest_day": "2026-12-12",
+          "highest_day": "2026-12-13",
           "series": [
             {
               "day": "2026-09-25",
@@ -29741,6 +29157,10 @@ window.SAVECHECK_DEMO = {
             },
             {
               "day": "2026-12-12",
+              "price": 2.55
+            },
+            {
+              "day": "2026-12-13",
               "price": 2.55
             }
           ],
@@ -29756,8 +29176,8 @@ window.SAVECHECK_DEMO = {
           "min_90": 0.35,
           "max_90": 0.59,
           "min_30_prior": 0.35,
-          "lowest_day": "2026-12-12",
-          "highest_day": "2026-12-09",
+          "lowest_day": "2026-12-13",
+          "highest_day": "2026-12-10",
           "series": [
             {
               "day": "2026-09-18",
@@ -30093,7 +29513,7 @@ window.SAVECHECK_DEMO = {
             },
             {
               "day": "2026-12-10",
-              "price": 0.35
+              "price": 0.59
             },
             {
               "day": "2026-12-11",
@@ -30101,6 +29521,10 @@ window.SAVECHECK_DEMO = {
             },
             {
               "day": "2026-12-12",
+              "price": 0.35
+            },
+            {
+              "day": "2026-12-13",
               "price": 0.35
             }
           ],
@@ -30116,29 +29540,9 @@ window.SAVECHECK_DEMO = {
           "min_90": 0.39,
           "max_90": 0.59,
           "min_30_prior": 0.39,
-          "lowest_day": "2026-12-09",
-          "highest_day": "2026-12-12",
+          "lowest_day": "2026-12-10",
+          "highest_day": "2026-12-13",
           "series": [
-            {
-              "day": "2026-09-13",
-              "price": 0.59
-            },
-            {
-              "day": "2026-09-14",
-              "price": 0.59
-            },
-            {
-              "day": "2026-09-15",
-              "price": 0.59
-            },
-            {
-              "day": "2026-09-16",
-              "price": 0.59
-            },
-            {
-              "day": "2026-09-17",
-              "price": 0.59
-            },
             {
               "day": "2026-09-18",
               "price": 0.47
@@ -30473,7 +29877,7 @@ window.SAVECHECK_DEMO = {
             },
             {
               "day": "2026-12-10",
-              "price": 0.59
+              "price": 0.39
             },
             {
               "day": "2026-12-11",
@@ -30481,6 +29885,10 @@ window.SAVECHECK_DEMO = {
             },
             {
               "day": "2026-12-12",
+              "price": 0.59
+            },
+            {
+              "day": "2026-12-13",
               "price": 0.59
             }
           ],
@@ -30503,7 +29911,7 @@ window.SAVECHECK_DEMO = {
       "max_90": 0.59,
       "min_30_prior": 0.39,
       "lowest_day": "2026-11-26",
-      "highest_day": "2026-12-12",
+      "highest_day": "2026-12-13",
       "series": [
         {
           "day": "2026-09-25",
@@ -30820,6 +30228,10 @@ window.SAVECHECK_DEMO = {
         {
           "day": "2026-12-12",
           "price": 0.59
+        },
+        {
+          "day": "2026-12-13",
+          "price": 0.59
         }
       ],
       "offers": [
@@ -30848,28 +30260,8 @@ window.SAVECHECK_DEMO = {
           "max_90": 0.79,
           "min_30_prior": 0.79,
           "lowest_day": "2026-10-15",
-          "highest_day": "2026-12-12",
+          "highest_day": "2026-12-13",
           "series": [
-            {
-              "day": "2026-09-13",
-              "price": 0.39
-            },
-            {
-              "day": "2026-09-14",
-              "price": 0.39
-            },
-            {
-              "day": "2026-09-15",
-              "price": 0.39
-            },
-            {
-              "day": "2026-09-16",
-              "price": 0.39
-            },
-            {
-              "day": "2026-09-17",
-              "price": 0.39
-            },
             {
               "day": "2026-09-18",
               "price": 0.39
@@ -31213,6 +30605,10 @@ window.SAVECHECK_DEMO = {
             {
               "day": "2026-12-12",
               "price": 0.79
+            },
+            {
+              "day": "2026-12-13",
+              "price": 0.79
             }
           ],
           "current_unit_price": 0.79
@@ -31228,7 +30624,7 @@ window.SAVECHECK_DEMO = {
           "max_90": 0.59,
           "min_30_prior": 0.39,
           "lowest_day": "2026-11-26",
-          "highest_day": "2026-12-12",
+          "highest_day": "2026-12-13",
           "series": [
             {
               "day": "2026-09-25",
@@ -31545,6 +30941,10 @@ window.SAVECHECK_DEMO = {
             {
               "day": "2026-12-12",
               "price": 0.59
+            },
+            {
+              "day": "2026-12-13",
+              "price": 0.59
             }
           ],
           "current_unit_price": 0.59
@@ -31559,8 +30959,8 @@ window.SAVECHECK_DEMO = {
           "min_90": 0.69,
           "max_90": 1.02,
           "min_30_prior": 0.69,
-          "lowest_day": "2026-12-12",
-          "highest_day": "2026-12-09",
+          "lowest_day": "2026-12-13",
+          "highest_day": "2026-12-10",
           "series": [
             {
               "day": "2026-12-04",
@@ -31588,7 +30988,7 @@ window.SAVECHECK_DEMO = {
             },
             {
               "day": "2026-12-10",
-              "price": 0.69
+              "price": 1.02
             },
             {
               "day": "2026-12-11",
@@ -31596,6 +30996,10 @@ window.SAVECHECK_DEMO = {
             },
             {
               "day": "2026-12-12",
+              "price": 0.69
+            },
+            {
+              "day": "2026-12-13",
               "price": 0.69
             }
           ],
@@ -31959,6 +31363,10 @@ window.SAVECHECK_DEMO = {
         {
           "day": "2026-12-12",
           "price": 0.49
+        },
+        {
+          "day": "2026-12-13",
+          "price": 0.49
         }
       ],
       "offers": [
@@ -31987,28 +31395,8 @@ window.SAVECHECK_DEMO = {
           "max_90": 0.78,
           "min_30_prior": 0.29,
           "lowest_day": "2026-11-26",
-          "highest_day": "2026-12-12",
+          "highest_day": "2026-12-13",
           "series": [
-            {
-              "day": "2026-09-13",
-              "price": 0.29
-            },
-            {
-              "day": "2026-09-14",
-              "price": 0.29
-            },
-            {
-              "day": "2026-09-15",
-              "price": 0.29
-            },
-            {
-              "day": "2026-09-16",
-              "price": 0.29
-            },
-            {
-              "day": "2026-09-17",
-              "price": 0.29
-            },
             {
               "day": "2026-09-18",
               "price": 0.35
@@ -32351,6 +31739,10 @@ window.SAVECHECK_DEMO = {
             },
             {
               "day": "2026-12-12",
+              "price": 0.78
+            },
+            {
+              "day": "2026-12-13",
               "price": 0.78
             }
           ],
@@ -32708,6 +32100,10 @@ window.SAVECHECK_DEMO = {
             {
               "day": "2026-12-12",
               "price": 0.49
+            },
+            {
+              "day": "2026-12-13",
+              "price": 0.49
             }
           ],
           "current_unit_price": 0.49
@@ -32722,29 +32118,9 @@ window.SAVECHECK_DEMO = {
           "min_90": 0.39,
           "max_90": 0.65,
           "min_30_prior": 0.39,
-          "lowest_day": "2026-12-09",
-          "highest_day": "2026-12-12",
+          "lowest_day": "2026-12-10",
+          "highest_day": "2026-12-13",
           "series": [
-            {
-              "day": "2026-09-13",
-              "price": 0.65
-            },
-            {
-              "day": "2026-09-14",
-              "price": 0.65
-            },
-            {
-              "day": "2026-09-15",
-              "price": 0.65
-            },
-            {
-              "day": "2026-09-16",
-              "price": 0.65
-            },
-            {
-              "day": "2026-09-17",
-              "price": 0.65
-            },
             {
               "day": "2026-09-18",
               "price": 0.65
@@ -33079,7 +32455,7 @@ window.SAVECHECK_DEMO = {
             },
             {
               "day": "2026-12-10",
-              "price": 0.65
+              "price": 0.39
             },
             {
               "day": "2026-12-11",
@@ -33087,6 +32463,10 @@ window.SAVECHECK_DEMO = {
             },
             {
               "day": "2026-12-12",
+              "price": 0.65
+            },
+            {
+              "day": "2026-12-13",
               "price": 0.65
             }
           ],
@@ -33108,29 +32488,9 @@ window.SAVECHECK_DEMO = {
       "min_90": 0.28,
       "max_90": 0.28,
       "min_30_prior": 0.28,
-      "lowest_day": "2026-12-12",
-      "highest_day": "2026-12-12",
+      "lowest_day": "2026-12-13",
+      "highest_day": "2026-12-13",
       "series": [
-        {
-          "day": "2026-09-13",
-          "price": 0.28
-        },
-        {
-          "day": "2026-09-14",
-          "price": 0.28
-        },
-        {
-          "day": "2026-09-15",
-          "price": 0.28
-        },
-        {
-          "day": "2026-09-16",
-          "price": 0.28
-        },
-        {
-          "day": "2026-09-17",
-          "price": 0.28
-        },
         {
           "day": "2026-09-18",
           "price": 0.28
@@ -33474,6 +32834,10 @@ window.SAVECHECK_DEMO = {
         {
           "day": "2026-12-12",
           "price": 0.28
+        },
+        {
+          "day": "2026-12-13",
+          "price": 0.28
         }
       ],
       "offers": [
@@ -33501,29 +32865,9 @@ window.SAVECHECK_DEMO = {
           "min_90": 0.28,
           "max_90": 0.28,
           "min_30_prior": 0.28,
-          "lowest_day": "2026-12-12",
-          "highest_day": "2026-12-12",
+          "lowest_day": "2026-12-13",
+          "highest_day": "2026-12-13",
           "series": [
-            {
-              "day": "2026-09-13",
-              "price": 0.28
-            },
-            {
-              "day": "2026-09-14",
-              "price": 0.28
-            },
-            {
-              "day": "2026-09-15",
-              "price": 0.28
-            },
-            {
-              "day": "2026-09-16",
-              "price": 0.28
-            },
-            {
-              "day": "2026-09-17",
-              "price": 0.28
-            },
             {
               "day": "2026-09-18",
               "price": 0.28
@@ -33867,6 +33211,10 @@ window.SAVECHECK_DEMO = {
             {
               "day": "2026-12-12",
               "price": 0.28
+            },
+            {
+              "day": "2026-12-13",
+              "price": 0.28
             }
           ],
           "current_unit_price": 0.28
@@ -33881,8 +33229,8 @@ window.SAVECHECK_DEMO = {
           "min_90": 0.28,
           "max_90": 0.28,
           "min_30_prior": 0.28,
-          "lowest_day": "2026-12-12",
-          "highest_day": "2026-12-12",
+          "lowest_day": "2026-12-13",
+          "highest_day": "2026-12-13",
           "series": [
             {
               "day": "2026-11-06",
@@ -34030,6 +33378,10 @@ window.SAVECHECK_DEMO = {
             },
             {
               "day": "2026-12-12",
+              "price": 0.28
+            },
+            {
+              "day": "2026-12-13",
               "price": 0.28
             }
           ],
@@ -34046,7 +33398,7 @@ window.SAVECHECK_DEMO = {
           "max_90": 0.74,
           "min_30_prior": 0.74,
           "lowest_day": "2026-10-22",
-          "highest_day": "2026-12-12",
+          "highest_day": "2026-12-13",
           "series": [
             {
               "day": "2026-09-18",
@@ -34390,6 +33742,10 @@ window.SAVECHECK_DEMO = {
             },
             {
               "day": "2026-12-12",
+              "price": 0.74
+            },
+            {
+              "day": "2026-12-13",
               "price": 0.74
             }
           ],
@@ -34406,28 +33762,8 @@ window.SAVECHECK_DEMO = {
           "max_90": 0.35,
           "min_30_prior": 0.29,
           "lowest_day": "2026-11-19",
-          "highest_day": "2026-12-12",
+          "highest_day": "2026-12-13",
           "series": [
-            {
-              "day": "2026-09-13",
-              "price": 0.35
-            },
-            {
-              "day": "2026-09-14",
-              "price": 0.35
-            },
-            {
-              "day": "2026-09-15",
-              "price": 0.35
-            },
-            {
-              "day": "2026-09-16",
-              "price": 0.35
-            },
-            {
-              "day": "2026-09-17",
-              "price": 0.35
-            },
             {
               "day": "2026-09-18",
               "price": 0.35
@@ -34771,6 +34107,10 @@ window.SAVECHECK_DEMO = {
             {
               "day": "2026-12-12",
               "price": 0.35
+            },
+            {
+              "day": "2026-12-13",
+              "price": 0.35
             }
           ],
           "current_unit_price": 0.35
@@ -34782,11 +34122,11 @@ window.SAVECHECK_DEMO = {
       "unit_kind": "kg",
       "best_chain": "Kaufland",
       "is_promo": true,
-      "verdict": "red",
-      "reason_code": "fake_not_below",
-      "discount_pct": 0,
-      "current_price": 0.79,
-      "current_unit_price": 0.79,
+      "verdict": "yellow",
+      "reason_code": "cosmetic",
+      "discount_pct": 25,
+      "current_price": 0.59,
+      "current_unit_price": 0.59,
       "median_90": 0.79,
       "min_90": 0.49,
       "max_90": 0.99,
@@ -35133,12 +34473,16 @@ window.SAVECHECK_DEMO = {
         {
           "day": "2026-12-12",
           "price": 0.79
+        },
+        {
+          "day": "2026-12-13",
+          "price": 0.59
         }
       ],
       "offers": [
         {
           "chain": "Kaufland",
-          "price": 0.79
+          "price": 0.59
         },
         {
           "chain": "T Market",
@@ -35157,32 +34501,12 @@ window.SAVECHECK_DEMO = {
           "discount_pct": 0,
           "current_price": 1.99,
           "median_90": 1.99,
-          "min_90": 1.27,
+          "min_90": 1.73,
           "max_90": 2.04,
           "min_30_prior": 1.99,
-          "lowest_day": "2026-09-17",
+          "lowest_day": "2026-10-22",
           "highest_day": "2026-12-04",
           "series": [
-            {
-              "day": "2026-09-13",
-              "price": 1.27
-            },
-            {
-              "day": "2026-09-14",
-              "price": 1.27
-            },
-            {
-              "day": "2026-09-15",
-              "price": 1.27
-            },
-            {
-              "day": "2026-09-16",
-              "price": 1.27
-            },
-            {
-              "day": "2026-09-17",
-              "price": 1.27
-            },
             {
               "day": "2026-09-18",
               "price": 1.73
@@ -35526,16 +34850,20 @@ window.SAVECHECK_DEMO = {
             {
               "day": "2026-12-12",
               "price": 1.99
+            },
+            {
+              "day": "2026-12-13",
+              "price": 1.99
             }
           ],
           "current_unit_price": 1.99
         },
         "Kaufland": {
           "is_promo": true,
-          "verdict": "red",
-          "reason_code": "fake_not_below",
-          "discount_pct": 0,
-          "current_price": 0.79,
+          "verdict": "yellow",
+          "reason_code": "cosmetic",
+          "discount_pct": 25,
+          "current_price": 0.59,
           "median_90": 0.79,
           "min_90": 0.49,
           "max_90": 0.99,
@@ -35882,9 +35210,13 @@ window.SAVECHECK_DEMO = {
             {
               "day": "2026-12-12",
               "price": 0.79
+            },
+            {
+              "day": "2026-12-13",
+              "price": 0.59
             }
           ],
-          "current_unit_price": 0.79
+          "current_unit_price": 0.59
         },
         "T Market": {
           "is_promo": true,
@@ -35899,26 +35231,6 @@ window.SAVECHECK_DEMO = {
           "lowest_day": "2026-11-19",
           "highest_day": "2026-10-01",
           "series": [
-            {
-              "day": "2026-09-13",
-              "price": 0.99
-            },
-            {
-              "day": "2026-09-14",
-              "price": 0.99
-            },
-            {
-              "day": "2026-09-15",
-              "price": 0.99
-            },
-            {
-              "day": "2026-09-16",
-              "price": 0.99
-            },
-            {
-              "day": "2026-09-17",
-              "price": 0.99
-            },
             {
               "day": "2026-09-18",
               "price": 1.19
@@ -36253,7 +35565,7 @@ window.SAVECHECK_DEMO = {
             },
             {
               "day": "2026-12-10",
-              "price": 0.99
+              "price": 1.09
             },
             {
               "day": "2026-12-11",
@@ -36261,6 +35573,10 @@ window.SAVECHECK_DEMO = {
             },
             {
               "day": "2026-12-12",
+              "price": 0.99
+            },
+            {
+              "day": "2026-12-13",
               "price": 0.99
             }
           ],
@@ -36624,6 +35940,10 @@ window.SAVECHECK_DEMO = {
         {
           "day": "2026-12-12",
           "price": 1.79
+        },
+        {
+          "day": "2026-12-13",
+          "price": 1.79
         }
       ],
       "offers": [
@@ -36654,26 +35974,6 @@ window.SAVECHECK_DEMO = {
           "lowest_day": "2026-10-08",
           "highest_day": "2026-12-04",
           "series": [
-            {
-              "day": "2026-09-13",
-              "price": 0.99
-            },
-            {
-              "day": "2026-09-14",
-              "price": 0.99
-            },
-            {
-              "day": "2026-09-15",
-              "price": 0.99
-            },
-            {
-              "day": "2026-09-16",
-              "price": 0.99
-            },
-            {
-              "day": "2026-09-17",
-              "price": 0.99
-            },
             {
               "day": "2026-09-18",
               "price": 2.19
@@ -37008,7 +36308,7 @@ window.SAVECHECK_DEMO = {
             },
             {
               "day": "2026-12-10",
-              "price": 2.19
+              "price": 2.29
             },
             {
               "day": "2026-12-11",
@@ -37016,6 +36316,10 @@ window.SAVECHECK_DEMO = {
             },
             {
               "day": "2026-12-12",
+              "price": 2.19
+            },
+            {
+              "day": "2026-12-13",
               "price": 2.19
             }
           ],
@@ -37373,6 +36677,10 @@ window.SAVECHECK_DEMO = {
             {
               "day": "2026-12-12",
               "price": 1.79
+            },
+            {
+              "day": "2026-12-13",
+              "price": 1.79
             }
           ],
           "current_unit_price": 1.79
@@ -37384,32 +36692,12 @@ window.SAVECHECK_DEMO = {
           "discount_pct": -21,
           "current_price": 2.77,
           "median_90": 2.29,
-          "min_90": 1.19,
+          "min_90": 1.59,
           "max_90": 2.77,
           "min_30_prior": 2.29,
-          "lowest_day": "2026-09-17",
-          "highest_day": "2026-12-12",
+          "lowest_day": "2026-09-24",
+          "highest_day": "2026-12-13",
           "series": [
-            {
-              "day": "2026-09-13",
-              "price": 1.19
-            },
-            {
-              "day": "2026-09-14",
-              "price": 1.19
-            },
-            {
-              "day": "2026-09-15",
-              "price": 1.19
-            },
-            {
-              "day": "2026-09-16",
-              "price": 1.19
-            },
-            {
-              "day": "2026-09-17",
-              "price": 1.19
-            },
             {
               "day": "2026-09-18",
               "price": 1.59
@@ -37753,6 +37041,10 @@ window.SAVECHECK_DEMO = {
             {
               "day": "2026-12-12",
               "price": 2.77
+            },
+            {
+              "day": "2026-12-13",
+              "price": 2.77
             }
           ],
           "current_unit_price": 2.77
@@ -37817,41 +37109,41 @@ window.SAVECHECK_DEMO = {
   "titans": [
     {
       "chain": "Lidl",
-      "real": 736,
-      "fake": 164,
-      "total_promos": 900,
+      "real": 742,
+      "fake": 165,
+      "total_promos": 907,
       "real_pct": 82,
       "products_tracked": 828
     },
     {
       "chain": "Kaufland",
-      "real": 3322,
-      "fake": 786,
-      "total_promos": 4108,
+      "real": 3283,
+      "fake": 775,
+      "total_promos": 4058,
       "real_pct": 81,
-      "products_tracked": 724
+      "products_tracked": 717
     },
     {
       "chain": "Billa",
-      "real": 2885,
-      "fake": 681,
-      "total_promos": 3566,
+      "real": 2874,
+      "fake": 694,
+      "total_promos": 3568,
       "real_pct": 81,
-      "products_tracked": 1519
+      "products_tracked": 1520
     },
     {
       "chain": "Fantastico",
-      "real": 13248,
-      "fake": 1857,
-      "total_promos": 15105,
+      "real": 13258,
+      "fake": 1852,
+      "total_promos": 15110,
       "real_pct": 88,
       "products_tracked": 2322
     },
     {
       "chain": "T Market",
-      "real": 1744,
-      "fake": 586,
-      "total_promos": 2330,
+      "real": 1736,
+      "fake": 582,
+      "total_promos": 2318,
       "real_pct": 75,
       "products_tracked": 740
     }
