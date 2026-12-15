@@ -48,8 +48,8 @@ from savecheck.pricing import (  # noqa: E402
     build_chart,
     compute_snapshot,
     evaluate_series,
+    score_chain,
 )
-from savecheck.pricing.aggregates import compute_stats  # noqa: E402
 from savecheck.shopping import (  # noqa: E402
     Staple,
     build_shopping_list,
@@ -630,70 +630,28 @@ def build_products_history_dataset(
 # Битката на титаните — chain-level real vs fake promo scorecard
 # ---------------------------------------------------------------------------
 
-SCORECARD_DAYS = 30
-
-
 def build_chain_scorecard(
     offerings: dict[tuple[str, str], ProductOffering],
 ) -> list[dict]:
-    """Per-chain count of real vs fake promo events over the last 30 days.
+    """Per-chain count of honest vs misleading promotions, last 30 days.
 
-    Computed across ALL products in the product-first index (5700+ offerings),
-    not just the 22-category basket. Uses the SAME 3-obs-in-30d filter as
-    products.js so the chain scorecard matches the pool of items users
-    actually see in the search/home feed.
-
-    Before: only 20 or so basket-matching products per chain contributed to
-    the score — a tiny, unrepresentative sample dominated by whichever
-    products happened to match a BASKET regex.
-    After: every offering with regular assortment presence counts.
+    Computed across ALL products in the product-first index, not just the
+    22-category basket. The rules live in `savecheck.pricing.scorecard`.
     """
-    window_start = REF - timedelta(days=SCORECARD_DAYS)
-    min_recent = REF - timedelta(days=30)
-
-    totals: dict[str, dict] = {
-        c: {"chain": c, "real": 0, "fake": 0, "total_promos": 0, "products_tracked": 0}
-        for c in PRIMARY_ORDER
-    }
-
+    by_chain: dict[str, list[list[PricePoint]]] = {c: [] for c in PRIMARY_ORDER}
     for (_, chain), off in offerings.items():
-        if chain not in totals:
-            continue
-        # Same "regular assortment" filter as products.js — need 3+ obs in 30d.
-        # Keeps the scorecard aligned with what appears in search/home.
-        recent = sum(1 for p in off.points if min_recent <= p.day <= REF)
-        if recent < 3:
-            continue
-
-        totals[chain]["products_tracked"] += 1
-
-        for pt in off.points:
-            if pt.day < window_start or pt.day > REF:
-                continue
-            if not pt.is_promo:
-                continue
-            totals[chain]["total_promos"] += 1
-            stats = compute_stats(off.points, pt.day, current_price=pt.price)
-            if stats.min_30_prior is None or pt.price <= stats.min_30_prior:
-                totals[chain]["real"] += 1
-            else:
-                totals[chain]["fake"] += 1
+        if chain in by_chain:
+            by_chain[chain].append(off.points)
 
     result = []
     for c in PRIMARY_ORDER:
-        t = totals[c]
-        total = t["total_promos"]
-        result.append({
-            "chain": c,
-            "real": t["real"],
-            "fake": t["fake"],
-            "total_promos": total,
-            "real_pct": round(100 * t["real"] / total) if total else None,
-            "products_tracked": t["products_tracked"],
-        })
-        pct = f"{t['real']}/{total}" if total else "no promos"
-        print(f"  {c:<12} real={t['real']} fake={t['fake']} ({pct} real promos, {t['products_tracked']} products)")
-
+        t = score_chain(c, by_chain[c], REF)
+        result.append(t)
+        pct = f"{t['real_pct']}%" if t["real_pct"] is not None else "not scored"
+        print(
+            f"  {c:<12} real={t['real']} fake={t['fake']} "
+            f"unverified={t['unverified']} ({pct}, {t['products_tracked']} products)"
+        )
     return result
 
 

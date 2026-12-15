@@ -10,11 +10,11 @@ directive: a discount must be measured against the lowest price applied in the
 from __future__ import annotations
 
 from dataclasses import dataclass
-from datetime import date
+from datetime import date, timedelta
 from decimal import Decimal
 from enum import Enum
 
-from .aggregates import PricePoint, PriceStats, compute_stats
+from .aggregates import WINDOW_DAYS, PricePoint, PriceStats, compute_stats
 
 
 class Verdict(str, Enum):
@@ -48,12 +48,17 @@ def evaluate(
     stats: PriceStats,
     is_promo: bool,
     cfg: VerdictConfig | None = None,
+    has_regular_price: bool = True,
 ) -> VerdictResult:
     """Turn rolling stats + a promo flag into a verdict.
 
     ``is_promo`` is whether the item is currently advertised as a promotion
     (e.g. has a struck-through old price). It is what separates a misleading
     "fake" promo from a simply unremarkable everyday price.
+
+    ``has_regular_price`` is whether the window holds at least one non-promo
+    observation. Without one the 90-day median is itself a promo price, so it
+    cannot show that a discount is missing.
     """
     cfg = cfg or VerdictConfig()
 
@@ -108,6 +113,22 @@ def evaluate(
         # first_day.
         cheaper_than_prior = current <= stats.min_30_prior
 
+    beats_history = (
+        discount >= cfg.real_discount and near_floor and cheaper_than_prior
+    )
+
+    # Only promo prices on record (Kaufland reports nothing else to KZP). The
+    # promo would be compared with itself, come out at ~0% and be called fake
+    # with no evidence. A price that beats even the earlier promos still
+    # stands as REAL: the missing regular price could only make it better.
+    if is_promo and not has_regular_price and not beats_history:
+        return VerdictResult(
+            verdict=Verdict.UNKNOWN,
+            reason="Не сме виждали обичайната цена, за да проверим отстъпката.",
+            discount_vs_median=None,
+            stats=stats,
+        )
+
     # Headline anti-fake-promo case: marketed as a deal, but you pay the same as
     # (or more than) the recent 30-day low.
     if is_promo and not cheaper_than_prior:
@@ -118,7 +139,7 @@ def evaluate(
             stats=stats,
         )
 
-    if discount >= cfg.real_discount and near_floor and cheaper_than_prior:
+    if beats_history:
         return VerdictResult(
             verdict=Verdict.REAL,
             reason=f"Реално намаление: {pct}% под обичайната цена, близо до 90-дневното дъно.",
@@ -160,4 +181,10 @@ def evaluate_series(
 ) -> VerdictResult:
     """Convenience wrapper: compute stats from raw points, then evaluate."""
     stats = compute_stats(points, reference_day, current_price=current_price)
-    return evaluate(stats, is_promo=is_promo, cfg=cfg)
+    window_start = reference_day - timedelta(days=WINDOW_DAYS)
+    has_regular_price = any(
+        not p.is_promo and window_start <= p.day <= reference_day for p in points
+    )
+    return evaluate(
+        stats, is_promo=is_promo, cfg=cfg, has_regular_price=has_regular_price
+    )
