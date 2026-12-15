@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "store.real365.twa",
+      "sha256_cert_fingerprints": [
+        "11:44:3F:9A:05:6F:6A:03:28:20:54:8A:6B:8B:3A:20:2B:F6:3B:98:6E:6C:0A:EB:B4:B0:48:37:1B:9E:5C:62"
+      ]
+    }
+  }
+]
