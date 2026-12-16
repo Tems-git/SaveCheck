@@ -2313,7 +2313,7 @@ async function openProductDetail(p) {
       </div>
       ${(p.claimed_pct && !isStale && p.claimed_pct !== p.omnibus_pct) ? `<div style="font-size:11px;color:var(--muted);margin-bottom:8px">${PMII.claimedOn} <b style="color:var(--muted);text-decoration:line-through">−${p.claimed_pct}%</b> ${PMII.claimedVs} ${disp(p.retail * fx)} ${sym}</div>` : ''}
       <div style="display:inline-block;padding:5px 10px;background:${isStale ? '#94a3b8' : (badgeColor[p.state]||'#94a3b8')};color:#fff;font-size:12px;font-weight:700;border-radius:999px;margin-bottom:8px">${isStale ? `${PMII.staleBadge} ${staleDD}` : (stateLabel[p.state] || p.state)}</div>
-      <div style="font-size:12px;color:var(--muted);line-height:1.4;margin-bottom:6px">${isStale ? `PMII.staleExplain.replace('{date}', staleDD)` : (stateExplain[p.state] || '')}</div>
+      <div style="font-size:12px;color:var(--muted);line-height:1.4;margin-bottom:6px">${isStale ? PMII.staleExplain.replace('{date}', staleDD) : (stateExplain[p.state] || '')}</div>
       ${(p.min_30_prior != null && !isStale) ? `<div style="font-size:11px;color:var(--muted)">${PMII.lowest30} <b>${disp(p.min_30_prior * fx)} ${sym}</b>${p.median_90 != null ? ` · ${PMII.median90} <b>${disp(p.median_90 * fx)} ${sym}</b>` : ''}</div>` : ''}
     </div>
     ${points.length ? `<div style="padding:0 12px 18px"><canvas id="prod-chart" style="max-height:220px"></canvas><div style="font-size:11px;color:var(--muted);text-align:center;margin-top:6px">${points.length} ${PMII.chartObs.replace('{days}', H.window_days)} · ${PMII.chartLegend}</div></div>` : '<div style="padding:20px;text-align:center;color:var(--muted)">Няма данни за история</div>'}
