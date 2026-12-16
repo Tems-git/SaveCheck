@@ -153,6 +153,38 @@ def test_no_prior_window_without_promo_is_not_real():
     assert res.verdict is not Verdict.REAL
 
 
+# ── only promo prices on record ──────────────────────────────────────────
+
+
+def promo_days(price: str, days: range) -> list[PricePoint]:
+    return [PricePoint.of(REF - timedelta(days=d), price, is_promo=True) for d in days]
+
+
+def test_promo_only_history_is_unknown_not_fake():
+    """Kaufland reports only promo prices, so the promo equals its own median."""
+    res = evaluate_series(promo_days("3.00", range(0, 40)), REF, is_promo=True)
+    assert res.verdict is Verdict.UNKNOWN
+    assert res.discount_vs_median is None
+
+
+def test_promo_only_history_above_prior_low_is_unknown():
+    points = promo_days("3.00", range(0, 5)) + promo_days("2.50", range(5, 40))
+    res = evaluate_series(points, REF, is_promo=True)
+    assert res.verdict is Verdict.UNKNOWN
+
+
+def test_promo_only_history_stays_real_when_it_beats_earlier_promos():
+    points = promo_days("2.00", range(0, 3)) + promo_days("3.00", range(3, 40))
+    res = evaluate_series(points, REF, is_promo=True)
+    assert res.verdict is Verdict.REAL
+
+
+def test_one_regular_price_is_enough_to_judge():
+    points = promo_days("3.00", range(0, 40)) + [PricePoint.of(REF - timedelta(days=40), "3.00")]
+    res = evaluate_series(points, REF, is_promo=True)
+    assert res.verdict is Verdict.FAKE
+
+
 if __name__ == "__main__":
     failures = 0
     for name, fn in sorted(globals().items()):
