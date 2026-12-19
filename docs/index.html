@@ -448,6 +448,26 @@
        margin it used when it floated below the frame. */
     footer { max-width: none; margin: 18px 0 4px; }
   }
+  /* Narrow phones (360px is common): with the cart icon showing, the
+     header row is wider than the screen and pushed the "?" button off
+     its right edge. */
+  @media (max-width: 400px) {
+    .brand { gap:6px; }
+    .brand .logo { width:44px; height:44px; }
+    .brand h1 { font-size:21px; }
+    .brand-text { min-width:0; }
+    .brand-tagline { font-size:10px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+    /* !important: the button is styled inline. */
+    .brand #cart-btn { padding:6px 2px !important; flex:none; }
+    #cart-badge { position:absolute; top:-3px; right:-5px; }
+    .cp-trigger { padding:7px 9px; gap:4px; }
+    .info-btn { margin-left:0; }
+  }
+  @media (max-width: 340px) {
+    .brand { gap:4px; }
+    .brand .logo { width:38px; height:38px; }
+    .brand-tagline { display:none; }
+  }
 </style>
 </head>
 <body>
