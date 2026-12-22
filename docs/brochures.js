@@ -1,13 +1,13 @@
 window.SAVECHECK_BROCHURES = {
-  "for_date": "2026-12-21",
-  "week_label": "21.12 – 27.12.2026",
+  "for_date": "2026-12-22",
+  "week_label": "22.12 – 27.12.2026",
   "chains": [
     {
       "chain": "Lidl",
-      "from_date": "2026-12-21",
+      "from_date": "2026-12-22",
       "is_stale": false,
-      "total_promos": 39,
-      "total_before_cap": 39,
+      "total_promos": 36,
+      "total_before_cap": 36,
       "items": [
         {
           "name": "Ръжен хляб с малц и течна ръж. закв",
@@ -16,11 +16,24 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 51,
           "category": "3",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 51,
           "min_30_prior": 0.49,
           "median_90": 0.99,
           "basket_id": "bread"
+        },
+        {
+          "name": "Банани на кг",
+          "price": 0.99,
+          "retail": 1.99,
+          "claimed_pct": 50,
+          "category": "52",
+          "verdict": "green",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 41,
+          "min_30_prior": 1.11,
+          "median_90": 1.69,
+          "basket_id": "bananas"
         },
         {
           "name": "Ориз среднозърнест 5% начупеност",
@@ -29,24 +42,11 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 40,
           "category": "35",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 40,
           "min_30_prior": 0.99,
           "median_90": 1.66,
           "basket_id": "rice"
-        },
-        {
-          "name": "Банани на кг",
-          "price": 1.11,
-          "retail": 1.99,
-          "claimed_pct": 44,
-          "category": "52",
-          "verdict": "green",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 34,
-          "min_30_prior": 1.11,
-          "median_90": 1.69,
-          "basket_id": "bananas"
         },
         {
           "name": "Oro Мляно кафе",
@@ -55,9 +55,9 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 33,
           "category": "70",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 33,
-          "min_30_prior": 3.99,
+          "min_30_prior": 2.69,
           "median_90": 3.99,
           "basket_id": "coffee"
         },
@@ -68,35 +68,11 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 26,
           "category": "7",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 26,
           "min_30_prior": 0.49,
           "median_90": 0.66,
           "basket_id": "yogurt"
-        },
-        {
-          "name": "Корнишони на кг",
-          "price": 0.79,
-          "retail": 2.59,
-          "claimed_pct": 69,
-          "category": "58",
-          "verdict": "green",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 60,
-          "min_30_prior": 2.25,
-          "median_90": 1.99
-        },
-        {
-          "name": "Портокали на кг",
-          "price": 0.6,
-          "retail": 1.53,
-          "claimed_pct": 61,
-          "category": "51",
-          "verdict": "green",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 52,
-          "min_30_prior": 0.69,
-          "median_90": 1.26
         },
         {
           "name": "Кроасан с нуга пълн. и лешник поръс",
@@ -105,7 +81,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 51,
           "category": "67",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 51,
           "min_30_prior": 0.37,
           "median_90": 0.75
@@ -117,7 +93,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 43,
           "category": "80",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 43,
           "min_30_prior": 1.59,
           "median_90": 2.79
@@ -129,10 +105,22 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 42,
           "category": "80",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 42,
           "min_30_prior": 1.49,
           "median_90": 2.55
+        },
+        {
+          "name": "Портокали на кг",
+          "price": 0.6,
+          "retail": 1.53,
+          "claimed_pct": 61,
+          "category": "51",
+          "verdict": "green",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 39,
+          "min_30_prior": 0.6,
+          "median_90": 0.99
         },
         {
           "name": "Свински гърди",
@@ -141,7 +129,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 35,
           "category": "27",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 35,
           "min_30_prior": 4.99,
           "median_90": 7.66
@@ -153,9 +141,9 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 33,
           "category": "73",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 33,
-          "min_30_prior": 0.79,
+          "min_30_prior": 0.53,
           "median_90": 0.79
         },
         {
@@ -165,7 +153,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 32,
           "category": "35",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 32,
           "min_30_prior": 1.69,
           "median_90": 2.5
@@ -177,7 +165,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 32,
           "category": "11",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 32,
           "min_30_prior": 6.39,
           "median_90": 9.45
@@ -189,9 +177,9 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 32,
           "category": "75",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 31,
-          "min_30_prior": 5.74,
+          "min_30_prior": 3.89,
           "median_90": 5.62
         },
         {
@@ -201,7 +189,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 24,
           "category": "46",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 24,
           "min_30_prior": 1.39,
           "median_90": 1.84
@@ -213,22 +201,10 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 22,
           "category": "33",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 22,
           "min_30_prior": 1.59,
           "median_90": 2.04
-        },
-        {
-          "name": "ROSO Прясно пил. бутче, ок. 0,65 кг",
-          "price": 4.69,
-          "retail": 5.92,
-          "claimed_pct": 21,
-          "category": "17",
-          "verdict": "green",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 21,
-          "min_30_prior": 4.69,
-          "median_90": 5.92
         },
         {
           "name": "Спагети от твърда пшеница",
@@ -237,9 +213,9 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 20,
           "category": "37",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 20,
-          "min_30_prior": 0.99,
+          "min_30_prior": 0.79,
           "median_90": 0.99
         },
         {
@@ -249,9 +225,9 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 20,
           "category": "48",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 20,
-          "min_30_prior": 0.81,
+          "min_30_prior": 0.65,
           "median_90": 0.81
         },
         {
@@ -261,9 +237,9 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 19,
           "category": "28",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 19,
-          "min_30_prior": 2.78,
+          "min_30_prior": 2.25,
           "median_90": 2.78
         },
         {
@@ -273,9 +249,9 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 16,
           "category": "49",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 16,
-          "min_30_prior": 2.49,
+          "min_30_prior": 2.09,
           "median_90": 2.49
         },
         {
@@ -285,9 +261,9 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 15,
           "category": "45",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 15,
-          "min_30_prior": 1.99,
+          "min_30_prior": 1.69,
           "median_90": 1.99
         },
         {
@@ -297,9 +273,9 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 15,
           "category": "11",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 15,
-          "min_30_prior": 9.71,
+          "min_30_prior": 8.25,
           "median_90": 9.71
         },
         {
@@ -309,23 +285,10 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 12,
           "category": "30",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 12,
           "min_30_prior": 12.99,
           "median_90": 14.79
-        },
-        {
-          "name": "Домати на клонка на кг",
-          "price": 1.39,
-          "retail": 2.69,
-          "claimed_pct": 48,
-          "category": "54",
-          "verdict": "yellow",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 46,
-          "min_30_prior": 1.39,
-          "median_90": 2.59,
-          "basket_id": "tomatoes"
         },
         {
           "name": "Картофи, четкани на кг",
@@ -334,7 +297,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 43,
           "category": "61",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 43,
           "min_30_prior": 0.45,
           "median_90": 0.79,
@@ -347,9 +310,9 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 30,
           "category": "70",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 30,
-          "min_30_prior": 3.79,
+          "min_30_prior": 2.65,
           "median_90": 3.79
         },
         {
@@ -359,9 +322,9 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 16,
           "category": "68",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 16,
-          "min_30_prior": 2.49,
+          "min_30_prior": 2.09,
           "median_90": 2.49
         },
         {
@@ -371,9 +334,9 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 15,
           "category": "9",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 15,
-          "min_30_prior": 7.66,
+          "min_30_prior": 6.49,
           "median_90": 7.66
         },
         {
@@ -383,9 +346,9 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 47,
           "category": "50",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 12,
-          "min_30_prior": 0.85,
+          "min_30_prior": 0.84,
           "median_90": 0.95
         },
         {
@@ -395,7 +358,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 36,
           "category": "61",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 1.85,
           "median_90": 1.85
         },
@@ -406,7 +369,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 2,
           "category": "28",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 7.99,
           "median_90": 7.99
         },
@@ -417,7 +380,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 19,
           "category": "3",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 19,
           "min_30_prior": 0.67,
           "median_90": 1.35,
@@ -430,7 +393,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "9",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 1,
           "min_30_prior": 5.39,
           "median_90": 7.25,
@@ -443,7 +406,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "11",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 11,
           "min_30_prior": 4.59,
           "median_90": 6.98
@@ -455,7 +418,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 2,
           "category": "53",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 0,
           "min_30_prior": 1.99,
           "median_90": 1.99
@@ -467,7 +430,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 4,
           "category": "59",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 0,
           "min_30_prior": 5.11,
           "median_90": 5.11
@@ -479,7 +442,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 22,
           "category": "56",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": -80,
           "min_30_prior": 0.49,
           "median_90": 0.55
@@ -488,10 +451,10 @@ window.SAVECHECK_BROCHURES = {
     },
     {
       "chain": "Kaufland",
-      "from_date": "2026-12-18",
+      "from_date": "2026-12-19",
       "is_stale": true,
       "total_promos": 500,
-      "total_before_cap": 524,
+      "total_before_cap": 539,
       "items": [
         {
           "name": "Маджаров Кисело Мляко 3,6%  400 гр ЗНП",
@@ -513,7 +476,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 79,
           "category": "69",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 49,
           "min_30_prior": 0.48,
           "median_90": 0.95
@@ -525,7 +488,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 67,
           "category": "46",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 49,
           "min_30_prior": 0.5,
           "median_90": 0.99
@@ -537,22 +500,10 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 55,
           "category": "69",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 36,
           "min_30_prior": 1.15,
           "median_90": 1.79
-        },
-        {
-          "name": "Lavazza CremaAroma кафе на зърна 1кг",
-          "price": 22.97,
-          "retail": 39.99,
-          "claimed_pct": 43,
-          "category": "71",
-          "verdict": "green",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 36,
-          "min_30_prior": 23.49,
-          "median_90": 35.99
         },
         {
           "name": "Млекарката Кр.масло 250гр",
@@ -561,10 +512,10 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": null,
           "category": "12",
           "verdict": "green",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 33,
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 29,
           "min_30_prior": 1.99,
-          "median_90": 2.99
+          "median_90": 2.79
         },
         {
           "name": "Млечен шоколад 80 г",
@@ -573,7 +524,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": null,
           "category": "69",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 27,
           "min_30_prior": 0.69,
           "median_90": 0.95
@@ -585,22 +536,10 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": null,
           "category": "69",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 27,
           "min_30_prior": 0.69,
           "median_90": 0.95
-        },
-        {
-          "name": "Ябълки Йонапринс кг",
-          "price": 0.59,
-          "retail": 1.53,
-          "claimed_pct": 61,
-          "category": "53",
-          "verdict": "green",
-          "observed_on": "2026-12-20",
-          "omnibus_pct": 25,
-          "min_30_prior": 0.59,
-          "median_90": 0.79
         },
         {
           "name": "Моркови кг",
@@ -609,22 +548,22 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 65,
           "category": "56",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 24,
           "min_30_prior": 0.45,
           "median_90": 0.59
         },
         {
-          "name": "LindtClassic мл.шок.,лешник&стафиди 100г",
-          "price": 2.29,
-          "retail": 3.68,
-          "claimed_pct": 38,
-          "category": "69",
+          "name": "Lavazza CremaAroma кафе на зърна 1кг",
+          "price": 22.97,
+          "retail": 39.99,
+          "claimed_pct": 43,
+          "category": "71",
           "verdict": "green",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 20,
-          "min_30_prior": 2.75,
-          "median_90": 2.87
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 23,
+          "min_30_prior": 22.97,
+          "median_90": 29.74
         },
         {
           "name": "Lindt Classic мл.шок. с мл.пълнеж 100г",
@@ -633,10 +572,46 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 38,
           "category": "69",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 18,
-          "min_30_prior": 2.75,
-          "median_90": 2.785
+          "min_30_prior": 2.29,
+          "median_90": 2.78
+        },
+        {
+          "name": "LindtClassic мл.шок.,лешник&стафиди 100г",
+          "price": 2.29,
+          "retail": 3.68,
+          "claimed_pct": 38,
+          "category": "69",
+          "verdict": "green",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 18,
+          "min_30_prior": 2.29,
+          "median_90": 2.79
+        },
+        {
+          "name": "Житен път Biskvitko бисквити ванилия330г",
+          "price": 0.82,
+          "retail": 0.82,
+          "claimed_pct": null,
+          "category": "66",
+          "verdict": "green",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 18,
+          "min_30_prior": 0.82,
+          "median_90": 1.005
+        },
+        {
+          "name": "Lindt Lindor Пистачио шоколад 100 г",
+          "price": 2.29,
+          "retail": 2.99,
+          "claimed_pct": 23,
+          "category": "69",
+          "verdict": "green",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 17,
+          "min_30_prior": 2.29,
+          "median_90": 2.765
         },
         {
           "name": "ETHNO Шардоне 0,75л",
@@ -699,61 +674,13 @@ window.SAVECHECK_BROCHURES = {
           "median_90": 4.79
         },
         {
-          "name": "Milka шоколад Cream and Biscuit 100 г",
-          "price": 1.39,
-          "retail": 2.45,
-          "claimed_pct": 43,
-          "category": "69",
-          "verdict": "green",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 14,
-          "min_30_prior": 1.39,
-          "median_90": 1.62
-        },
-        {
-          "name": "Milka шоколад Yoghurt 100 г",
-          "price": 1.39,
-          "retail": 2.45,
-          "claimed_pct": 43,
-          "category": "69",
-          "verdict": "green",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 14,
-          "min_30_prior": 1.39,
-          "median_90": 1.62
-        },
-        {
-          "name": "Milka млечен шоколад 90 г",
-          "price": 1.39,
-          "retail": 2.45,
-          "claimed_pct": 43,
-          "category": "69",
-          "verdict": "green",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 14,
-          "min_30_prior": 1.39,
-          "median_90": 1.62
-        },
-        {
-          "name": "Milka млечен шокол.с ягода кис.мляко100г",
-          "price": 1.39,
-          "retail": 2.45,
-          "claimed_pct": 43,
-          "category": "69",
-          "verdict": "green",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 14,
-          "min_30_prior": 1.39,
-          "median_90": 1.62
-        },
-        {
           "name": "Aroma мокри кърпички Blueberry 15 бр",
           "price": 0.39,
           "retail": 0.51,
           "claimed_pct": 24,
           "category": "84",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 13,
           "min_30_prior": 0.39,
           "median_90": 0.45
@@ -765,10 +692,22 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 24,
           "category": "84",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 13,
           "min_30_prior": 0.39,
           "median_90": 0.45
+        },
+        {
+          "name": "Happy Fresh мокри кърпи 15бр. микс",
+          "price": 0.13,
+          "retail": 0.31,
+          "claimed_pct": 58,
+          "category": "84",
+          "verdict": "green",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 13,
+          "min_30_prior": 0.15,
+          "median_90": 0.15
         },
         {
           "name": "Булгарче Кисело мляко 2% 400 гр",
@@ -783,27 +722,15 @@ window.SAVECHECK_BROCHURES = {
           "median_90": 0.55
         },
         {
-          "name": "Мilka Choco Кроасан шоколад 50г",
-          "price": 0.69,
-          "retail": 1.02,
-          "claimed_pct": 32,
-          "category": "67",
-          "verdict": "green",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 10,
-          "min_30_prior": 0.75,
-          "median_90": 0.77
-        },
-        {
           "name": "Своге млечен шоколад 80г",
           "price": 0.89,
           "retail": 1.48,
           "claimed_pct": 40,
           "category": "69",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 10,
-          "min_30_prior": 0.99,
+          "min_30_prior": 0.89,
           "median_90": 0.99
         },
         {
@@ -819,16 +746,64 @@ window.SAVECHECK_BROCHURES = {
           "median_90": 1.64
         },
         {
+          "name": "#Селска вита баничка със сирене 120г",
+          "price": 0.45,
+          "retail": 0.94,
+          "claimed_pct": 52,
+          "category": "68",
+          "verdict": "green",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 8,
+          "min_30_prior": 0.45,
+          "median_90": 0.49
+        },
+        {
+          "name": "#Селска вита баничка сирене/спанак 120г",
+          "price": 0.45,
+          "retail": 0.94,
+          "claimed_pct": 52,
+          "category": "68",
+          "verdict": "green",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 8,
+          "min_30_prior": 0.45,
+          "median_90": 0.49
+        },
+        {
+          "name": "Мilka Choco Кроасан шоколад 50г",
+          "price": 0.69,
+          "retail": 1.02,
+          "claimed_pct": 32,
+          "category": "67",
+          "verdict": "green",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 8,
+          "min_30_prior": 0.69,
+          "median_90": 0.75
+        },
+        {
           "name": "NN Хляб Добруджа нарязан 500 г",
           "price": 0.59,
           "retail": 0.79,
           "claimed_pct": 25,
           "category": "2",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 0.59,
           "median_90": 0.61,
           "basket_id": "bread"
+        },
+        {
+          "name": "Домати на клонка кг",
+          "price": 1.99,
+          "retail": 3.29,
+          "claimed_pct": 40,
+          "category": "54",
+          "verdict": "gray",
+          "observed_on": "2026-12-22",
+          "min_30_prior": 1.89,
+          "median_90": 1.99,
+          "basket_id": "tomatoes"
         },
         {
           "name": "Саяна Краве масло 82% масл 250г",
@@ -837,7 +812,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": null,
           "category": "12",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 2.29,
           "median_90": 2.39,
           "basket_id": "butter"
@@ -849,7 +824,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 35,
           "category": "17",
           "verdict": "gray",
-          "observed_on": "2026-12-18",
+          "observed_on": "2026-12-22",
           "min_30_prior": 1.79,
           "median_90": 1.99,
           "basket_id": "chicken"
@@ -861,7 +836,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 14,
           "category": "16",
           "verdict": "gray",
-          "observed_on": "2026-12-20",
+          "observed_on": "2026-12-22",
           "min_30_prior": 5.29,
           "median_90": 5.69,
           "basket_id": "chicken"
@@ -897,8 +872,8 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 38,
           "category": "61",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
-          "min_30_prior": 0.39,
+          "observed_on": "2026-12-22",
+          "min_30_prior": 0.49,
           "median_90": 0.49,
           "basket_id": "potato"
         },
@@ -921,7 +896,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 25,
           "category": "2",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 0.59,
           "median_90": 0.61,
           "basket_id": "bread"
@@ -933,7 +908,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 25,
           "category": "2",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 0.59,
           "median_90": 0.61,
           "basket_id": "bread"
@@ -945,7 +920,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 25,
           "category": "2",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 0.59,
           "median_90": 0.61,
           "basket_id": "bread"
@@ -957,7 +932,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 25,
           "category": "2",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 0.59,
           "median_90": 0.61,
           "basket_id": "bread"
@@ -969,7 +944,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 25,
           "category": "2",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 0.59,
           "median_90": 0.61,
           "basket_id": "bread"
@@ -981,7 +956,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 25,
           "category": "2",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 0.59,
           "median_90": 0.61,
           "basket_id": "bread"
@@ -993,7 +968,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": null,
           "category": "2",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 0.64,
           "median_90": 0.64,
           "basket_id": "bread"
@@ -1005,7 +980,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 39,
           "category": "53",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 0.59,
           "median_90": 0.79,
           "basket_id": "apple"
@@ -1017,7 +992,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": null,
           "category": "2",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 0.64,
           "median_90": 0.64,
           "basket_id": "bread"
@@ -1029,7 +1004,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": null,
           "category": "2",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 0.64,
           "median_90": 0.64,
           "basket_id": "bread"
@@ -1041,7 +1016,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 40,
           "category": "61",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 0.49,
           "median_90": 0.59,
           "basket_id": "potato"
@@ -1065,7 +1040,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 33,
           "category": "54",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 1.69,
           "median_90": 1.99,
           "basket_id": "tomatoes"
@@ -1102,7 +1077,7 @@ window.SAVECHECK_BROCHURES = {
           "category": "1",
           "verdict": "gray",
           "observed_on": "2026-12-20",
-          "min_30_prior": 0.57,
+          "min_30_prior": 0.58,
           "median_90": 0.615,
           "basket_id": "bread"
         },
@@ -1114,7 +1089,7 @@ window.SAVECHECK_BROCHURES = {
           "category": "1",
           "verdict": "gray",
           "observed_on": "2026-12-20",
-          "min_30_prior": 0.57,
+          "min_30_prior": 0.58,
           "median_90": 0.615,
           "basket_id": "bread"
         },
@@ -1126,7 +1101,7 @@ window.SAVECHECK_BROCHURES = {
           "category": "1",
           "verdict": "gray",
           "observed_on": "2026-12-20",
-          "min_30_prior": 0.57,
+          "min_30_prior": 0.58,
           "median_90": 0.615,
           "basket_id": "bread"
         },
@@ -1138,7 +1113,7 @@ window.SAVECHECK_BROCHURES = {
           "category": "1",
           "verdict": "gray",
           "observed_on": "2026-12-20",
-          "min_30_prior": 0.57,
+          "min_30_prior": 0.58,
           "median_90": 0.615,
           "basket_id": "bread"
         },
@@ -1150,7 +1125,7 @@ window.SAVECHECK_BROCHURES = {
           "category": "1",
           "verdict": "gray",
           "observed_on": "2026-12-20",
-          "min_30_prior": 0.57,
+          "min_30_prior": 0.58,
           "median_90": 0.615,
           "basket_id": "bread"
         },
@@ -1162,7 +1137,7 @@ window.SAVECHECK_BROCHURES = {
           "category": "1",
           "verdict": "gray",
           "observed_on": "2026-12-20",
-          "min_30_prior": 0.57,
+          "min_30_prior": 0.58,
           "median_90": 0.65,
           "basket_id": "bread"
         },
@@ -1186,7 +1161,7 @@ window.SAVECHECK_BROCHURES = {
           "category": "1",
           "verdict": "gray",
           "observed_on": "2026-12-20",
-          "min_30_prior": 0.57,
+          "min_30_prior": 0.58,
           "median_90": 0.58,
           "basket_id": "bread"
         },
@@ -1198,7 +1173,7 @@ window.SAVECHECK_BROCHURES = {
           "category": "1",
           "verdict": "gray",
           "observed_on": "2026-12-20",
-          "min_30_prior": 0.57,
+          "min_30_prior": 0.58,
           "median_90": 0.615,
           "basket_id": "bread"
         },
@@ -1215,18 +1190,6 @@ window.SAVECHECK_BROCHURES = {
           "basket_id": "chicken"
         },
         {
-          "name": "Балкан Био Кисело мляко 3,6% 400 г",
-          "price": 1.25,
-          "retail": 1.55,
-          "claimed_pct": 19,
-          "category": "7",
-          "verdict": "gray",
-          "observed_on": "2026-12-19",
-          "min_30_prior": 1.25,
-          "median_90": 1.25,
-          "basket_id": "yogurt"
-        },
-        {
           "name": "Ръжен хляб 600г",
           "price": 0.99,
           "retail": 1.84,
@@ -1234,7 +1197,7 @@ window.SAVECHECK_BROCHURES = {
           "category": "3",
           "verdict": "gray",
           "observed_on": "2026-12-20",
-          "min_30_prior": 0.89,
+          "min_30_prior": 0.99,
           "median_90": 0.99,
           "basket_id": "bread"
         },
@@ -1245,7 +1208,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 17,
           "category": "70",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 3.59,
           "median_90": 3.59,
           "basket_id": "coffee"
@@ -1257,7 +1220,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": null,
           "category": "6",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 1.02,
           "median_90": 1.22,
           "basket_id": "milk"
@@ -1269,7 +1232,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": null,
           "category": "2",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 0.64,
           "median_90": 0.64,
           "basket_id": "bread"
@@ -1281,7 +1244,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": null,
           "category": "2",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 0.64,
           "median_90": 0.64,
           "basket_id": "bread"
@@ -1293,7 +1256,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": null,
           "category": "2",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 0.64,
           "median_90": 0.64,
           "basket_id": "bread"
@@ -1305,7 +1268,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": null,
           "category": "2",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 0.64,
           "median_90": 0.64,
           "basket_id": "bread"
@@ -1317,7 +1280,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": null,
           "category": "73",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 2.04,
           "median_90": 2.04,
           "basket_id": "water"
@@ -1329,7 +1292,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": null,
           "category": "38",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 0.95,
           "median_90": 0.95,
           "basket_id": "sugar"
@@ -1341,7 +1304,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": null,
           "category": "42",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 1.42,
           "median_90": 1.42,
           "basket_id": "oil"
@@ -1353,7 +1316,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": null,
           "category": "42",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 1.42,
           "median_90": 1.42,
           "basket_id": "oil"
@@ -1365,7 +1328,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": null,
           "category": "42",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 1.42,
           "median_90": 1.42,
           "basket_id": "oil"
@@ -1377,7 +1340,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": null,
           "category": "42",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 1.42,
           "median_90": 1.42,
           "basket_id": "oil"
@@ -1389,7 +1352,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": null,
           "category": "40",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 0.55,
           "median_90": 0.55,
           "basket_id": "flour"
@@ -1413,7 +1376,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 10,
           "category": "11",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 6.89,
           "median_90": 6.89,
           "basket_id": "cheese"
@@ -1429,18 +1392,6 @@ window.SAVECHECK_BROCHURES = {
           "min_30_prior": 0.89,
           "median_90": 0.89,
           "basket_id": "yogurt"
-        },
-        {
-          "name": "Вълчев краве масло 250 гр фолио",
-          "price": 4.75,
-          "retail": 5.93,
-          "claimed_pct": 20,
-          "category": "12",
-          "verdict": "gray",
-          "observed_on": "2026-12-18",
-          "min_30_prior": 4.35,
-          "median_90": 4.35,
-          "basket_id": "butter"
         },
         {
           "name": "Хоризонт Кокоши яйца М 10бр подови",
@@ -1473,7 +1424,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 12,
           "category": "11",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 7.49,
           "median_90": 7.49,
           "basket_id": "cheese"
@@ -1485,7 +1436,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": null,
           "category": "40",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 0.59,
           "median_90": 0.59,
           "basket_id": "flour"
@@ -1497,7 +1448,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 7,
           "category": "11",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 6.75,
           "median_90": 6.75,
           "basket_id": "cheese"
@@ -1509,7 +1460,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "7",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 0.75,
           "median_90": 0.75,
           "basket_id": "yogurt"
@@ -1521,7 +1472,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "9",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 4.99,
           "median_90": 4.99,
           "basket_id": "feta"
@@ -1557,10 +1508,21 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": null,
           "category": "40",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 1.6,
           "median_90": 1.6,
           "basket_id": "flour"
+        },
+        {
+          "name": "Ябълки Йонапринс кг",
+          "price": 0.79,
+          "retail": 1.53,
+          "claimed_pct": 48,
+          "category": "53",
+          "verdict": "gray",
+          "observed_on": "2026-12-22",
+          "min_30_prior": 0.59,
+          "median_90": 0.79
         },
         {
           "name": "Черни маслини Супер,Супер Мамут81/90 2,5",
@@ -1569,7 +1531,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 43,
           "category": "62",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 4.09,
           "median_90": 4.09
         },
@@ -1580,7 +1542,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 10,
           "category": "10",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 10.79,
           "median_90": 10.55
         },
@@ -1594,6 +1556,17 @@ window.SAVECHECK_BROCHURES = {
           "observed_on": "2026-12-20",
           "min_30_prior": 5.59,
           "median_90": 5.59
+        },
+        {
+          "name": "Натурални маслини Супер Колосал 111/120",
+          "price": 3.99,
+          "retail": 6.9,
+          "claimed_pct": 42,
+          "category": "62",
+          "verdict": "gray",
+          "observed_on": "2026-12-22",
+          "min_30_prior": 3.99,
+          "median_90": 4.24
         },
         {
           "name": "Кроасан с шунка и кашкавал 95г",
@@ -1613,7 +1586,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 40,
           "category": "45",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 0.75,
           "median_90": 0.75
         },
@@ -1657,9 +1630,9 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 27,
           "category": "67",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 0.53,
-          "median_90": 0.55
+          "median_90": 0.57
         },
         {
           "name": "7 DAYS Double Кроасан ванилия&вишна 92г",
@@ -1668,9 +1641,9 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 27,
           "category": "67",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 0.53,
-          "median_90": 0.55
+          "median_90": 0.57
         },
         {
           "name": "7 DAYS Кроасан Мах с какао 92г",
@@ -1679,9 +1652,9 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 27,
           "category": "67",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 0.53,
-          "median_90": 0.55
+          "median_90": 0.57
         },
         {
           "name": "7 Days Кроасан Мах крем Брюле 92г",
@@ -1690,9 +1663,9 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 27,
           "category": "67",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 0.53,
-          "median_90": 0.55
+          "median_90": 0.57
         },
         {
           "name": "7 DAYS Кроасан Мах крем лешник 92г",
@@ -1701,9 +1674,9 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 27,
           "category": "67",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 0.53,
-          "median_90": 0.55
+          "median_90": 0.57
         },
         {
           "name": "7 DAYS Double Кроасан ванилия&ягода 92г",
@@ -1712,9 +1685,9 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 27,
           "category": "67",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 0.53,
-          "median_90": 0.55
+          "median_90": 0.57
         },
         {
           "name": "Деком Салам луканков Амбарица, 300г,вак.",
@@ -1723,7 +1696,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 12,
           "category": "27",
           "verdict": "gray",
-          "observed_on": "2026-12-20",
+          "observed_on": "2026-12-22",
           "min_30_prior": 1.79,
           "median_90": 2.05
         },
@@ -1734,7 +1707,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 10,
           "category": "71",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 29.69,
           "median_90": 29.69
         },
@@ -1745,7 +1718,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 10,
           "category": "71",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 29.69,
           "median_90": 29.69
         },
@@ -1778,7 +1751,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 36,
           "category": "49",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 3.39,
           "median_90": 2.7
         },
@@ -1789,9 +1762,9 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 27,
           "category": "67",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 0.53,
-          "median_90": 0.55
+          "median_90": 0.57
         },
         {
           "name": "Melissa Кус кус 500г",
@@ -1822,7 +1795,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 46,
           "category": "18",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 2.99,
           "median_90": 3.49
         },
@@ -1877,7 +1850,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 24,
           "category": "12",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 1.95,
           "median_90": 1.95
         },
@@ -1910,29 +1883,29 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": null,
           "category": "7",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 0.39,
           "median_90": 0.45
         },
         {
           "name": "КЕН Кренвирши ~ 3 кг",
           "price": 5.09,
-          "retail": 0.0,
-          "claimed_pct": null,
+          "retail": 7.36,
+          "claimed_pct": 31,
           "category": "26",
           "verdict": "gray",
-          "observed_on": "2026-12-19",
+          "observed_on": "2026-12-22",
           "min_30_prior": 4.99,
           "median_90": 5.09
         },
         {
           "name": "Фамилия Точени кори 500 гр",
-          "price": 1.59,
+          "price": 1.69,
           "retail": 2.25,
-          "claimed_pct": 29,
+          "claimed_pct": 25,
           "category": "5",
           "verdict": "gray",
-          "observed_on": "2026-12-20",
+          "observed_on": "2026-12-22",
           "min_30_prior": 1.59,
           "median_90": 1.65
         },
@@ -1998,7 +1971,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 28,
           "category": "74",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 0.76,
           "median_90": 0.91
         },
@@ -2009,8 +1982,8 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 38,
           "category": "69",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
-          "min_30_prior": 2.75,
+          "observed_on": "2026-12-22",
+          "min_30_prior": 2.29,
           "median_90": 2.75
         },
         {
@@ -2020,8 +1993,8 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 23,
           "category": "69",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
-          "min_30_prior": 2.75,
+          "observed_on": "2026-12-22",
+          "min_30_prior": 2.29,
           "median_90": 2.75
         },
         {
@@ -2031,7 +2004,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": null,
           "category": "44",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 0.75,
           "median_90": 0.75
         },
@@ -2053,9 +2026,9 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 67,
           "category": "51",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 0.59,
-          "median_90": 1.15
+          "median_90": 1.07
         },
         {
           "name": "Lindt Lindor мл.шок. солен карамел 100 г",
@@ -2064,8 +2037,8 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 23,
           "category": "69",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
-          "min_30_prior": 1.85,
+          "observed_on": "2026-12-22",
+          "min_30_prior": 2.29,
           "median_90": 2.75
         },
         {
@@ -2075,7 +2048,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 26,
           "category": "27",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 2.29,
           "median_90": 2.29
         },
@@ -2086,9 +2059,9 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 27,
           "category": "67",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 0.53,
-          "median_90": 0.55
+          "median_90": 0.57
         },
         {
           "name": "Melissa Орзо мидиум 500г",
@@ -2108,9 +2081,9 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 27,
           "category": "67",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 0.53,
-          "median_90": 0.55
+          "median_90": 0.57
         },
         {
           "name": "K-Bio пюре спагети,дом.моц. 8м+ 220 г",
@@ -2119,20 +2092,9 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 13,
           "category": "64",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 1.09,
           "median_90": 1.09
-        },
-        {
-          "name": "Lindt Lindor Пистачио шоколад 100 г",
-          "price": 2.29,
-          "retail": 2.99,
-          "claimed_pct": 23,
-          "category": "69",
-          "verdict": "gray",
-          "observed_on": "2026-12-21",
-          "min_30_prior": 2.75,
-          "median_90": 2.78
         },
         {
           "name": "MelittaCaféBarSelКафеЗърнаEspressoCl.1кг",
@@ -2141,7 +2103,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 10,
           "category": "71",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 29.69,
           "median_90": 29.69
         },
@@ -2163,7 +2125,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 23,
           "category": "81",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 3.29,
           "median_90": 3.29
         },
@@ -2185,7 +2147,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 23,
           "category": "30",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 9.59,
           "median_90": 9.59
         },
@@ -2196,7 +2158,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 10,
           "category": "9",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 7.55,
           "median_90": 7.55
         },
@@ -2207,9 +2169,9 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 27,
           "category": "67",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 0.53,
-          "median_90": 0.55
+          "median_90": 0.57
         },
         {
           "name": "Aquafresh паста за зъби White Renew 75мл",
@@ -2229,7 +2191,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 40,
           "category": "62",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 3.99,
           "median_90": 3.99
         },
@@ -2240,8 +2202,8 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 23,
           "category": "69",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
-          "min_30_prior": 1.89,
+          "observed_on": "2026-12-22",
+          "min_30_prior": 2.29,
           "median_90": 2.75
         },
         {
@@ -2251,8 +2213,8 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 23,
           "category": "69",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
-          "min_30_prior": 2.75,
+          "observed_on": "2026-12-22",
+          "min_30_prior": 2.29,
           "median_90": 2.75
         },
         {
@@ -2262,8 +2224,8 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 23,
           "category": "69",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
-          "min_30_prior": 2.75,
+          "observed_on": "2026-12-22",
+          "min_30_prior": 2.29,
           "median_90": 2.75
         },
         {
@@ -2273,8 +2235,8 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": null,
           "category": "66",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
-          "min_30_prior": 0.45,
+          "observed_on": "2026-12-22",
+          "min_30_prior": 0.65,
           "median_90": 0.65
         },
         {
@@ -2284,7 +2246,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 7,
           "category": "30",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 9.19,
           "median_90": 9.59
         },
@@ -2295,7 +2257,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 43,
           "category": "69",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 1.39,
           "median_90": 1.39
         },
@@ -2306,7 +2268,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 43,
           "category": "69",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 1.09,
           "median_90": 1.39
         },
@@ -2317,7 +2279,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 43,
           "category": "69",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 1.39,
           "median_90": 1.39
         },
@@ -2328,7 +2290,18 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 43,
           "category": "69",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
+          "min_30_prior": 1.39,
+          "median_90": 1.39
+        },
+        {
+          "name": "Milka шоколад Cream and Biscuit 100 г",
+          "price": 1.39,
+          "retail": 2.45,
+          "claimed_pct": 43,
+          "category": "69",
+          "verdict": "gray",
+          "observed_on": "2026-12-22",
           "min_30_prior": 1.39,
           "median_90": 1.39
         },
@@ -2339,7 +2312,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 46,
           "category": "18",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 2.99,
           "median_90": 3.49
         },
@@ -2350,7 +2323,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 56,
           "category": "27",
           "verdict": "gray",
-          "observed_on": "2026-12-20",
+          "observed_on": "2026-12-22",
           "min_30_prior": 2.79,
           "median_90": 2.79
         },
@@ -2372,7 +2345,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 43,
           "category": "69",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 1.39,
           "median_90": 1.39
         },
@@ -2383,7 +2356,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 43,
           "category": "69",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 1.39,
           "median_90": 1.39
         },
@@ -2394,7 +2367,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 43,
           "category": "69",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 1.39,
           "median_90": 1.39
         },
@@ -2405,9 +2378,31 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 30,
           "category": "27",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 10.49,
           "median_90": 10.49
+        },
+        {
+          "name": "Milka шоколад Yoghurt 100 г",
+          "price": 1.39,
+          "retail": 2.45,
+          "claimed_pct": 43,
+          "category": "69",
+          "verdict": "gray",
+          "observed_on": "2026-12-22",
+          "min_30_prior": 1.39,
+          "median_90": 1.39
+        },
+        {
+          "name": "Milka млечен шоколад 90 г",
+          "price": 1.39,
+          "retail": 2.45,
+          "claimed_pct": 43,
+          "category": "69",
+          "verdict": "gray",
+          "observed_on": "2026-12-22",
+          "min_30_prior": 1.39,
+          "median_90": 1.39
         },
         {
           "name": "Vedenemo Скумрия 100-125, кг",
@@ -2416,7 +2411,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 35,
           "category": "29",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 2.29,
           "median_90": 2.49
         },
@@ -2427,9 +2422,9 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 10,
           "category": "70",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 6.44,
-          "median_90": 7.09
+          "median_90": 7.69
         },
         {
           "name": "Milka Bubbly млечен аеро шоколад 90г",
@@ -2438,9 +2433,20 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 43,
           "category": "69",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 1.39,
           "median_90": 1.39
+        },
+        {
+          "name": "БРЕЙ! Петрохан, вакуум, кг.",
+          "price": 10.22,
+          "retail": 12.78,
+          "claimed_pct": 20,
+          "category": "27",
+          "verdict": "gray",
+          "observed_on": "2026-12-22",
+          "min_30_prior": 10.22,
+          "median_90": 10.22
         },
         {
           "name": "Tea moments Био чай маточина 30г",
@@ -2449,7 +2455,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 50,
           "category": "72",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 1.8,
           "median_90": 1.8
         },
@@ -2460,7 +2466,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 43,
           "category": "69",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 1.39,
           "median_90": 1.39
         },
@@ -2471,9 +2477,9 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 10,
           "category": "70",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 6.44,
-          "median_90": 7.09
+          "median_90": 7.69
         },
         {
           "name": "Melitta CaféBar Espr.мл.кафеClassic250г",
@@ -2482,9 +2488,9 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 10,
           "category": "70",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 6.44,
-          "median_90": 7.09
+          "median_90": 7.69
         },
         {
           "name": "Primofish Замразена скумрия кг",
@@ -2504,7 +2510,18 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 43,
           "category": "69",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
+          "min_30_prior": 1.39,
+          "median_90": 1.39
+        },
+        {
+          "name": "Milka млечен шокол.с ягода кис.мляко100г",
+          "price": 1.39,
+          "retail": 2.45,
+          "claimed_pct": 43,
+          "category": "69",
+          "verdict": "gray",
+          "observed_on": "2026-12-22",
           "min_30_prior": 1.39,
           "median_90": 1.39
         },
@@ -2515,31 +2532,20 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 32,
           "category": "26",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 5.29,
           "median_90": 5.29
         },
         {
           "name": "Шуменско Светло пиво 4,8% 2л PET",
-          "price": 1.15,
+          "price": 0.97,
           "retail": 1.67,
-          "claimed_pct": 31,
+          "claimed_pct": 42,
           "category": "74",
           "verdict": "gray",
-          "observed_on": "2026-12-20",
+          "observed_on": "2026-12-22",
           "min_30_prior": 0.81,
           "median_90": 0.98
-        },
-        {
-          "name": "Lavazza Suerte кафе на зърна 1 кг",
-          "price": 14.59,
-          "retail": 21.47,
-          "claimed_pct": 32,
-          "category": "71",
-          "verdict": "gray",
-          "observed_on": "2026-12-19",
-          "min_30_prior": 14.59,
-          "median_90": 14.59
         },
         {
           "name": "Chateau Karnobat Мерло 0,75 л",
@@ -2548,18 +2554,18 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 6,
           "category": "76",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 4.09,
           "median_90": 4.09
         },
         {
           "name": "БРЕЙ! Филе Елена, кг. вакуум",
-          "price": 17.17,
+          "price": 16.99,
           "retail": 21.47,
-          "claimed_pct": 20,
+          "claimed_pct": 21,
           "category": "27",
           "verdict": "gray",
-          "observed_on": "2026-12-20",
+          "observed_on": "2026-12-22",
           "min_30_prior": 16.99,
           "median_90": 17.17
         },
@@ -2570,7 +2576,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 32,
           "category": "71",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 19.99,
           "median_90": 19.99
         },
@@ -2592,7 +2598,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 30,
           "category": "69",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 1.79,
           "median_90": 1.79
         },
@@ -2603,7 +2609,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 6,
           "category": "76",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 8.99,
           "median_90": 11.59
         },
@@ -2614,7 +2620,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 31,
           "category": "26",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 3.99,
           "median_90": 3.99
         },
@@ -2636,7 +2642,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 22,
           "category": "62",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 3.39,
           "median_90": 3.99
         },
@@ -2658,7 +2664,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 20,
           "category": "69",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 1.59,
           "median_90": 1.59
         },
@@ -2669,7 +2675,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 20,
           "category": "69",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 1.59,
           "median_90": 1.59
         },
@@ -2680,7 +2686,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 31,
           "category": "26",
           "verdict": "gray",
-          "observed_on": "2026-12-20",
+          "observed_on": "2026-12-22",
           "min_30_prior": 4.59,
           "median_90": 4.59
         },
@@ -2691,7 +2697,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": null,
           "category": "64",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 0.84,
           "median_90": 0.84
         },
@@ -2702,18 +2708,29 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 55,
           "category": "50",
           "verdict": "gray",
-          "observed_on": "2026-12-20",
+          "observed_on": "2026-12-22",
           "min_30_prior": 0.89,
-          "median_90": 0.99
+          "median_90": 0.97
+        },
+        {
+          "name": "Картофи сладки кг",
+          "price": 1.29,
+          "retail": 1.85,
+          "claimed_pct": 30,
+          "category": "61",
+          "verdict": "gray",
+          "observed_on": "2026-12-22",
+          "min_30_prior": 1.25,
+          "median_90": 1.29
         },
         {
           "name": "3/КФМ Луканков салам Закуска, 600 г",
-          "price": 6.89,
+          "price": 7.19,
           "retail": 11.15,
-          "claimed_pct": 38,
+          "claimed_pct": 36,
           "category": "27",
           "verdict": "gray",
-          "observed_on": "2026-12-20",
+          "observed_on": "2026-12-22",
           "min_30_prior": 6.89,
           "median_90": 7.19
         },
@@ -2725,7 +2742,7 @@ window.SAVECHECK_BROCHURES = {
           "category": "27",
           "verdict": "gray",
           "observed_on": "2026-12-20",
-          "min_30_prior": 22.25,
+          "min_30_prior": 23.0,
           "median_90": 23.0
         },
         {
@@ -2738,6 +2755,17 @@ window.SAVECHECK_BROCHURES = {
           "observed_on": "2026-12-20",
           "min_30_prior": 2.55,
           "median_90": 2.55
+        },
+        {
+          "name": "3/Деликатес 2 Салам Телешки 300гр, SB",
+          "price": 2.35,
+          "retail": 2.76,
+          "claimed_pct": 15,
+          "category": "27",
+          "verdict": "gray",
+          "observed_on": "2026-12-22",
+          "min_30_prior": 2.35,
+          "median_90": 2.35
         },
         {
           "name": "Мегдана Колбас Камчия 1 кг",
@@ -2779,7 +2807,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 35,
           "category": "26",
           "verdict": "gray",
-          "observed_on": "2026-12-19",
+          "observed_on": "2026-12-22",
           "min_30_prior": 2.69,
           "median_90": 2.69
         },
@@ -2801,7 +2829,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 18,
           "category": "12",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 1.69,
           "median_90": 1.79
         },
@@ -2812,9 +2840,9 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "30",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 7.49,
-          "median_90": 7.49
+          "median_90": 7.54
         },
         {
           "name": "Loacker млечен шоколад 87 г",
@@ -2823,7 +2851,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 20,
           "category": "69",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 1.99,
           "median_90": 1.99
         },
@@ -2840,12 +2868,12 @@ window.SAVECHECK_BROCHURES = {
         },
         {
           "name": "Браво Дебърцини, нас, кг",
-          "price": 5.29,
+          "price": 5.09,
           "retail": 7.69,
-          "claimed_pct": 31,
+          "claimed_pct": 34,
           "category": "26",
           "verdict": "gray",
-          "observed_on": "2026-12-20",
+          "observed_on": "2026-12-22",
           "min_30_prior": 5.09,
           "median_90": 5.19
         },
@@ -2856,7 +2884,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 22,
           "category": "82",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 1.19,
           "median_90": 1.19
         },
@@ -2867,7 +2895,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 22,
           "category": "81",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 0.59,
           "median_90": 0.59
         },
@@ -2878,7 +2906,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 22,
           "category": "81",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 0.8,
           "median_90": 0.8
         },
@@ -2889,7 +2917,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 22,
           "category": "82",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 0.99,
           "median_90": 0.99
         },
@@ -2900,7 +2928,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 22,
           "category": "82",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 1.59,
           "median_90": 1.59
         },
@@ -2911,7 +2939,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 22,
           "category": "82",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 0.99,
           "median_90": 0.99
         },
@@ -2922,7 +2950,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 22,
           "category": "81",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 0.8,
           "median_90": 0.8
         },
@@ -2933,7 +2961,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 20,
           "category": "82",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 0.79,
           "median_90": 0.79
         },
@@ -2944,7 +2972,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 9,
           "category": "82",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 1.15,
           "median_90": 1.15
         },
@@ -2988,7 +3016,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 22,
           "category": "27",
           "verdict": "gray",
-          "observed_on": "2026-12-20",
+          "observed_on": "2026-12-22",
           "min_30_prior": 1.99,
           "median_90": 1.99
         },
@@ -2999,7 +3027,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 14,
           "category": "27",
           "verdict": "gray",
-          "observed_on": "2026-12-20",
+          "observed_on": "2026-12-22",
           "min_30_prior": 1.45,
           "median_90": 1.48
         },
@@ -3021,7 +3049,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 6,
           "category": "76",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 5.99,
           "median_90": 5.99
         },
@@ -3032,7 +3060,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 6,
           "category": "75",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 5.99,
           "median_90": 5.99
         },
@@ -3043,7 +3071,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 6,
           "category": "75",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 5.99,
           "median_90": 5.99
         },
@@ -3054,7 +3082,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 6,
           "category": "76",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 5.99,
           "median_90": 5.99
         },
@@ -3065,7 +3093,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 6,
           "category": "76",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 5.99,
           "median_90": 5.99
         },
@@ -3087,20 +3115,20 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 20,
           "category": "8",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 7.65,
           "median_90": 7.65
         },
         {
           "name": "2/Майстор Цветко Бекон Мастер,форм.вак",
-          "price": 10.04,
+          "price": 9.89,
           "retail": 13.39,
-          "claimed_pct": 25,
+          "claimed_pct": 26,
           "category": "27",
           "verdict": "gray",
-          "observed_on": "2026-12-20",
+          "observed_on": "2026-12-22",
           "min_30_prior": 10.04,
-          "median_90": 10.04
+          "median_90": 9.965
         },
         {
           "name": "PIXELS Шардоне 0,75л ЗГУ",
@@ -3109,7 +3137,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 22,
           "category": "75",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 6.99,
           "median_90": 6.99
         },
@@ -3120,7 +3148,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 23,
           "category": "75",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 6.99,
           "median_90": 6.99
         },
@@ -3131,8 +3159,8 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 29,
           "category": "66",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
-          "min_30_prior": 0.95,
+          "observed_on": "2026-12-22",
+          "min_30_prior": 0.89,
           "median_90": 0.95
         },
         {
@@ -3169,13 +3197,24 @@ window.SAVECHECK_BROCHURES = {
           "median_90": 3.59
         },
         {
+          "name": "БРЕЙ! Шпек сух Стара планина 250 г.",
+          "price": 2.55,
+          "retail": 3.32,
+          "claimed_pct": 23,
+          "category": "28",
+          "verdict": "gray",
+          "observed_on": "2026-12-22",
+          "min_30_prior": 2.55,
+          "median_90": 2.55
+        },
+        {
           "name": "Витa баница със сирене и извара 460г",
           "price": 1.69,
           "retail": 2.59,
           "claimed_pct": 35,
           "category": "68",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 1.65,
           "median_90": 1.75
         },
@@ -3186,7 +3225,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 35,
           "category": "68",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 1.65,
           "median_90": 1.75
         },
@@ -3197,7 +3236,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 43,
           "category": "21",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 4.69,
           "median_90": 4.69
         },
@@ -3208,8 +3247,8 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 43,
           "category": "21",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
-          "min_30_prior": 4.19,
+          "observed_on": "2026-12-22",
+          "min_30_prior": 4.69,
           "median_90": 4.69
         },
         {
@@ -3219,7 +3258,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 40,
           "category": "62",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 6.15,
           "median_90": 6.15
         },
@@ -3241,7 +3280,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 25,
           "category": "5",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 0.89,
           "median_90": 0.89
         },
@@ -3406,7 +3445,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "79",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 4.99,
           "median_90": 4.99
         },
@@ -3417,7 +3456,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "79",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 4.99,
           "median_90": 4.99
         },
@@ -3428,7 +3467,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 22,
           "category": "76",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 6.99,
           "median_90": 6.99
         },
@@ -3450,7 +3489,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 35,
           "category": "68",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 1.65,
           "median_90": 1.69
         },
@@ -3461,7 +3500,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 60,
           "category": "66",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 1.29,
           "median_90": 1.29
         },
@@ -3499,15 +3538,37 @@ window.SAVECHECK_BROCHURES = {
           "median_90": 1.89
         },
         {
+          "name": "Coppini Mediterraneo масл.масло ЕВ 1 л",
+          "price": 6.89,
+          "retail": 12.78,
+          "claimed_pct": 46,
+          "category": "43",
+          "verdict": "gray",
+          "observed_on": "2026-12-22",
+          "min_30_prior": 6.89,
+          "median_90": 6.89
+        },
+        {
           "name": "3/Фермата Луканка, вакуум 350 г",
           "price": 3.39,
           "retail": 6.79,
           "claimed_pct": 50,
           "category": "27",
           "verdict": "gray",
-          "observed_on": "2026-12-20",
+          "observed_on": "2026-12-22",
           "min_30_prior": 3.39,
           "median_90": 3.39
+        },
+        {
+          "name": "Elea Pro шампоан Artisto Blond 300 мл",
+          "price": 2.99,
+          "retail": 4.09,
+          "claimed_pct": 27,
+          "category": "82",
+          "verdict": "gray",
+          "observed_on": "2026-12-22",
+          "min_30_prior": 4.09,
+          "median_90": 2.99
         },
         {
           "name": "BB крем сапун с масло от маслина 100 гр",
@@ -3516,7 +3577,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 20,
           "category": "83",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 0.49,
           "median_90": 0.49
         },
@@ -3527,7 +3588,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 34,
           "category": "27",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 2.59,
           "median_90": 2.59
         },
@@ -3555,12 +3616,12 @@ window.SAVECHECK_BROCHURES = {
         },
         {
           "name": "Саяна Кисело мляко 2% 400г",
-          "price": 0.45,
+          "price": 0.65,
           "retail": 0.84,
-          "claimed_pct": 46,
+          "claimed_pct": 23,
           "category": "7",
           "verdict": "gray",
-          "observed_on": "2026-12-20",
+          "observed_on": "2026-12-22",
           "min_30_prior": 0.45,
           "median_90": 0.47
         },
@@ -3571,7 +3632,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 6,
           "category": "75",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 8.99,
           "median_90": 11.59
         },
@@ -3582,7 +3643,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 6,
           "category": "76",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 4.09,
           "median_90": 4.09
         },
@@ -3593,7 +3654,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 6,
           "category": "75",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 4.09,
           "median_90": 4.09
         },
@@ -3604,7 +3665,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 6,
           "category": "75",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 4.09,
           "median_90": 4.09
         },
@@ -3615,7 +3676,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 6,
           "category": "75",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 8.99,
           "median_90": 11.59
         },
@@ -3626,7 +3687,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 36,
           "category": "27",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 4.85,
           "median_90": 5.39
         },
@@ -3637,7 +3698,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 6,
           "category": "76",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 4.09,
           "median_90": 4.09
         },
@@ -3648,7 +3709,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 6,
           "category": "75",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 4.09,
           "median_90": 4.09
         },
@@ -3659,7 +3720,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 30,
           "category": "69",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 1.79,
           "median_90": 1.79
         },
@@ -3692,7 +3753,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 7,
           "category": "28",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 1.89,
           "median_90": 1.89
         },
@@ -3703,7 +3764,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 23,
           "category": "75",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 4.29,
           "median_90": 4.29
         },
@@ -3714,7 +3775,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 23,
           "category": "75",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 4.29,
           "median_90": 4.29
         },
@@ -3725,7 +3786,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 23,
           "category": "75",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 4.29,
           "median_90": 4.29
         },
@@ -3736,7 +3797,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 23,
           "category": "76",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 4.29,
           "median_90": 4.29
         },
@@ -3747,7 +3808,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 23,
           "category": "76",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 4.29,
           "median_90": 4.29
         },
@@ -3769,9 +3830,9 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 6,
           "category": "79",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 0.79,
-          "median_90": 0.84
+          "median_90": 0.815
         },
         {
           "name": "Sensodyne паста зъби Advance Clean 75мл",
@@ -3780,7 +3841,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 15,
           "category": "81",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 2.99,
           "median_90": 2.99
         },
@@ -3791,7 +3852,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 6,
           "category": "30",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 8.59,
           "median_90": 8.59
         },
@@ -3813,7 +3874,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 34,
           "category": "27",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 2.35,
           "median_90": 2.59
         },
@@ -3824,31 +3885,9 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 34,
           "category": "27",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 2.59,
           "median_90": 2.59
-        },
-        {
-          "name": "#Селска вита баничка със сирене 120г",
-          "price": 0.45,
-          "retail": 0.94,
-          "claimed_pct": 52,
-          "category": "68",
-          "verdict": "gray",
-          "observed_on": "2026-12-21",
-          "min_30_prior": 0.49,
-          "median_90": 0.49
-        },
-        {
-          "name": "#Селска вита баничка сирене/спанак 120г",
-          "price": 0.45,
-          "retail": 0.94,
-          "claimed_pct": 52,
-          "category": "68",
-          "verdict": "gray",
-          "observed_on": "2026-12-21",
-          "min_30_prior": 0.49,
-          "median_90": 0.49
         },
         {
           "name": "Fairy Extra+преп.съдове гор.плодове900мл",
@@ -3857,7 +3896,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 29,
           "category": "79",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 3.55,
           "median_90": 3.55
         },
@@ -3868,7 +3907,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 29,
           "category": "79",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 3.55,
           "median_90": 3.55
         },
@@ -3879,7 +3918,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 29,
           "category": "79",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 3.55,
           "median_90": 3.55
         },
@@ -3890,7 +3929,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 40,
           "category": "81",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 2.69,
           "median_90": 2.69
         },
@@ -3912,9 +3951,9 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 32,
           "category": "26",
           "verdict": "gray",
-          "observed_on": "2026-12-18",
+          "observed_on": "2026-12-22",
           "min_30_prior": 4.99,
-          "median_90": 5.29
+          "median_90": 4.99
         },
         {
           "name": "Маслини Гръцка салата 10 кг",
@@ -3945,7 +3984,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 15,
           "category": "81",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 2.99,
           "median_90": 2.99
         },
@@ -3956,7 +3995,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 15,
           "category": "81",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 2.99,
           "median_90": 2.99
         },
@@ -4033,7 +4072,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 16,
           "category": "79",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 3.55,
           "median_90": 3.55
         },
@@ -4044,7 +4083,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 16,
           "category": "79",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 3.55,
           "median_90": 3.55
         },
@@ -4055,7 +4094,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 16,
           "category": "79",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 3.55,
           "median_90": 3.55
         },
@@ -4066,7 +4105,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 16,
           "category": "79",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 3.55,
           "median_90": 3.55
         },
@@ -4077,7 +4116,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 26,
           "category": "12",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 2.45,
           "median_90": 2.45
         },
@@ -4088,7 +4127,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 23,
           "category": "79",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 3.55,
           "median_90": 3.55
         },
@@ -4099,7 +4138,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 23,
           "category": "79",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 3.55,
           "median_90": 3.55
         },
@@ -4110,7 +4149,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 23,
           "category": "79",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 3.55,
           "median_90": 3.55
         },
@@ -4121,7 +4160,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 23,
           "category": "79",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 3.55,
           "median_90": 3.55
         },
@@ -4132,9 +4171,9 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 23,
           "category": "75",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 4.29,
-          "median_90": 4.34
+          "median_90": 4.39
         },
         {
           "name": "Stallion Selection Шардоне барик 0,75 л",
@@ -4187,9 +4226,20 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 29,
           "category": "8",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
-          "min_30_prior": 8.46,
+          "observed_on": "2026-12-22",
+          "min_30_prior": 7.99,
           "median_90": 8.46
+        },
+        {
+          "name": "Стария ловецЛуканк.саламГьотингер,600г",
+          "price": 3.59,
+          "retail": 8.18,
+          "claimed_pct": 56,
+          "category": "27",
+          "verdict": "gray",
+          "observed_on": "2026-12-22",
+          "min_30_prior": 3.49,
+          "median_90": 3.49
         },
         {
           "name": "R/Еленко Сух шпек, 250 г.",
@@ -4198,9 +4248,31 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 25,
           "category": "28",
           "verdict": "gray",
-          "observed_on": "2026-12-20",
+          "observed_on": "2026-12-22",
           "min_30_prior": 3.45,
           "median_90": 3.45
+        },
+        {
+          "name": "R/Арбанаси Македонска наденица, вак., кг",
+          "price": 3.05,
+          "retail": 3.88,
+          "claimed_pct": 21,
+          "category": "27",
+          "verdict": "gray",
+          "observed_on": "2026-12-22",
+          "min_30_prior": 3.05,
+          "median_90": 3.05
+        },
+        {
+          "name": "Фермата пилешки кренвирш, нас. Кг",
+          "price": 2.19,
+          "retail": 4.45,
+          "claimed_pct": 51,
+          "category": "26",
+          "verdict": "gray",
+          "observed_on": "2026-12-22",
+          "min_30_prior": 2.15,
+          "median_90": 2.19
         },
         {
           "name": "NN Брей! Кр. кисело мляко 2% по ЗНП400г",
@@ -4220,9 +4292,20 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 10,
           "category": "82",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 5.69,
           "median_90": 3.2
+        },
+        {
+          "name": "Народен Кренвирши свински 300г",
+          "price": 1.99,
+          "retail": 2.89,
+          "claimed_pct": 31,
+          "category": "27",
+          "verdict": "gray",
+          "observed_on": "2026-12-22",
+          "min_30_prior": 2.16,
+          "median_90": 2.16
         },
         {
           "name": "Черни Маслини Джайънтс лайт141/160 2,5",
@@ -4253,7 +4336,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 13,
           "category": "9",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 7.99,
           "median_90": 7.99
         },
@@ -4264,7 +4347,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 20,
           "category": "11",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 6.15,
           "median_90": 6.15
         },
@@ -4286,7 +4369,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": null,
           "category": "7",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 0.49,
           "median_90": 0.49
         },
@@ -4297,7 +4380,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 8,
           "category": "27",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 2.59,
           "median_90": 2.59
         },
@@ -4319,7 +4402,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 10,
           "category": "82",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 5.69,
           "median_90": 5.69
         },
@@ -4330,7 +4413,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 10,
           "category": "82",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 5.69,
           "median_90": 5.69
         },
@@ -4341,9 +4424,9 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 17,
           "category": "5",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 1.59,
-          "median_90": 1.59
+          "median_90": 1.74
         },
         {
           "name": "Gliss шампоан Supreme Length 400мл",
@@ -4363,7 +4446,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 26,
           "category": "76",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 4.99,
           "median_90": 4.99
         },
@@ -4374,7 +4457,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 10,
           "category": "82",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 5.69,
           "median_90": 5.69
         },
@@ -4435,12 +4518,12 @@ window.SAVECHECK_BROCHURES = {
         },
         {
           "name": "Свински бут без кост",
-          "price": 3.69,
-          "retail": 5.43,
-          "claimed_pct": 32,
+          "price": 3.49,
+          "retail": 4.75,
+          "claimed_pct": 27,
           "category": "19",
           "verdict": "gray",
-          "observed_on": "2026-12-20",
+          "observed_on": "2026-12-22",
           "min_30_prior": 2.99,
           "median_90": 3.49
         },
@@ -4457,12 +4540,12 @@ window.SAVECHECK_BROCHURES = {
         },
         {
           "name": "Свински бут без кост",
-          "price": 3.69,
-          "retail": 5.43,
-          "claimed_pct": 32,
+          "price": 3.49,
+          "retail": 4.75,
+          "claimed_pct": 27,
           "category": "19",
           "verdict": "gray",
-          "observed_on": "2026-12-20",
+          "observed_on": "2026-12-22",
           "min_30_prior": 2.99,
           "median_90": 3.49
         },
@@ -4484,7 +4567,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 39,
           "category": "49",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 1.99,
           "median_90": 1.99
         },
@@ -4495,7 +4578,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 26,
           "category": "76",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 4.99,
           "median_90": 4.99
         },
@@ -4506,7 +4589,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 26,
           "category": "75",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 4.99,
           "median_90": 4.99
         },
@@ -4550,7 +4633,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 10,
           "category": "82",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 5.69,
           "median_90": 5.69
         },
@@ -4561,7 +4644,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 10,
           "category": "82",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 5.69,
           "median_90": 5.69
         },
@@ -4605,18 +4688,18 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 47,
           "category": "43",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 6.99,
           "median_90": 6.99
         },
         {
           "name": "Coppini Pedimonte масл.масло ЕВ 1 л",
-          "price": 6.99,
+          "price": 7.49,
           "retail": 13.29,
-          "claimed_pct": 47,
+          "claimed_pct": 44,
           "category": "43",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 6.49,
           "median_90": 6.99
         },
@@ -4638,7 +4721,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 10,
           "category": "82",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 5.69,
           "median_90": 5.69
         },
@@ -4671,20 +4754,20 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": null,
           "category": "69",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 0.69,
           "median_90": 0.69
         },
         {
-          "name": "БРЕЙ! Свинска пастърма, кг. вакуум",
-          "price": 16.99,
-          "retail": 21.47,
-          "claimed_pct": 21,
+          "name": "3/Деликатес 2 Салам Хамбургски 300гр, SB",
+          "price": 2.35,
+          "retail": 2.76,
+          "claimed_pct": 15,
           "category": "27",
           "verdict": "gray",
-          "observed_on": "2026-12-18",
-          "min_30_prior": 16.1,
-          "median_90": 16.545
+          "observed_on": "2026-12-22",
+          "min_30_prior": 2.35,
+          "median_90": 2.35
         },
         {
           "name": "Даная сирене от кр.мляко-пълномаслено кг",
@@ -4748,9 +4831,9 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 30,
           "category": "27",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 10.49,
-          "median_90": 10.69
+          "median_90": 10.89
         },
         {
           "name": "Маджаров Кисело Мляко 2%  400 гр ЗНП",
@@ -4764,24 +4847,13 @@ window.SAVECHECK_BROCHURES = {
           "median_90": 0.69
         },
         {
-          "name": "Житен път Biskvitko бисквити ванилия330г",
-          "price": 0.82,
-          "retail": 0.82,
-          "claimed_pct": null,
-          "category": "66",
-          "verdict": "gray",
-          "observed_on": "2026-12-21",
-          "min_30_prior": 0.82,
-          "median_90": 1.19
-        },
-        {
           "name": "Житен път Biskvitko бисквити Какао350г",
           "price": 0.82,
           "retail": 0.82,
           "claimed_pct": null,
           "category": "66",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 0.69,
           "median_90": 0.82
         },
@@ -4795,6 +4867,17 @@ window.SAVECHECK_BROCHURES = {
           "observed_on": "2026-12-20",
           "min_30_prior": 5.89,
           "median_90": 5.89
+        },
+        {
+          "name": "Стария ловец Кайсер Пастърма от филе,вак",
+          "price": 17.89,
+          "retail": 22.49,
+          "claimed_pct": 20,
+          "category": "27",
+          "verdict": "gray",
+          "observed_on": "2026-12-22",
+          "min_30_prior": 17.89,
+          "median_90": 17.89
         },
         {
           "name": "3/Маджаров Филе Елена, ~300г вакуум, кг.",
@@ -4814,7 +4897,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 16,
           "category": "28",
           "verdict": "gray",
-          "observed_on": "2026-12-20",
+          "observed_on": "2026-12-22",
           "min_30_prior": 2.79,
           "median_90": 2.79
         },
@@ -4924,8 +5007,8 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 40,
           "category": "69",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
-          "min_30_prior": 0.99,
+          "observed_on": "2026-12-22",
+          "min_30_prior": 0.89,
           "median_90": 1.09
         },
         {
@@ -4946,9 +5029,9 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 40,
           "category": "69",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
-          "min_30_prior": 0.99,
-          "median_90": 1.04
+          "observed_on": "2026-12-22",
+          "min_30_prior": 0.89,
+          "median_90": 0.99
         },
         {
           "name": "Angel Совиньон Блан ЗГУ 0,75л",
@@ -4957,7 +5040,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 30,
           "category": "75",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 5.59,
           "median_90": 5.59
         },
@@ -4968,7 +5051,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 30,
           "category": "75",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 5.59,
           "median_90": 5.59
         },
@@ -4979,7 +5062,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 21,
           "category": "82",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 2.29,
           "median_90": 2.29
         },
@@ -4990,7 +5073,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 21,
           "category": "82",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 2.29,
           "median_90": 2.29
         },
@@ -5001,7 +5084,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 21,
           "category": "82",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 2.29,
           "median_90": 2.29
         },
@@ -5012,7 +5095,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 30,
           "category": "76",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 5.59,
           "median_90": 5.59
         },
@@ -5023,7 +5106,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 30,
           "category": "76",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 5.59,
           "median_90": 5.59
         },
@@ -5034,7 +5117,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 30,
           "category": "75",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 5.59,
           "median_90": 5.59
         },
@@ -5045,9 +5128,20 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 54,
           "category": "81",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 2.45,
           "median_90": 2.45
+        },
+        {
+          "name": "Мизия Кокоши яйца със селен М6 броя",
+          "price": 1.35,
+          "retail": 1.68,
+          "claimed_pct": 20,
+          "category": "31",
+          "verdict": "gray",
+          "observed_on": "2026-12-22",
+          "min_30_prior": 1.35,
+          "median_90": 1.35
         },
         {
           "name": "Брей! Кокоши яйца със селен L10, подови",
@@ -5078,7 +5172,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 20,
           "category": "69",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 1.99,
           "median_90": 1.99
         },
@@ -5089,7 +5183,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 49,
           "category": "71",
           "verdict": "gray",
-          "observed_on": "2026-12-19",
+          "observed_on": "2026-12-22",
           "min_30_prior": 12.29,
           "median_90": 12.29
         },
@@ -5100,7 +5194,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 20,
           "category": "69",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 1.99,
           "median_90": 1.99
         },
@@ -5112,7 +5206,7 @@ window.SAVECHECK_BROCHURES = {
           "category": "27",
           "verdict": "gray",
           "observed_on": "2026-12-20",
-          "min_30_prior": 8.68,
+          "min_30_prior": 8.99,
           "median_90": 8.99
         },
         {
@@ -5122,7 +5216,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 41,
           "category": "82",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 3.89,
           "median_90": 3.89
         },
@@ -5133,7 +5227,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 41,
           "category": "82",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 3.89,
           "median_90": 3.89
         },
@@ -5144,7 +5238,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 41,
           "category": "82",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 3.89,
           "median_90": 3.89
         },
@@ -5215,6 +5309,17 @@ window.SAVECHECK_BROCHURES = {
           "median_90": 2.89
         },
         {
+          "name": "Бони Наденица Стара планина, ВП 330гр.",
+          "price": 2.95,
+          "retail": 3.73,
+          "claimed_pct": 21,
+          "category": "27",
+          "verdict": "gray",
+          "observed_on": "2026-12-22",
+          "min_30_prior": 2.95,
+          "median_90": 2.95
+        },
+        {
           "name": "Gliss шампоан Supreme Length 250мл",
           "price": 2.89,
           "retail": 4.08,
@@ -5232,7 +5337,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 30,
           "category": "69",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 1.79,
           "median_90": 1.79
         },
@@ -5243,7 +5348,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 30,
           "category": "69",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 1.79,
           "median_90": 1.79
         },
@@ -5254,9 +5359,20 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 30,
           "category": "69",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 1.79,
           "median_90": 1.79
+        },
+        {
+          "name": "Брей Наденица Стара планина 500г",
+          "price": 3.45,
+          "retail": 4.34,
+          "claimed_pct": 21,
+          "category": "27",
+          "verdict": "gray",
+          "observed_on": "2026-12-22",
+          "min_30_prior": 3.45,
+          "median_90": 3.45
         },
         {
           "name": "ИНКОМ Леща българска 1кг",
@@ -5265,7 +5381,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": null,
           "category": "34",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 1.79,
           "median_90": 1.79
         },
@@ -5276,7 +5392,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 49,
           "category": "43",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 6.99,
           "median_90": 6.99
         },
@@ -5287,7 +5403,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": null,
           "category": "57",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 0.29,
           "median_90": 0.45
         },
@@ -5298,7 +5414,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 10,
           "category": "11",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 11.49,
           "median_90": 11.49
         },
@@ -5310,17 +5426,17 @@ window.SAVECHECK_BROCHURES = {
           "category": "12",
           "verdict": "gray",
           "observed_on": "2026-12-20",
-          "min_30_prior": 1.57,
+          "min_30_prior": 1.59,
           "median_90": 1.59
         },
         {
           "name": "Бони Шпек Сандвич, 330 г",
-          "price": 3.39,
+          "price": 3.59,
           "retail": 4.6,
-          "claimed_pct": 26,
+          "claimed_pct": 22,
           "category": "28",
           "verdict": "gray",
-          "observed_on": "2026-12-20",
+          "observed_on": "2026-12-22",
           "min_30_prior": 3.39,
           "median_90": 3.39
         },
@@ -5342,7 +5458,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": null,
           "category": "14",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 1.38,
           "median_90": 1.38
         },
@@ -5353,7 +5469,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 27,
           "category": "69",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 2.99,
           "median_90": 2.99
         },
@@ -5364,7 +5480,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 50,
           "category": "79",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 0.89,
           "median_90": 0.89
         },
@@ -5375,9 +5491,9 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 32,
           "category": "67",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
-          "min_30_prior": 0.75,
-          "median_90": 0.75
+          "observed_on": "2026-12-22",
+          "min_30_prior": 0.69,
+          "median_90": 0.72
         },
         {
           "name": "Рафтис кашкавал от краве мляко ~0.900",
@@ -5386,7 +5502,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": null,
           "category": "11",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 7.39,
           "median_90": 7.39
         },
@@ -5397,7 +5513,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": null,
           "category": "27",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 1.65,
           "median_90": 1.65
         },
@@ -5408,9 +5524,9 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 12,
           "category": "11",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 12.57,
-          "median_90": 12.01
+          "median_90": 12.57
         },
         {
           "name": "Скумрия цяла замразена, XXL",
@@ -5419,7 +5535,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 30,
           "category": "29",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 3.49,
           "median_90": 3.49
         },
@@ -5507,7 +5623,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 28,
           "category": "81",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 1.79,
           "median_90": 1.79
         },
@@ -5529,7 +5645,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 15,
           "category": "83",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 0.89,
           "median_90": 0.89
         },
@@ -5540,7 +5656,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 15,
           "category": "83",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 0.89,
           "median_90": 0.89
         },
@@ -5551,7 +5667,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 15,
           "category": "83",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 0.89,
           "median_90": 0.89
         },
@@ -5562,7 +5678,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 15,
           "category": "83",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 0.89,
           "median_90": 0.89
         },
@@ -5573,7 +5689,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 15,
           "category": "83",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 0.89,
           "median_90": 0.89
         },
@@ -5584,7 +5700,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 15,
           "category": "83",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 0.89,
           "median_90": 0.89
         },
@@ -5606,7 +5722,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": null,
           "category": "49",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 0.79,
           "median_90": 0.99
         },
@@ -5628,7 +5744,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": null,
           "category": "71",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 10.89,
           "median_90": 19.99
         },
@@ -5639,7 +5755,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 15,
           "category": "83",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 0.89,
           "median_90": 0.89
         },
@@ -5661,7 +5777,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 15,
           "category": "83",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 0.89,
           "median_90": 0.89
         },
@@ -5672,7 +5788,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 20,
           "category": "81",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 2.85,
           "median_90": 2.85
         },
@@ -5683,7 +5799,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 20,
           "category": "81",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 2.85,
           "median_90": 2.85
         },
@@ -5705,7 +5821,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 20,
           "category": "81",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 2.85,
           "median_90": 2.85
         },
@@ -5716,7 +5832,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 20,
           "category": "81",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 2.85,
           "median_90": 2.85
         },
@@ -5727,7 +5843,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 20,
           "category": "81",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 2.85,
           "median_90": 2.85
         },
@@ -5738,7 +5854,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 20,
           "category": "81",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 2.85,
           "median_90": 2.85
         },
@@ -5749,7 +5865,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 43,
           "category": "69",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 1.39,
           "median_90": 1.39
         },
@@ -5760,7 +5876,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 43,
           "category": "69",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 1.39,
           "median_90": 1.39
         },
@@ -5771,7 +5887,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 36,
           "category": "59",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 2.99,
           "median_90": 2.99
         },
@@ -5782,7 +5898,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 13,
           "category": "63",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 2.29,
           "median_90": 2.29
         },
@@ -5793,7 +5909,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 13,
           "category": "63",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 2.29,
           "median_90": 2.29
         },
@@ -5804,7 +5920,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": null,
           "category": "36",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 0.39,
           "median_90": 0.39
         },
@@ -5815,7 +5931,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": null,
           "category": "36",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 0.39,
           "median_90": 0.39
         },
@@ -5826,7 +5942,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": null,
           "category": "36",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 0.39,
           "median_90": 0.39
         },
@@ -5837,7 +5953,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": null,
           "category": "36",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 0.39,
           "median_90": 0.39
         },
@@ -5848,7 +5964,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": null,
           "category": "36",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 0.39,
           "median_90": 0.39
         },
@@ -5859,7 +5975,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 13,
           "category": "63",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 2.29,
           "median_90": 2.29
         },
@@ -5870,7 +5986,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 13,
           "category": "63",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 2.29,
           "median_90": 2.29
         },
@@ -5881,7 +5997,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "63",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 2.29,
           "median_90": 2.29
         },
@@ -5892,7 +6008,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 13,
           "category": "63",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 2.29,
           "median_90": 2.29
         },
@@ -5903,7 +6019,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 13,
           "category": "63",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 2.29,
           "median_90": 2.29
         },
@@ -5914,7 +6030,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 13,
           "category": "63",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 2.29,
           "median_90": 2.29
         },
@@ -5925,186 +6041,19 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 13,
           "category": "63",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 2.29,
           "median_90": 2.29
-        },
-        {
-          "name": "Слънчо млечна каша Зърнин М, 4+, 200г",
-          "price": 2.29,
-          "retail": 2.56,
-          "claimed_pct": 11,
-          "category": "63",
-          "verdict": "gray",
-          "observed_on": "2026-12-21",
-          "min_30_prior": 2.29,
-          "median_90": 2.29
-        },
-        {
-          "name": "NN DeutscheMarkenbutter Кр масло 82%125г",
-          "price": 1.39,
-          "retail": 1.95,
-          "claimed_pct": 29,
-          "category": "12",
-          "verdict": "gray",
-          "observed_on": "2026-12-21",
-          "min_30_prior": 1.39,
-          "median_90": 1.39
-        },
-        {
-          "name": "R/Браво Шунка Сандвич~2кг калъп,1кг вак.",
-          "price": 5.49,
-          "retail": 7.19,
-          "claimed_pct": 24,
-          "category": "27",
-          "verdict": "gray",
-          "observed_on": "2026-12-20",
-          "min_30_prior": 5.49,
-          "median_90": 5.49
-        },
-        {
-          "name": "Yummy млечен шоколад 85 г",
-          "price": 0.43,
-          "retail": 0.86,
-          "claimed_pct": 50,
-          "category": "69",
-          "verdict": "gray",
-          "observed_on": "2026-12-21",
-          "min_30_prior": 0.43,
-          "median_90": 0.43
-        },
-        {
-          "name": "EM Шардоне 0,75 л",
-          "price": 7.99,
-          "retail": 9.71,
-          "claimed_pct": 18,
-          "category": "75",
-          "verdict": "gray",
-          "observed_on": "2026-12-20",
-          "min_30_prior": 7.99,
-          "median_90": 7.99
-        },
-        {
-          "name": "Schogetten Blonde шоколад с карамел 100г",
-          "price": 1.75,
-          "retail": 2.19,
-          "claimed_pct": 20,
-          "category": "69",
-          "verdict": "gray",
-          "observed_on": "2026-12-21",
-          "min_30_prior": 1.59,
-          "median_90": 1.59
-        },
-        {
-          "name": "Mauxion Schogetten шокол.млеч.лешн.100гр",
-          "price": 1.75,
-          "retail": 2.19,
-          "claimed_pct": 20,
-          "category": "69",
-          "verdict": "gray",
-          "observed_on": "2026-12-21",
-          "min_30_prior": 1.59,
-          "median_90": 1.59
-        },
-        {
-          "name": "MauxionSchogettenTrilogiaшокол.карам100г",
-          "price": 1.75,
-          "retail": 2.19,
-          "claimed_pct": 20,
-          "category": "69",
-          "verdict": "gray",
-          "observed_on": "2026-12-21",
-          "min_30_prior": 1.59,
-          "median_90": 1.59
-        },
-        {
-          "name": "Deroni лютеница традиционна 520 г",
-          "price": 1.7,
-          "retail": 3.32,
-          "claimed_pct": 49,
-          "category": "49",
-          "verdict": "gray",
-          "observed_on": "2026-12-21",
-          "min_30_prior": 1.7,
-          "median_90": 1.7
-        },
-        {
-          "name": "Aureos Мерло 0,75 л",
-          "price": 4.85,
-          "retail": 6.13,
-          "claimed_pct": 21,
-          "category": "76",
-          "verdict": "gray",
-          "observed_on": "2026-12-20",
-          "min_30_prior": 4.85,
-          "median_90": 4.85
-        },
-        {
-          "name": "Aureos Шардоне 0,75 л",
-          "price": 4.85,
-          "retail": 6.13,
-          "claimed_pct": 21,
-          "category": "75",
-          "verdict": "gray",
-          "observed_on": "2026-12-20",
-          "min_30_prior": 4.85,
-          "median_90": 4.85
-        },
-        {
-          "name": "Levent Траминер&Врачански мискет 0,75 л",
-          "price": 8.99,
-          "retail": 12.52,
-          "claimed_pct": 28,
-          "category": "75",
-          "verdict": "gray",
-          "observed_on": "2026-12-21",
-          "min_30_prior": 8.99,
-          "median_90": 9.14
-        },
-        {
-          "name": "Levent К 2 Каб. Сов. & Каб. Фран 0,75 л.",
-          "price": 8.99,
-          "retail": 12.52,
-          "claimed_pct": 28,
-          "category": "76",
-          "verdict": "gray",
-          "observed_on": "2026-12-21",
-          "min_30_prior": 8.99,
-          "median_90": 9.14
-        },
-        {
-          "name": "Aureos Кабeрне Совиньон 0,75 л.",
-          "price": 4.85,
-          "retail": 6.13,
-          "claimed_pct": 21,
-          "category": "76",
-          "verdict": "gray",
-          "observed_on": "2026-12-20",
-          "min_30_prior": 4.85,
-          "median_90": 4.85
         }
       ]
     },
     {
       "chain": "Billa",
-      "from_date": "2026-12-21",
+      "from_date": "2026-12-22",
       "is_stale": false,
-      "total_promos": 232,
-      "total_before_cap": 232,
+      "total_promos": 272,
+      "total_before_cap": 272,
       "items": [
-        {
-          "name": "ФРЕНСКО КРАВЕ МАСЛО MONARCH 250Г",
-          "price": 1.99,
-          "retail": 4.59,
-          "claimed_pct": 57,
-          "category": "12",
-          "verdict": "green",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 49,
-          "min_30_prior": 1.99,
-          "median_90": 3.89,
-          "basket_id": "butter"
-        },
         {
           "name": "КРАВЕ МАСЛО D.MARKENBUTTER 250ГР",
           "price": 2.19,
@@ -6112,7 +6061,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 45,
           "category": "12",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 45,
           "min_30_prior": 2.19,
           "median_90": 3.99,
@@ -6125,7 +6074,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 31,
           "category": "70",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 31,
           "min_30_prior": 5.11,
           "median_90": 7.41,
@@ -6138,7 +6087,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 27,
           "category": "73",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 27,
           "min_30_prior": 0.43,
           "median_90": 0.59,
@@ -6151,11 +6100,37 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 25,
           "category": "41",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 25,
           "min_30_prior": 0.86,
           "median_90": 1.15,
           "basket_id": "flour"
+        },
+        {
+          "name": "КИСЕЛО МЛЯКО OLYMPUS 3,6% 400ГР",
+          "price": 0.88,
+          "retail": 1.1,
+          "claimed_pct": 20,
+          "category": "7",
+          "verdict": "green",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 20,
+          "min_30_prior": 0.88,
+          "median_90": 1.1,
+          "basket_id": "yogurt"
+        },
+        {
+          "name": "КАШКАВАЛ ОТ КРАВЕ МЛЯКО РАВДИН 400 ГР.",
+          "price": 6.64,
+          "retail": 8.18,
+          "claimed_pct": 19,
+          "category": "11",
+          "verdict": "green",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 19,
+          "min_30_prior": 8.18,
+          "median_90": 8.18,
+          "basket_id": "cheese"
         },
         {
           "name": "ПОРТОКАЛИ",
@@ -6164,22 +6139,10 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 54,
           "category": "51",
           "verdict": "green",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 63,
-          "min_30_prior": 0.79,
-          "median_90": 1.59
-        },
-        {
-          "name": "120 ПРЕСЕН ПИЛЕШКИ БУТ ЦЯЛ БГ",
-          "price": 1.29,
-          "retail": 3.06,
-          "claimed_pct": 58,
-          "category": "17",
-          "verdict": "green",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 58,
-          "min_30_prior": 1.29,
-          "median_90": 3.06
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 62,
+          "min_30_prior": 0.59,
+          "median_90": 1.54
         },
         {
           "name": "100ГР ШОКОЛАД БИСК,МЛ.ПЪЛНЕЖ,КАРАМ LACMI",
@@ -6188,7 +6151,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 54,
           "category": "69",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 53,
           "min_30_prior": 0.79,
           "median_90": 1.69
@@ -6200,7 +6163,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 54,
           "category": "69",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 53,
           "min_30_prior": 0.79,
           "median_90": 1.69
@@ -6212,7 +6175,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 54,
           "category": "69",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 53,
           "min_30_prior": 0.79,
           "median_90": 1.69
@@ -6224,7 +6187,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 54,
           "category": "69",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 53,
           "min_30_prior": 0.79,
           "median_90": 1.69
@@ -6236,7 +6199,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 54,
           "category": "69",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 53,
           "min_30_prior": 0.79,
           "median_90": 1.69
@@ -6248,7 +6211,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 54,
           "category": "69",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 53,
           "min_30_prior": 0.79,
           "median_90": 1.69
@@ -6260,7 +6223,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 54,
           "category": "69",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 53,
           "min_30_prior": 0.79,
           "median_90": 1.69
@@ -6272,7 +6235,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 50,
           "category": "27",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 50,
           "min_30_prior": 2.29,
           "median_90": 4.6
@@ -6284,7 +6247,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 49,
           "category": "83",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 49,
           "min_30_prior": 0.89,
           "median_90": 1.75
@@ -6296,7 +6259,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 49,
           "category": "83",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 49,
           "min_30_prior": 0.89,
           "median_90": 1.75
@@ -6308,7 +6271,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 49,
           "category": "83",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 49,
           "min_30_prior": 0.89,
           "median_90": 1.75
@@ -6320,7 +6283,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 49,
           "category": "83",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 49,
           "min_30_prior": 0.89,
           "median_90": 1.75
@@ -6332,7 +6295,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 49,
           "category": "83",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 49,
           "min_30_prior": 0.89,
           "median_90": 1.75
@@ -6344,10 +6307,22 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 49,
           "category": "83",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 49,
           "min_30_prior": 0.89,
           "median_90": 1.75
+        },
+        {
+          "name": "120 ПРЕСЕН ПИЛЕШКИ БУТ ЦЯЛ БГ",
+          "price": 1.29,
+          "retail": 3.06,
+          "claimed_pct": 58,
+          "category": "17",
+          "verdict": "green",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 49,
+          "min_30_prior": 1.29,
+          "median_90": 2.525
         },
         {
           "name": "SENSODYNE ADVANCE CLEAN 75МЛ ПАСТА ЗА ЗЪ",
@@ -6356,7 +6331,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 48,
           "category": "81",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 47,
           "min_30_prior": 2.99,
           "median_90": 5.62
@@ -6368,7 +6343,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 48,
           "category": "81",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 47,
           "min_30_prior": 2.99,
           "median_90": 5.62
@@ -6380,22 +6355,10 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 48,
           "category": "81",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 47,
           "min_30_prior": 2.99,
           "median_90": 5.62
-        },
-        {
-          "name": "107 ПИЛЕШКИ КРЕНВИРШИ НАРОДЕН XXL 560 ГР",
-          "price": 2.49,
-          "retail": 4.63,
-          "claimed_pct": 46,
-          "category": "27",
-          "verdict": "green",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 46,
-          "min_30_prior": 2.49,
-          "median_90": 4.63
         },
         {
           "name": "КАЛИНА ЧЕРНИ МАСЛИНИ БЕЗ КОСТ.181-230/2К",
@@ -6404,7 +6367,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 42,
           "category": "62",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 42,
           "min_30_prior": 4.69,
           "median_90": 8.06
@@ -6416,22 +6379,10 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 41,
           "category": "46",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 41,
           "min_30_prior": 1.17,
           "median_90": 1.99
-        },
-        {
-          "name": "160 ШУНКА+ПИЛ. ФИЛЕ+СВИН. ФИЛЕ СЛАЙС",
-          "price": 2.99,
-          "retail": 5.11,
-          "claimed_pct": 41,
-          "category": "27",
-          "verdict": "green",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 41,
-          "min_30_prior": 2.99,
-          "median_90": 5.11
         },
         {
           "name": "КА ЗЕЛЕНИ МАСЛИНИ БЕЗ КОСТ.161-180/3КГ",
@@ -6440,7 +6391,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 40,
           "category": "62",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 40,
           "min_30_prior": 5.69,
           "median_90": 9.45
@@ -6452,7 +6403,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 38,
           "category": "67",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 38,
           "min_30_prior": 0.59,
           "median_90": 0.95
@@ -6464,7 +6415,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 39,
           "category": "8",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 38,
           "min_30_prior": 6.29,
           "median_90": 10.07
@@ -6476,7 +6427,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 38,
           "category": "27",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 37,
           "min_30_prior": 12.97,
           "median_90": 20.45
@@ -6488,7 +6439,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 35,
           "category": "27",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 35,
           "min_30_prior": 1.99,
           "median_90": 3.06
@@ -6500,7 +6451,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 35,
           "category": "27",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 35,
           "min_30_prior": 1.99,
           "median_90": 3.06
@@ -6512,7 +6463,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 35,
           "category": "43",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 35,
           "min_30_prior": 7.99,
           "median_90": 12.27
@@ -6524,9 +6475,9 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 35,
           "category": "36",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 35,
-          "min_30_prior": 1.84,
+          "min_30_prior": 1.19,
           "median_90": 1.84
         },
         {
@@ -6536,9 +6487,9 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 36,
           "category": "36",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 35,
-          "min_30_prior": 1.84,
+          "min_30_prior": 1.19,
           "median_90": 1.84
         },
         {
@@ -6548,9 +6499,9 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 35,
           "category": "37",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 35,
-          "min_30_prior": 1.84,
+          "min_30_prior": 1.19,
           "median_90": 1.84
         },
         {
@@ -6560,9 +6511,9 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 35,
           "category": "37",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 35,
-          "min_30_prior": 1.84,
+          "min_30_prior": 1.19,
           "median_90": 1.84
         },
         {
@@ -6572,9 +6523,9 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 36,
           "category": "36",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 35,
-          "min_30_prior": 1.84,
+          "min_30_prior": 1.19,
           "median_90": 1.84
         },
         {
@@ -6584,7 +6535,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 58,
           "category": "17",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 35,
           "min_30_prior": 1.29,
           "median_90": 1.99
@@ -6596,9 +6547,9 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 38,
           "category": "36",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 35,
-          "min_30_prior": 1.84,
+          "min_30_prior": 1.19,
           "median_90": 1.84
         },
         {
@@ -6608,7 +6559,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 40,
           "category": "10",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 35,
           "min_30_prior": 9.19,
           "median_90": 14.06
@@ -6620,7 +6571,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 33,
           "category": "27",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 33,
           "min_30_prior": 1.99,
           "median_90": 2.99
@@ -6632,7 +6583,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 32,
           "category": "11",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 32,
           "min_30_prior": 6.99,
           "median_90": 10.22
@@ -6644,7 +6595,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 31,
           "category": "28",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 31,
           "min_30_prior": 1.99,
           "median_90": 2.9
@@ -6656,7 +6607,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 31,
           "category": "9",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 31,
           "min_30_prior": 6.39,
           "median_90": 9.2
@@ -6668,7 +6619,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 31,
           "category": "27",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 31,
           "min_30_prior": 2.29,
           "median_90": 3.32
@@ -6680,7 +6631,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 31,
           "category": "27",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 31,
           "min_30_prior": 2.29,
           "median_90": 3.32
@@ -6692,7 +6643,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 32,
           "category": "76",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 30,
           "min_30_prior": 5.39,
           "median_90": 7.74
@@ -6704,7 +6655,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 32,
           "category": "76",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 30,
           "min_30_prior": 5.39,
           "median_90": 7.74
@@ -6716,7 +6667,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 32,
           "category": "76",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 30,
           "min_30_prior": 5.39,
           "median_90": 7.74
@@ -6728,7 +6679,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 32,
           "category": "76",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 30,
           "min_30_prior": 5.39,
           "median_90": 7.74
@@ -6740,7 +6691,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 31,
           "category": "28",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 30,
           "min_30_prior": 9.69,
           "median_90": 13.8
@@ -6752,7 +6703,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 32,
           "category": "75",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 30,
           "min_30_prior": 5.39,
           "median_90": 7.74
@@ -6764,10 +6715,22 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 32,
           "category": "75",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 30,
           "min_30_prior": 5.39,
           "median_90": 7.74
+        },
+        {
+          "name": "107 ПИЛЕШКИ КРЕНВИРШИ НАРОДЕН XXL 560 ГР",
+          "price": 2.49,
+          "retail": 4.63,
+          "claimed_pct": 46,
+          "category": "27",
+          "verdict": "green",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 30,
+          "min_30_prior": 2.49,
+          "median_90": 3.56
         },
         {
           "name": "1КГ QUALITA ROSSA ЗЪРНА LAVAZZA",
@@ -6776,7 +6739,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 30,
           "category": "71",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 29,
           "min_30_prior": 23.99,
           "median_90": 33.74
@@ -6788,7 +6751,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 31,
           "category": "68",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 29,
           "min_30_prior": 2.49,
           "median_90": 3.49
@@ -6800,7 +6763,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 31,
           "category": "68",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 29,
           "min_30_prior": 2.49,
           "median_90": 3.49
@@ -6812,7 +6775,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 28,
           "category": "27",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 28,
           "min_30_prior": 0.99,
           "median_90": 1.38
@@ -6824,7 +6787,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 27,
           "category": "28",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 27,
           "min_30_prior": 4.09,
           "median_90": 5.62
@@ -6836,7 +6799,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 30,
           "category": "48",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 27,
           "min_30_prior": 0.89,
           "median_90": 1.22
@@ -6848,7 +6811,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 27,
           "category": "47",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 27,
           "min_30_prior": 0.99,
           "median_90": 1.36
@@ -6860,7 +6823,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 29,
           "category": "75",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 27,
           "min_30_prior": 4.99,
           "median_90": 6.8
@@ -6872,7 +6835,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 29,
           "category": "76",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 27,
           "min_30_prior": 4.99,
           "median_90": 6.8
@@ -6884,7 +6847,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 31,
           "category": "9",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 27,
           "min_30_prior": 3.29,
           "median_90": 4.49
@@ -6896,7 +6859,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 29,
           "category": "76",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 27,
           "min_30_prior": 4.99,
           "median_90": 6.8
@@ -6908,7 +6871,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 29,
           "category": "75",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 27,
           "min_30_prior": 4.99,
           "median_90": 6.8
@@ -6920,10 +6883,22 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 26,
           "category": "49",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 26,
           "min_30_prior": 2.99,
           "median_90": 4.03
+        },
+        {
+          "name": "160 ШУНКА+ПИЛ. ФИЛЕ+СВИН. ФИЛЕ СЛАЙС",
+          "price": 2.99,
+          "retail": 5.11,
+          "claimed_pct": 41,
+          "category": "27",
+          "verdict": "green",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 26,
+          "min_30_prior": 2.99,
+          "median_90": 4.05
         },
         {
           "name": "177 MAP СВИНСКО МЕСО ЗА ГОТВЕНЕ",
@@ -6932,7 +6907,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 26,
           "category": "22",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 26,
           "min_30_prior": 3.69,
           "median_90": 4.98
@@ -6944,7 +6919,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 25,
           "category": "46",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 25,
           "min_30_prior": 1.49,
           "median_90": 1.99
@@ -6956,7 +6931,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 24,
           "category": "48",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 24,
           "min_30_prior": 1.49,
           "median_90": 1.95
@@ -6968,7 +6943,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 24,
           "category": "27",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 22,
           "min_30_prior": 2.99,
           "median_90": 3.83
@@ -6980,7 +6955,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 24,
           "category": "27",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 22,
           "min_30_prior": 2.99,
           "median_90": 3.83
@@ -6992,7 +6967,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 41,
           "category": "27",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 22,
           "min_30_prior": 4.69,
           "median_90": 5.99
@@ -7004,7 +6979,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 30,
           "category": "9",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 22,
           "min_30_prior": 5.99,
           "median_90": 7.66
@@ -7016,7 +6991,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 28,
           "category": "9",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 22,
           "min_30_prior": 3.99,
           "median_90": 5.11
@@ -7028,7 +7003,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 21,
           "category": "6",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 21,
           "min_30_prior": 1.49,
           "median_90": 1.89
@@ -7040,7 +7015,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 21,
           "category": "76",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 21,
           "min_30_prior": 5.89,
           "median_90": 7.44
@@ -7052,7 +7027,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 21,
           "category": "75",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 21,
           "min_30_prior": 5.89,
           "median_90": 7.44
@@ -7064,7 +7039,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 21,
           "category": "75",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 21,
           "min_30_prior": 5.89,
           "median_90": 7.44
@@ -7076,10 +7051,22 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 21,
           "category": "27",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 21,
           "min_30_prior": 2.59,
           "median_90": 3.29
+        },
+        {
+          "name": "80ГР BELINO КРОАСАН КАКАОВ KРЕМ",
+          "price": 0.41,
+          "retail": 0.51,
+          "claimed_pct": 20,
+          "category": "67",
+          "verdict": "green",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 20,
+          "min_30_prior": 0.51,
+          "median_90": 0.51
         },
         {
           "name": "КАБ.СОВИНЬОН 0.75Л QUANTUM",
@@ -7088,7 +7075,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 20,
           "category": "76",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 20,
           "min_30_prior": 4.89,
           "median_90": 6.08
@@ -7100,7 +7087,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 20,
           "category": "76",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 20,
           "min_30_prior": 4.89,
           "median_90": 6.08
@@ -7112,7 +7099,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 20,
           "category": "76",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 20,
           "min_30_prior": 4.89,
           "median_90": 6.08
@@ -7124,7 +7111,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 20,
           "category": "76",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 20,
           "min_30_prior": 8.99,
           "median_90": 11.24
@@ -7136,7 +7123,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 20,
           "category": "76",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 20,
           "min_30_prior": 4.89,
           "median_90": 6.08
@@ -7148,7 +7135,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 20,
           "category": "76",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 20,
           "min_30_prior": 4.89,
           "median_90": 6.08
@@ -7160,7 +7147,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 20,
           "category": "75",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 20,
           "min_30_prior": 8.99,
           "median_90": 11.24
@@ -7172,7 +7159,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 20,
           "category": "75",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 20,
           "min_30_prior": 4.89,
           "median_90": 6.08
@@ -7184,7 +7171,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 20,
           "category": "75",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 20,
           "min_30_prior": 4.89,
           "median_90": 6.08
@@ -7196,7 +7183,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 20,
           "category": "75",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 20,
           "min_30_prior": 4.89,
           "median_90": 6.08
@@ -7208,7 +7195,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 20,
           "category": "27",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 20,
           "min_30_prior": 4.39,
           "median_90": 5.49
@@ -7220,7 +7207,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 20,
           "category": "27",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 20,
           "min_30_prior": 3.59,
           "median_90": 4.49
@@ -7232,7 +7219,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 21,
           "category": "76",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 19,
           "min_30_prior": 4.29,
           "median_90": 5.31
@@ -7244,7 +7231,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 19,
           "category": "76",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 19,
           "min_30_prior": 8.29,
           "median_90": 10.19
@@ -7256,7 +7243,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 21,
           "category": "76",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 19,
           "min_30_prior": 4.29,
           "median_90": 5.31
@@ -7268,7 +7255,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 21,
           "category": "76",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 19,
           "min_30_prior": 4.29,
           "median_90": 5.31
@@ -7280,7 +7267,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 19,
           "category": "76",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 19,
           "min_30_prior": 8.29,
           "median_90": 10.19
@@ -7292,7 +7279,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 19,
           "category": "75",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 19,
           "min_30_prior": 8.29,
           "median_90": 10.19
@@ -7304,7 +7291,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 21,
           "category": "75",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 19,
           "min_30_prior": 4.29,
           "median_90": 5.31
@@ -7316,7 +7303,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 19,
           "category": "75",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 19,
           "min_30_prior": 8.29,
           "median_90": 10.19
@@ -7328,7 +7315,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 19,
           "category": "75",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 19,
           "min_30_prior": 8.29,
           "median_90": 10.19
@@ -7340,7 +7327,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 18,
           "category": "76",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 17,
           "min_30_prior": 4.59,
           "median_90": 5.52
@@ -7352,7 +7339,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 18,
           "category": "75",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 17,
           "min_30_prior": 4.59,
           "median_90": 5.52
@@ -7364,10 +7351,22 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 18,
           "category": "75",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 17,
           "min_30_prior": 4.59,
           "median_90": 5.52
+        },
+        {
+          "name": "249 КЕН САЛАМ ВЕСЛЕЦ 200Г",
+          "price": 2.79,
+          "retail": 3.32,
+          "claimed_pct": 16,
+          "category": "28",
+          "verdict": "green",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 16,
+          "min_30_prior": 2.79,
+          "median_90": 3.32
         },
         {
           "name": "КАБ.СОВ& КАБ.ФРАН& МЕРЛО 0.75Л CYCLE",
@@ -7376,7 +7375,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 17,
           "category": "76",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 16,
           "min_30_prior": 5.39,
           "median_90": 6.39
@@ -7388,7 +7387,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 17,
           "category": "76",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 16,
           "min_30_prior": 5.39,
           "median_90": 6.39
@@ -7400,7 +7399,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 17,
           "category": "76",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 16,
           "min_30_prior": 5.39,
           "median_90": 6.39
@@ -7412,7 +7411,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 16,
           "category": "76",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 16,
           "min_30_prior": 7.49,
           "median_90": 8.95
@@ -7424,7 +7423,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 17,
           "category": "75",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 16,
           "min_30_prior": 5.39,
           "median_90": 6.39
@@ -7436,7 +7435,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 16,
           "category": "75",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 16,
           "min_30_prior": 7.49,
           "median_90": 8.95
@@ -7448,7 +7447,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 17,
           "category": "75",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 16,
           "min_30_prior": 5.39,
           "median_90": 6.39
@@ -7460,7 +7459,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 17,
           "category": "75",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 16,
           "min_30_prior": 5.39,
           "median_90": 6.39
@@ -7472,7 +7471,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 17,
           "category": "75",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 16,
           "min_30_prior": 5.39,
           "median_90": 6.39
@@ -7484,7 +7483,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 15,
           "category": "28",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 15,
           "min_30_prior": 2.89,
           "median_90": 3.39
@@ -7496,7 +7495,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 17,
           "category": "76",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 15,
           "min_30_prior": 8.19,
           "median_90": 9.66
@@ -7508,7 +7507,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 17,
           "category": "76",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 15,
           "min_30_prior": 8.19,
           "median_90": 9.66
@@ -7520,7 +7519,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 17,
           "category": "76",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 15,
           "min_30_prior": 10.59,
           "median_90": 12.52
@@ -7532,7 +7531,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 15,
           "category": "76",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 15,
           "min_30_prior": 7.79,
           "median_90": 9.2
@@ -7544,22 +7543,10 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 17,
           "category": "75",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 15,
           "min_30_prior": 10.59,
           "median_90": 12.52
-        },
-        {
-          "name": "БИРА PET 2Л ПИРИНСКО",
-          "price": 0.99,
-          "retail": 1.67,
-          "claimed_pct": 41,
-          "category": "74",
-          "verdict": "green",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 14,
-          "min_30_prior": 0.99,
-          "median_90": 1.15
         },
         {
           "name": "МОРТАДЕЛА С ЧУШКИ И МАСЛИНИ БРАВО 2,2КГ",
@@ -7568,7 +7555,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 14,
           "category": "27",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 14,
           "min_30_prior": 6.99,
           "median_90": 8.09
@@ -7580,22 +7567,22 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 14,
           "category": "75",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 14,
           "min_30_prior": 14.99,
           "median_90": 17.38
         },
         {
-          "name": "237 ПРАЖКА ШУНКА СЛАЙС BILLA 150ГР",
-          "price": 1.99,
-          "retail": 2.96,
-          "claimed_pct": 33,
+          "name": "164 ВАРЕНО- ПУШЕН СВИНСКИ ВРАТ CLEVER",
+          "price": 7.99,
+          "retail": 9.29,
+          "claimed_pct": 14,
           "category": "27",
           "verdict": "green",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 13,
-          "min_30_prior": 1.99,
-          "median_90": 2.29
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 14,
+          "min_30_prior": 9.29,
+          "median_90": 9.29
         },
         {
           "name": "БЕЛЛА ПИЛЕШКИ КРЕНВИРШИ НАРОДЕН",
@@ -7604,7 +7591,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 35,
           "category": "26",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 13,
           "min_30_prior": 2.99,
           "median_90": 3.45
@@ -7616,7 +7603,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 20,
           "category": "75",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 13,
           "min_30_prior": 4.79,
           "median_90": 5.49
@@ -7628,7 +7615,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 20,
           "category": "76",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 13,
           "min_30_prior": 4.79,
           "median_90": 5.49
@@ -7640,10 +7627,22 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 20,
           "category": "75",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 13,
           "min_30_prior": 4.79,
           "median_90": 5.49
+        },
+        {
+          "name": "237 ПРАЖКА ШУНКА СЛАЙС BILLA 150ГР",
+          "price": 1.99,
+          "retail": 2.96,
+          "claimed_pct": 33,
+          "category": "27",
+          "verdict": "green",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 12,
+          "min_30_prior": 1.99,
+          "median_90": 2.27
         },
         {
           "name": "COLGATE 6-9Г ДЕТСКА ПАСТА ЗА ЗЪБИ  50МЛ",
@@ -7652,10 +7651,34 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 12,
           "category": "81",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 12,
           "min_30_prior": 2.47,
           "median_90": 2.81
+        },
+        {
+          "name": "БИРА PET 2Л ПИРИНСКО",
+          "price": 0.99,
+          "retail": 1.67,
+          "claimed_pct": 41,
+          "category": "74",
+          "verdict": "green",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 12,
+          "min_30_prior": 0.99,
+          "median_90": 1.12
+        },
+        {
+          "name": "ТОЧЕНИ КОРИ CLEVER 400ГР",
+          "price": 0.89,
+          "retail": 1.15,
+          "claimed_pct": 23,
+          "category": "5",
+          "verdict": "green",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 11,
+          "min_30_prior": 0.89,
+          "median_90": 1.0
         },
         {
           "name": "БОНИ УДИВИТЕЛНА ЛУКАНКОВА НАДЕНИЦА",
@@ -7664,7 +7687,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 14,
           "category": "27",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 10,
           "min_30_prior": 8.29,
           "median_90": 9.2
@@ -7676,10 +7699,22 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 37,
           "category": "27",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 10,
           "min_30_prior": 12.97,
           "median_90": 14.45
+        },
+        {
+          "name": "237 СВИНСКА ШУНКА СЛАЙС CLEVER 100ГР",
+          "price": 0.99,
+          "retail": 1.38,
+          "claimed_pct": 28,
+          "category": "27",
+          "verdict": "green",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 9,
+          "min_30_prior": 0.99,
+          "median_90": 1.09
         },
         {
           "name": "BILLA ТОАЛЕТНА ХАРТИЯ АРОМАТИЗ. 3ПЛ 8БР",
@@ -7688,7 +7723,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 9,
           "category": "85",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 9,
           "min_30_prior": 2.55,
           "median_90": 2.79
@@ -7700,7 +7735,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 9,
           "category": "85",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 9,
           "min_30_prior": 2.55,
           "median_90": 2.79
@@ -7712,7 +7747,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 46,
           "category": "74",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 9,
           "min_30_prior": 0.99,
           "median_90": 1.09
@@ -7724,7 +7759,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 34,
           "category": "26",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 8,
           "min_30_prior": 5.09,
           "median_90": 5.55
@@ -7736,7 +7771,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 23,
           "category": "76",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 7,
           "min_30_prior": 9.29,
           "median_90": 9.99
@@ -7748,7 +7783,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 23,
           "category": "76",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 7,
           "min_30_prior": 9.29,
           "median_90": 9.99
@@ -7760,7 +7795,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 23,
           "category": "76",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 7,
           "min_30_prior": 9.29,
           "median_90": 9.99
@@ -7772,7 +7807,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 23,
           "category": "76",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 7,
           "min_30_prior": 9.29,
           "median_90": 9.99
@@ -7784,7 +7819,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 23,
           "category": "75",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 7,
           "min_30_prior": 9.29,
           "median_90": 9.99
@@ -7796,11 +7831,24 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 31,
           "category": "73",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 31,
           "min_30_prior": 2.69,
           "median_90": 3.91,
           "basket_id": "water"
+        },
+        {
+          "name": "КИСЕЛО МЛЯКО ПЪРШЕВИЦА 2,9% 400 ГР",
+          "price": 0.77,
+          "retail": 1.09,
+          "claimed_pct": 29,
+          "category": "7",
+          "verdict": "yellow",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 21,
+          "min_30_prior": 0.85,
+          "median_90": 0.97,
+          "basket_id": "yogurt"
         },
         {
           "name": "МИНЕРАЛНА ВОДА 1.5Л WHITE WATER",
@@ -7809,7 +7857,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 25,
           "category": "73",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 20,
           "min_30_prior": 0.49,
           "median_90": 0.61,
@@ -7822,7 +7870,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 15,
           "category": "16",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 15,
           "min_30_prior": 5.65,
           "median_90": 6.64,
@@ -7835,10 +7883,10 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 30,
           "category": "12",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 11,
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 9,
           "min_30_prior": 1.59,
-          "median_90": 1.79,
+          "median_90": 1.74,
           "basket_id": "butter"
         },
         {
@@ -7848,11 +7896,35 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 25,
           "category": "7",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 3,
           "min_30_prior": 0.75,
           "median_90": 0.77,
           "basket_id": "yogurt"
+        },
+        {
+          "name": "208 ПУШЕНО СВИНСКО ФИЛЕ СЛАЙС 150Г BILLA",
+          "price": 1.99,
+          "retail": 2.82,
+          "claimed_pct": 29,
+          "category": "27",
+          "verdict": "yellow",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 29,
+          "min_30_prior": 1.99,
+          "median_90": 2.82
+        },
+        {
+          "name": "КИСЕЛО МЛЯКО 2% ЗНП BILLA 400 ГР",
+          "price": 0.54,
+          "retail": 0.74,
+          "claimed_pct": 27,
+          "category": "7",
+          "verdict": "yellow",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 27,
+          "min_30_prior": 0.54,
+          "median_90": 0.74
         },
         {
           "name": "ХРАН КРАВЕ СИРЕНЕ КИСЕЛОВО",
@@ -7861,7 +7933,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 34,
           "category": "8",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 26,
           "min_30_prior": 5.89,
           "median_90": 7.97
@@ -7873,22 +7945,22 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 22,
           "category": "27",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 22,
           "min_30_prior": 1.99,
           "median_90": 2.55
         },
         {
-          "name": "53 КФМ КРЕНВИРШИ ЧИСТА ХРАНА СНАКС140 ГР",
+          "name": "ЯЙЦА М10 ПОДОВО ОТГЛЕЖДАНЕ CLEVER",
           "price": 1.99,
-          "retail": 2.72,
-          "claimed_pct": 27,
-          "category": "27",
+          "retail": 2.49,
+          "claimed_pct": 20,
+          "category": "31",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 15,
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 20,
           "min_30_prior": 1.99,
-          "median_90": 2.35
+          "median_90": 2.49
         },
         {
           "name": "КАШКАВАЛ ОТ КРАВЕ МЛЯКО МЕРОНЕ 500ГР",
@@ -7897,7 +7969,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 21,
           "category": "11",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 15,
           "min_30_prior": 6.99,
           "median_90": 8.18
@@ -7909,10 +7981,22 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 26,
           "category": "27",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 8,
           "min_30_prior": 3.29,
           "median_90": 3.59
+        },
+        {
+          "name": "156 ПИЛЕШКО РОЛЕ 270ГР МЕС КО",
+          "price": 3.09,
+          "retail": 4.09,
+          "claimed_pct": 24,
+          "category": "27",
+          "verdict": "yellow",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 6,
+          "min_30_prior": 3.09,
+          "median_90": 3.29
         },
         {
           "name": "500ГР СПАГЕТИ БЕЗ ГЛУТЕН FREE",
@@ -7921,7 +8005,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 30,
           "category": "37",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 6,
           "min_30_prior": 1.49,
           "median_90": 1.59
@@ -7933,7 +8017,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 25,
           "category": "27",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 6,
           "min_30_prior": 9.99,
           "median_90": 10.63
@@ -7945,7 +8029,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 25,
           "category": "27",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 6,
           "min_30_prior": 7.49,
           "median_90": 7.99
@@ -7957,7 +8041,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 34,
           "category": "74",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 5,
           "min_30_prior": 1.19,
           "median_90": 1.25
@@ -7969,7 +8053,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 38,
           "category": "27",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 5,
           "min_30_prior": 11.25,
           "median_90": 11.89
@@ -7981,7 +8065,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 10,
           "category": "28",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 5,
           "min_30_prior": 1.89,
           "median_90": 1.99
@@ -7993,7 +8077,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 27,
           "category": "7",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 4,
           "min_30_prior": 0.69,
           "median_90": 0.72
@@ -8005,9 +8089,9 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 35,
           "category": "55",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 0.45,
-          "median_90": 0.57
+          "median_90": 0.45
         },
         {
           "name": "ЧЕХ ФИЛЕ АРБАНАСИ",
@@ -8016,7 +8100,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 37,
           "category": "27",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 7.99,
           "median_90": 7.99
         },
@@ -8027,7 +8111,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 51,
           "category": "28",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 2.79,
           "median_90": 2.79
         },
@@ -8038,33 +8122,131 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "53",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 0.99,
-          "median_90": 1.29
+          "median_90": 1.59
         },
         {
           "name": "ЯБЪЛКИ ПРАЗНИЧНИ 1 БР.",
-          "price": 1.09,
+          "price": 0.99,
           "retail": 1.2,
-          "claimed_pct": 9,
+          "claimed_pct": 18,
           "category": "53",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 1.09,
-          "median_90": 1.2
+          "median_90": 1.145
         },
         {
-          "name": "КРАВЕ МАСЛО D.MARKENBUTTER 250ГР",
-          "price": 2.5,
-          "retail": 3.79,
-          "claimed_pct": 34,
+          "name": "ДЯДО ПЕНЕ ВАРЕНО-ПУШЕН ВИНСКИ ВРАТ",
+          "price": 6.99,
+          "retail": 7.99,
+          "claimed_pct": 13,
+          "category": "27",
+          "verdict": "gray",
+          "observed_on": "2026-12-22",
+          "min_30_prior": 7.99,
+          "median_90": 7.99
+        },
+        {
+          "name": "ДЯДО ПЕНЕ ВАРЕНО-ПУШЕНО СВИНСКО РАГУ",
+          "price": 1.99,
+          "retail": 2.99,
+          "claimed_pct": 33,
+          "category": "27",
+          "verdict": "gray",
+          "observed_on": "2026-12-22",
+          "min_30_prior": 2.99,
+          "median_90": 2.99
+        },
+        {
+          "name": "ДЯДО ПЕНЕ ВАРЕНО-ПУШЕНО СВИНСКО ФИЛЕ",
+          "price": 5.99,
+          "retail": 7.99,
+          "claimed_pct": 25,
+          "category": "27",
+          "verdict": "gray",
+          "observed_on": "2026-12-22",
+          "min_30_prior": 7.99,
+          "median_90": 7.99
+        },
+        {
+          "name": "КРАВЕ МАСЛО 125 ГР CLEVER",
+          "price": 1.09,
+          "retail": 1.39,
+          "claimed_pct": 22,
           "category": "12",
           "verdict": "red",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 19,
-          "min_30_prior": 1.59,
-          "median_90": 3.09,
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 22,
+          "min_30_prior": 0.89,
+          "median_90": 1.39,
           "basket_id": "butter"
+        },
+        {
+          "name": "КИСЕЛО МЛЯКО САЯНА 3,6% ЗНП 400 ГР",
+          "price": 0.69,
+          "retail": 0.89,
+          "claimed_pct": 22,
+          "category": "7",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 20,
+          "min_30_prior": 0.59,
+          "median_90": 0.86,
+          "basket_id": "yogurt"
+        },
+        {
+          "name": "КИСЕЛО МЛЯКО 3,6% ЕЛЕНА 400Г",
+          "price": 0.82,
+          "retail": 1.02,
+          "claimed_pct": 20,
+          "category": "7",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 15,
+          "min_30_prior": 0.71,
+          "median_90": 0.97,
+          "basket_id": "yogurt"
+        },
+        {
+          "name": "КИСЕЛО МЛЯКО ЕЛ БИ БДС 3,6% 400ГР",
+          "price": 0.85,
+          "retail": 1.02,
+          "claimed_pct": 17,
+          "category": "7",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 15,
+          "min_30_prior": 0.69,
+          "median_90": 1.0,
+          "basket_id": "yogurt"
+        },
+        {
+          "name": "КИСЕЛО МЛЯКО ДОМЛЯН 3,6% 500ГР",
+          "price": 0.82,
+          "retail": 1.08,
+          "claimed_pct": 24,
+          "category": "7",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 6,
+          "min_30_prior": 0.75,
+          "median_90": 0.87,
+          "basket_id": "yogurt"
+        },
+        {
+          "name": "053 ПИЛЕШКО ФИЛЕ СЛАЙС КФМ 120ГР",
+          "price": 2.89,
+          "retail": 3.75,
+          "claimed_pct": 23,
+          "category": "27",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 3,
+          "min_30_prior": 2.39,
+          "median_90": 2.975,
+          "basket_id": "chicken"
         },
         {
           "name": "053 ПИЛЕШКО ФИЛЕ СЛАЙС КФМ 160 ГР",
@@ -8073,7 +8255,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 22,
           "category": "27",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 0,
           "min_30_prior": 3.29,
           "median_90": 3.29,
@@ -8086,11 +8268,50 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 19,
           "category": "11",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 0,
           "min_30_prior": 5.99,
           "median_90": 5.99,
           "basket_id": "cheese"
+        },
+        {
+          "name": "КИСЕЛО МЛЯКО 3,6% БАДЖАНАШКО 400Г",
+          "price": 0.41,
+          "retail": 0.51,
+          "claimed_pct": 20,
+          "category": "7",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 0,
+          "min_30_prior": 0.39,
+          "median_90": 0.41,
+          "basket_id": "yogurt"
+        },
+        {
+          "name": "КИСЕЛО МЛЯКО 3.6% 400Г CLEVER",
+          "price": 0.55,
+          "retail": 0.69,
+          "claimed_pct": 20,
+          "category": "7",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 0,
+          "min_30_prior": 0.51,
+          "median_90": 0.55,
+          "basket_id": "yogurt"
+        },
+        {
+          "name": "КИСЕЛО МЛЯКО БАЛКАН 3.6% 400Г",
+          "price": 0.79,
+          "retail": 1.02,
+          "claimed_pct": 23,
+          "category": "7",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 0,
+          "min_30_prior": 0.65,
+          "median_90": 0.79,
+          "basket_id": "yogurt"
         },
         {
           "name": "КИСЕЛО МЛЯКО БОЛЯРЧЕ 3,6% 400ГР",
@@ -8099,10 +8320,23 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 25,
           "category": "7",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 0,
           "min_30_prior": 0.69,
           "median_90": 0.69,
+          "basket_id": "yogurt"
+        },
+        {
+          "name": "КИСЕЛО МЛЯКО ВЕРЕЯ 2.9% 400ГР",
+          "price": 0.65,
+          "retail": 0.92,
+          "claimed_pct": 29,
+          "category": "7",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 0,
+          "min_30_prior": 0.65,
+          "median_90": 0.65,
           "basket_id": "yogurt"
         },
         {
@@ -8112,10 +8346,23 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 26,
           "category": "7",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": -2,
           "min_30_prior": 0.65,
           "median_90": 0.65,
+          "basket_id": "yogurt"
+        },
+        {
+          "name": "КИСЕЛО МЛЯКО САЯНА 3,6% 400ГР",
+          "price": 0.75,
+          "retail": 0.95,
+          "claimed_pct": 21,
+          "category": "7",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": -5,
+          "min_30_prior": 0.59,
+          "median_90": 0.715,
           "basket_id": "yogurt"
         },
         {
@@ -8125,7 +8372,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 35,
           "category": "27",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 35,
           "min_30_prior": 1.79,
           "median_90": 3.06
@@ -8137,10 +8384,22 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 31,
           "category": "62",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 31,
           "min_30_prior": 4.49,
           "median_90": 7.2
+        },
+        {
+          "name": "ТАНДЕМ ЖАРЕНО СВИНСКО ФИЛЕ",
+          "price": 10.99,
+          "retail": 15.33,
+          "claimed_pct": 28,
+          "category": "27",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 28,
+          "min_30_prior": 9.99,
+          "median_90": 15.33
         },
         {
           "name": "70ГР 7DAYS КРОАСАН ОРЕО",
@@ -8149,7 +8408,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 27,
           "category": "67",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 27,
           "min_30_prior": 0.57,
           "median_90": 0.81
@@ -8161,7 +8420,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 27,
           "category": "67",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 27,
           "min_30_prior": 0.57,
           "median_90": 0.81
@@ -8173,7 +8432,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 27,
           "category": "67",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 27,
           "min_30_prior": 0.57,
           "median_90": 0.81
@@ -8185,7 +8444,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 27,
           "category": "67",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 27,
           "min_30_prior": 0.57,
           "median_90": 0.81
@@ -8197,7 +8456,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 27,
           "category": "67",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 27,
           "min_30_prior": 0.57,
           "median_90": 0.81
@@ -8209,7 +8468,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 27,
           "category": "67",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 27,
           "min_30_prior": 0.57,
           "median_90": 0.81
@@ -8221,7 +8480,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 27,
           "category": "67",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 27,
           "min_30_prior": 0.57,
           "median_90": 0.81
@@ -8233,7 +8492,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 27,
           "category": "67",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 27,
           "min_30_prior": 0.57,
           "median_90": 0.81
@@ -8245,7 +8504,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 27,
           "category": "67",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 27,
           "min_30_prior": 0.57,
           "median_90": 0.81
@@ -8257,7 +8516,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 26,
           "category": "22",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 26,
           "min_30_prior": 3.59,
           "median_90": 4.98
@@ -8269,10 +8528,22 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 25,
           "category": "69",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 25,
           "min_30_prior": 1.99,
           "median_90": 3.32
+        },
+        {
+          "name": "КЕН МАКЕДОНСКА НАДЕНИЦА",
+          "price": 6.25,
+          "retail": 8.51,
+          "claimed_pct": 27,
+          "category": "27",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 25,
+          "min_30_prior": 6.15,
+          "median_90": 8.33
         },
         {
           "name": "ОБИЧАМ  НАДЕНИЦА С ЧУБРИЦА 400",
@@ -8281,10 +8552,58 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 22,
           "category": "27",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 22,
           "min_30_prior": 2.99,
           "median_90": 4.49
+        },
+        {
+          "name": "070 БЕКОН 200 ТАНДЕМ",
+          "price": 3.29,
+          "retail": 4.09,
+          "claimed_pct": 20,
+          "category": "27",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 20,
+          "min_30_prior": 2.04,
+          "median_90": 4.09
+        },
+        {
+          "name": "ПРЯСНО МЛЯКО 3.6% МАДЖАРОВ 1Л",
+          "price": 1.59,
+          "retail": 2.04,
+          "claimed_pct": 22,
+          "category": "6",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 19,
+          "min_30_prior": 1.49,
+          "median_90": 1.965
+        },
+        {
+          "name": "ЯЙЦА M6 ПОДОВО ОТГЛЕЖДАНЕ  ДОНЧЕВО",
+          "price": 1.39,
+          "retail": 1.69,
+          "claimed_pct": 18,
+          "category": "31",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 18,
+          "min_30_prior": 1.29,
+          "median_90": 1.69
+        },
+        {
+          "name": "КИСЕЛО МЛЯКО 2% ЕЛЕНА 400ГР",
+          "price": 0.65,
+          "retail": 0.78,
+          "claimed_pct": 17,
+          "category": "7",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 17,
+          "min_30_prior": 0.61,
+          "median_90": 0.78
         },
         {
           "name": "237 СЕЛСКА ШУНКА СЛАЙС BILLA 150 ГР",
@@ -8293,10 +8612,10 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 18,
           "category": "27",
           "verdict": "red",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 15,
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 13,
           "min_30_prior": 1.99,
-          "median_90": 2.59
+          "median_90": 2.52
         },
         {
           "name": "ЖИТ КРЕНВИРШИ",
@@ -8305,7 +8624,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 12,
           "category": "26",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 12,
           "min_30_prior": 5.59,
           "median_90": 6.95
@@ -8317,22 +8636,22 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 20,
           "category": "27",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 12,
           "min_30_prior": 2.39,
           "median_90": 3.16
         },
         {
-          "name": "КИСЕЛО МЛЯКО БОЖЕНЦИ 2,2% 400Г",
-          "price": 0.69,
-          "retail": 0.92,
-          "claimed_pct": 25,
-          "category": "7",
+          "name": "164 КРЕНВИРШ CLEVER",
+          "price": 2.59,
+          "retail": 3.0,
+          "claimed_pct": 14,
+          "category": "27",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 7,
-          "min_30_prior": 0.65,
-          "median_90": 0.74
+          "min_30_prior": 2.55,
+          "median_90": 2.795
         },
         {
           "name": "053 ШУНКА ПЕЧЕНА СЛАЙС КФМ/120 ГР",
@@ -8341,10 +8660,22 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 16,
           "category": "27",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 6,
           "min_30_prior": 2.39,
           "median_90": 3.06
+        },
+        {
+          "name": "КИСЕЛО МЛЯКО БОЖЕНЦИ 2,2% 400Г",
+          "price": 0.69,
+          "retail": 0.92,
+          "claimed_pct": 25,
+          "category": "7",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 5,
+          "min_30_prior": 0.65,
+          "median_90": 0.73
         },
         {
           "name": "МЕРЛО 0.75Л FORT BURGOZONE",
@@ -8353,7 +8684,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 23,
           "category": "76",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 2,
           "min_30_prior": 5.79,
           "median_90": 5.89
@@ -8365,7 +8696,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 23,
           "category": "76",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 2,
           "min_30_prior": 5.79,
           "median_90": 5.89
@@ -8377,7 +8708,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 23,
           "category": "76",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 2,
           "min_30_prior": 5.79,
           "median_90": 5.89
@@ -8389,7 +8720,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 23,
           "category": "75",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 2,
           "min_30_prior": 5.79,
           "median_90": 5.89
@@ -8401,7 +8732,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 23,
           "category": "75",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 2,
           "min_30_prior": 5.79,
           "median_90": 5.89
@@ -8413,22 +8744,10 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 23,
           "category": "75",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 2,
           "min_30_prior": 5.79,
           "median_90": 5.89
-        },
-        {
-          "name": "TRENDY МОКРИ КЪРПИЧКИ 72БР.",
-          "price": 0.78,
-          "retail": 0.87,
-          "claimed_pct": 10,
-          "category": "84",
-          "verdict": "red",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 1,
-          "min_30_prior": 0.78,
-          "median_90": 0.785
         },
         {
           "name": "БЕЛ САЛАМ БУРГАС ГАСТРО ОРЕХИТЕ",
@@ -8437,7 +8756,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 35,
           "category": "28",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 1,
           "min_30_prior": 11.79,
           "median_90": 11.9
@@ -8449,7 +8768,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 35,
           "category": "28",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 1,
           "min_30_prior": 11.79,
           "median_90": 11.9
@@ -8461,7 +8780,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 35,
           "category": "28",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 1,
           "min_30_prior": 11.79,
           "median_90": 11.9
@@ -8473,7 +8792,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 28,
           "category": "27",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 0,
           "min_30_prior": 1.99,
           "median_90": 1.99
@@ -8485,22 +8804,10 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 16,
           "category": "27",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 0,
           "min_30_prior": 2.39,
           "median_90": 2.89
-        },
-        {
-          "name": "208 ДЕЛИКАТЕСЕН ШПЕК 200Г BILLA",
-          "price": 2.55,
-          "retail": 3.52,
-          "claimed_pct": 28,
-          "category": "28",
-          "verdict": "red",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 0,
-          "min_30_prior": 2.55,
-          "median_90": 2.55
         },
         {
           "name": "249 ШПЕКОВ САЛАМ КЕН 260ГР",
@@ -8509,7 +8816,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 20,
           "category": "28",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 0,
           "min_30_prior": 4.01,
           "median_90": 4.01
@@ -8521,7 +8828,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 21,
           "category": "36",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 0,
           "min_30_prior": 1.69,
           "median_90": 1.69
@@ -8533,7 +8840,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 21,
           "category": "36",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 0,
           "min_30_prior": 1.69,
           "median_90": 1.69
@@ -8545,7 +8852,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 21,
           "category": "37",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 0,
           "min_30_prior": 1.69,
           "median_90": 1.69
@@ -8557,10 +8864,22 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 21,
           "category": "36",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 0,
           "min_30_prior": 1.69,
           "median_90": 1.69
+        },
+        {
+          "name": "TRENDY МОКРИ КЪРПИЧКИ 72БР.",
+          "price": 0.78,
+          "retail": 0.87,
+          "claimed_pct": 10,
+          "category": "84",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 0,
+          "min_30_prior": 0.78,
+          "median_90": 0.78
         },
         {
           "name": "БЕЛ ОРЕХИТЕ ПУЕШКИ  ДЕЛИКАТЕС ГАСТРО",
@@ -8569,7 +8888,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 35,
           "category": "27",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 0,
           "min_30_prior": 10.99,
           "median_90": 10.99
@@ -8581,7 +8900,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 36,
           "category": "28",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 0,
           "min_30_prior": 9.69,
           "median_90": 9.69
@@ -8593,10 +8912,22 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 38,
           "category": "28",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 0,
           "min_30_prior": 9.69,
           "median_90": 9.69
+        },
+        {
+          "name": "БЕЛЛА ОРЕХИТЕ СВИНСКО ФИЛЕ ГАСТРО 2X1.6K",
+          "price": 9.2,
+          "retail": 14.08,
+          "claimed_pct": 35,
+          "category": "27",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 0,
+          "min_30_prior": 9.2,
+          "median_90": 9.2
         },
         {
           "name": "БИРА PET 2Л ЗАГОРКА",
@@ -8605,7 +8936,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 44,
           "category": "74",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 0,
           "min_30_prior": 1.02,
           "median_90": 1.02
@@ -8617,7 +8948,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 30,
           "category": "27",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 0,
           "min_30_prior": 10.21,
           "median_90": 10.21
@@ -8629,7 +8960,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 25,
           "category": "27",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 0,
           "min_30_prior": 8.99,
           "median_90": 10.29
@@ -8641,10 +8972,70 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 18,
           "category": "61",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 0,
           "min_30_prior": 0.89,
           "median_90": 0.89
+        },
+        {
+          "name": "КИСЕЛО МЛЯКО 2% 400Г BILLA",
+          "price": 0.49,
+          "retail": 0.6,
+          "claimed_pct": 18,
+          "category": "7",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 0,
+          "min_30_prior": 0.45,
+          "median_90": 0.49
+        },
+        {
+          "name": "КИСЕЛО МЛЯКО 2% 400Г CLEVER",
+          "price": 0.55,
+          "retail": 0.65,
+          "claimed_pct": 15,
+          "category": "7",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 0,
+          "min_30_prior": 0.41,
+          "median_90": 0.55
+        },
+        {
+          "name": "КИСЕЛО МЛЯКО 2% БАДЖАНАШКО 400Г",
+          "price": 0.41,
+          "retail": 0.49,
+          "claimed_pct": 16,
+          "category": "7",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 0,
+          "min_30_prior": 0.39,
+          "median_90": 0.41
+        },
+        {
+          "name": "КИСЕЛО МЛЯКО ДОМЛЯН 2% 500ГР",
+          "price": 0.72,
+          "retail": 1.02,
+          "claimed_pct": 29,
+          "category": "7",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 0,
+          "min_30_prior": 0.69,
+          "median_90": 0.72
+        },
+        {
+          "name": "КИСЕЛО МЛЯКО ЕЛ БИ БДС 2% 400ГР",
+          "price": 0.72,
+          "retail": 0.92,
+          "claimed_pct": 22,
+          "category": "7",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 0,
+          "min_30_prior": 0.69,
+          "median_90": 0.72
         },
         {
           "name": "КРАВЕ СИРЕНЕ BILLA PREMIUM 500 Г",
@@ -8653,7 +9044,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 18,
           "category": "9",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 0,
           "min_30_prior": 4.59,
           "median_90": 4.59
@@ -8665,7 +9056,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 22,
           "category": "9",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 0,
           "min_30_prior": 3.89,
           "median_90": 3.99
@@ -8677,10 +9068,22 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 32,
           "category": "9",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 0,
           "min_30_prior": 3.49,
           "median_90": 3.49
+        },
+        {
+          "name": "КРЕНВИРШИ ВИНЕР 400 БОНИ",
+          "price": 2.99,
+          "retail": 3.98,
+          "claimed_pct": 25,
+          "category": "27",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 0,
+          "min_30_prior": 2.29,
+          "median_90": 2.99
         },
         {
           "name": "ЛИМОНИ",
@@ -8689,7 +9092,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 14,
           "category": "50",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 0,
           "min_30_prior": 0.89,
           "median_90": 1.19
@@ -8701,7 +9104,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 21,
           "category": "76",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 0,
           "min_30_prior": 4.19,
           "median_90": 4.19
@@ -8713,10 +9116,22 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 21,
           "category": "76",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 0,
           "min_30_prior": 4.19,
           "median_90": 4.19
+        },
+        {
+          "name": "МЕС-КО  ПУЕШКО ФИЛЕ",
+          "price": 9.99,
+          "retail": 12.78,
+          "claimed_pct": 22,
+          "category": "27",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 0,
+          "min_30_prior": 9.99,
+          "median_90": 9.99
         },
         {
           "name": "МУРГАШ ИЗВАРА КГ/ 5КГ ПЛИК",
@@ -8725,7 +9140,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 41,
           "category": "13",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 0,
           "min_30_prior": 2.29,
           "median_90": 2.29
@@ -8737,7 +9152,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 22,
           "category": "27",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 0,
           "min_30_prior": 1.99,
           "median_90": 1.99
@@ -8749,10 +9164,22 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 27,
           "category": "57",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 0,
           "min_30_prior": 0.35,
           "median_90": 0.65
+        },
+        {
+          "name": "ТЕЛЕШКА САЗДЪРМА 180Г ЕКО МЕС",
+          "price": 3.49,
+          "retail": 4.39,
+          "claimed_pct": 21,
+          "category": "27",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 0,
+          "min_30_prior": 3.49,
+          "median_90": 3.49
         },
         {
           "name": "ТРАМИНЕР 0.75Л MENADA",
@@ -8761,7 +9188,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 21,
           "category": "75",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 0,
           "min_30_prior": 4.19,
           "median_90": 4.19
@@ -8773,10 +9200,22 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 21,
           "category": "75",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 0,
           "min_30_prior": 4.19,
           "median_90": 4.19
+        },
+        {
+          "name": "ЯЙЦА M10 ПОДОВО ОТГЛЕЖДАНЕ ДОНЧЕВО",
+          "price": 2.29,
+          "retail": 3.04,
+          "claimed_pct": 25,
+          "category": "31",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 0,
+          "min_30_prior": 2.29,
+          "median_90": 2.29
         },
         {
           "name": "070 КРЕНВИРШ СТАРА ПЛАНИНА 320 ТАНДЕМ",
@@ -8785,7 +9224,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 30,
           "category": "27",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 0,
           "min_30_prior": 3.29,
           "median_90": 3.29
@@ -8797,7 +9236,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 29,
           "category": "27",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 0,
           "min_30_prior": 11.89,
           "median_90": 13.29
@@ -8809,7 +9248,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 31,
           "category": "28",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 0,
           "min_30_prior": 3.31,
           "median_90": 3.31
@@ -8821,7 +9260,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 31,
           "category": "28",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 0,
           "min_30_prior": 2.81,
           "median_90": 2.81
@@ -8833,7 +9272,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 25,
           "category": "27",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 0,
           "min_30_prior": 2.99,
           "median_90": 2.99
@@ -8845,34 +9284,46 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 25,
           "category": "27",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 0,
           "min_30_prior": 2.29,
           "median_90": 2.29
         },
         {
-          "name": "237 СВИНСКА ШУНКА СЛАЙС CLEVER 100ГР",
-          "price": 1.1,
-          "retail": 1.38,
-          "claimed_pct": 20,
-          "category": "27",
+          "name": "ЯЙЦА М10 ПОДОВО ОТГЛЕЖДАНЕ ХОРИЗОНТ",
+          "price": 2.39,
+          "retail": 3.05,
+          "claimed_pct": 22,
+          "category": "31",
           "verdict": "red",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": -1,
-          "min_30_prior": 0.99,
-          "median_90": 1.09
+          "observed_on": "2026-12-22",
+          "omnibus_pct": -4,
+          "min_30_prior": 1.99,
+          "median_90": 2.29
         },
         {
-          "name": "КФМ ПЕЧЕНО ФИЛЕ ЧИСТА ХРАНА СЛАЙС 120ГР",
-          "price": 2.79,
-          "retail": 3.64,
-          "claimed_pct": 23,
-          "category": "27",
+          "name": "КИСЕЛО МЛЯКО ВЕРЕЯ 2% 400ГР",
+          "price": 0.69,
+          "retail": 0.81,
+          "claimed_pct": 15,
+          "category": "7",
           "verdict": "red",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": -12,
-          "min_30_prior": 2.39,
-          "median_90": 2.49
+          "observed_on": "2026-12-22",
+          "omnibus_pct": -6,
+          "min_30_prior": 0.59,
+          "median_90": 0.65
+        },
+        {
+          "name": "ДОМАТИ ЧЕРВЕНИ",
+          "price": 2.29,
+          "retail": 3.49,
+          "claimed_pct": 34,
+          "category": "54",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": -15,
+          "min_30_prior": 1.79,
+          "median_90": 1.99
         },
         {
           "name": "КРАСТАВИЦИ",
@@ -8881,16 +9332,16 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 7,
           "category": "58",
           "verdict": "red",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": -32,
+          "observed_on": "2026-12-22",
+          "omnibus_pct": -22,
           "min_30_prior": 1.75,
-          "median_90": 1.89
+          "median_90": 2.04
         }
       ]
     },
     {
       "chain": "Fantastico",
-      "from_date": "2026-12-21",
+      "from_date": "2026-12-22",
       "is_stale": false,
       "total_promos": 500,
       "total_before_cap": 608,
@@ -8902,7 +9353,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 26,
           "category": "8",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 24,
           "min_30_prior": 6.99,
           "median_90": 9.2,
@@ -8915,7 +9366,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 22,
           "category": "32",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 22,
           "min_30_prior": 2.69,
           "median_90": 3.45,
@@ -8928,7 +9379,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 21,
           "category": "41",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 21,
           "min_30_prior": 3.79,
           "median_90": 4.8,
@@ -8941,7 +9392,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 20,
           "category": "9",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 20,
           "min_30_prior": 3.99,
           "median_90": 4.99,
@@ -8954,7 +9405,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 20,
           "category": "41",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 20,
           "min_30_prior": 3.59,
           "median_90": 4.49,
@@ -8967,7 +9418,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 13,
           "category": "36",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 13,
           "min_30_prior": 1.25,
           "median_90": 1.43,
@@ -8980,7 +9431,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 17,
           "category": "9",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 13,
           "min_30_prior": 5.56,
           "median_90": 6.39,
@@ -8993,7 +9444,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 13,
           "category": "35",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 13,
           "min_30_prior": 1.69,
           "median_90": 1.94,
@@ -9006,7 +9457,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 19,
           "category": "9",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 12,
           "min_30_prior": 5.93,
           "median_90": 6.74,
@@ -9019,7 +9470,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 12,
           "category": "9",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 12,
           "min_30_prior": 3.79,
           "median_90": 4.3,
@@ -9032,7 +9483,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "9",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 11,
           "min_30_prior": 5.0,
           "median_90": 5.62,
@@ -9045,7 +9496,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "11",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 11,
           "min_30_prior": 6.07,
           "median_90": 6.82,
@@ -9058,7 +9509,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "9",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 11,
           "min_30_prior": 5.18,
           "median_90": 5.82,
@@ -9071,7 +9522,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "11",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 10,
           "min_30_prior": 6.22,
           "median_90": 6.89,
@@ -9084,7 +9535,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 20,
           "category": "9",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 10,
           "min_30_prior": 4.89,
           "median_90": 5.46,
@@ -9097,7 +9548,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 26,
           "category": "11",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 8,
           "min_30_prior": 6.99,
           "median_90": 7.59,
@@ -9110,7 +9561,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 13,
           "category": "9",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 8,
           "min_30_prior": 4.89,
           "median_90": 5.34,
@@ -9123,7 +9574,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 50,
           "category": "71",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 50,
           "min_30_prior": 17.99,
           "median_90": 35.98
@@ -9135,7 +9586,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 48,
           "category": "81",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 48,
           "min_30_prior": 2.89,
           "median_90": 5.6
@@ -9147,7 +9598,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 48,
           "category": "81",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 48,
           "min_30_prior": 2.89,
           "median_90": 5.6
@@ -9159,7 +9610,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 48,
           "category": "81",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 48,
           "min_30_prior": 2.89,
           "median_90": 5.6
@@ -9171,7 +9622,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 48,
           "category": "81",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 48,
           "min_30_prior": 2.89,
           "median_90": 5.6
@@ -9183,22 +9634,10 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 48,
           "category": "81",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 48,
           "min_30_prior": 2.89,
           "median_90": 5.6
-        },
-        {
-          "name": "ПОРТОКАЛИ КЛАС I ПРОИЗХОД ГЪРЦИЯ",
-          "price": 0.99,
-          "retail": 1.39,
-          "claimed_pct": 29,
-          "category": "51",
-          "verdict": "green",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 46,
-          "min_30_prior": 0.99,
-          "median_90": 1.825
         },
         {
           "name": "МАСЛО КРАВЕ DEUTSCHE MARKENBUTTER КРАВИ 82% 250 ГР",
@@ -9207,10 +9646,22 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 46,
           "category": "12",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 46,
           "min_30_prior": 1.79,
           "median_90": 3.32
+        },
+        {
+          "name": "ПОРТОКАЛИ КЛАС I ПРОИЗХОД ГЪРЦИЯ",
+          "price": 0.99,
+          "retail": 1.39,
+          "claimed_pct": 29,
+          "category": "51",
+          "verdict": "green",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 43,
+          "min_30_prior": 0.99,
+          "median_90": 1.73
         },
         {
           "name": "САПУН ТЕО MILK DELICATE CARE 90 Г",
@@ -9219,7 +9670,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 42,
           "category": "83",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 42,
           "min_30_prior": 0.59,
           "median_90": 1.02
@@ -9231,7 +9682,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 42,
           "category": "83",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 42,
           "min_30_prior": 0.59,
           "median_90": 1.02
@@ -9243,7 +9694,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 42,
           "category": "83",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 42,
           "min_30_prior": 0.59,
           "median_90": 1.02
@@ -9255,7 +9706,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 42,
           "category": "83",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 42,
           "min_30_prior": 0.59,
           "median_90": 1.02
@@ -9267,7 +9718,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 42,
           "category": "83",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 42,
           "min_30_prior": 0.59,
           "median_90": 1.02
@@ -9279,7 +9730,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 42,
           "category": "83",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 42,
           "min_30_prior": 0.59,
           "median_90": 1.02
@@ -9291,7 +9742,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 41,
           "category": "71",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 41,
           "min_30_prior": 17.99,
           "median_90": 30.49
@@ -9303,7 +9754,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 41,
           "category": "71",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 41,
           "min_30_prior": 17.99,
           "median_90": 30.49
@@ -9315,10 +9766,10 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 41,
           "category": "71",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 41,
           "min_30_prior": 17.99,
-          "median_90": 30.57
+          "median_90": 30.49
         },
         {
           "name": "** ТХ ЕМЕКА MOUNTAIN FRESH 3 ПЛАСТА АРОМАТИЗИРАНА 8 БР",
@@ -9327,7 +9778,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 38,
           "category": "85",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 38,
           "min_30_prior": 2.59,
           "median_90": 4.17
@@ -9339,7 +9790,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 38,
           "category": "85",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 38,
           "min_30_prior": 2.59,
           "median_90": 4.17
@@ -9351,7 +9802,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 38,
           "category": "85",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 38,
           "min_30_prior": 2.59,
           "median_90": 4.17
@@ -9363,7 +9814,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 38,
           "category": "85",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 38,
           "min_30_prior": 2.59,
           "median_90": 4.17
@@ -9375,7 +9826,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 35,
           "category": "82",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 35,
           "min_30_prior": 4.79,
           "median_90": 7.39
@@ -9387,7 +9838,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 35,
           "category": "82",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 35,
           "min_30_prior": 4.79,
           "median_90": 7.39
@@ -9399,7 +9850,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 35,
           "category": "82",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 35,
           "min_30_prior": 4.79,
           "median_90": 7.39
@@ -9411,7 +9862,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 35,
           "category": "82",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 35,
           "min_30_prior": 4.79,
           "median_90": 7.39
@@ -9423,7 +9874,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 35,
           "category": "81",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 35,
           "min_30_prior": 2.99,
           "median_90": 4.59
@@ -9435,7 +9886,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 35,
           "category": "82",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 35,
           "min_30_prior": 4.79,
           "median_90": 7.39
@@ -9447,7 +9898,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 33,
           "category": "80",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 33,
           "min_30_prior": 2.89,
           "median_90": 4.34
@@ -9459,7 +9910,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 33,
           "category": "80",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 33,
           "min_30_prior": 2.89,
           "median_90": 4.34
@@ -9471,7 +9922,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 33,
           "category": "46",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 33,
           "min_30_prior": 0.99,
           "median_90": 1.48
@@ -9483,7 +9934,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 33,
           "category": "63",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 33,
           "min_30_prior": 3.06,
           "median_90": 4.59
@@ -9495,7 +9946,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 33,
           "category": "63",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 33,
           "min_30_prior": 3.06,
           "median_90": 4.59
@@ -9507,7 +9958,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 33,
           "category": "63",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 33,
           "min_30_prior": 3.06,
           "median_90": 4.59
@@ -9519,7 +9970,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 33,
           "category": "63",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 33,
           "min_30_prior": 3.06,
           "median_90": 4.59
@@ -9531,7 +9982,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 32,
           "category": "81",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 32,
           "min_30_prior": 3.99,
           "median_90": 5.87
@@ -9543,7 +9994,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 32,
           "category": "81",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 32,
           "min_30_prior": 3.99,
           "median_90": 5.87
@@ -9555,7 +10006,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 32,
           "category": "81",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 32,
           "min_30_prior": 3.99,
           "median_90": 5.87
@@ -9567,7 +10018,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 32,
           "category": "81",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 32,
           "min_30_prior": 3.99,
           "median_90": 5.87
@@ -9579,7 +10030,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 32,
           "category": "81",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 32,
           "min_30_prior": 3.99,
           "median_90": 5.87
@@ -9591,7 +10042,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 32,
           "category": "81",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 32,
           "min_30_prior": 3.99,
           "median_90": 5.87
@@ -9603,7 +10054,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 32,
           "category": "81",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 32,
           "min_30_prior": 3.99,
           "median_90": 5.87
@@ -9615,7 +10066,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 31,
           "category": "70",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 31,
           "min_30_prior": 6.69,
           "median_90": 9.66
@@ -9627,7 +10078,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 30,
           "category": "12",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 30,
           "min_30_prior": 1.27,
           "median_90": 1.82
@@ -9639,7 +10090,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 29,
           "category": "72",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 29,
           "min_30_prior": 1.59,
           "median_90": 2.24
@@ -9651,7 +10102,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 29,
           "category": "72",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 29,
           "min_30_prior": 1.59,
           "median_90": 2.24
@@ -9663,7 +10114,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 29,
           "category": "72",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 29,
           "min_30_prior": 1.59,
           "median_90": 2.24
@@ -9675,7 +10126,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 29,
           "category": "72",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 29,
           "min_30_prior": 1.59,
           "median_90": 2.24
@@ -9687,7 +10138,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 29,
           "category": "72",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 29,
           "min_30_prior": 1.59,
           "median_90": 2.24
@@ -9699,7 +10150,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 29,
           "category": "72",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 29,
           "min_30_prior": 1.59,
           "median_90": 2.24
@@ -9711,7 +10162,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 27,
           "category": "36",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 27,
           "min_30_prior": 1.19,
           "median_90": 1.63
@@ -9723,7 +10174,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 27,
           "category": "36",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 27,
           "min_30_prior": 1.19,
           "median_90": 1.63
@@ -9735,7 +10186,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 27,
           "category": "71",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 27,
           "min_30_prior": 25.99,
           "median_90": 35.49
@@ -9747,7 +10198,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 27,
           "category": "71",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 27,
           "min_30_prior": 25.99,
           "median_90": 35.49
@@ -9759,7 +10210,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 27,
           "category": "28",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 27,
           "min_30_prior": 3.29,
           "median_90": 4.49
@@ -9771,7 +10222,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 27,
           "category": "28",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 27,
           "min_30_prior": 3.29,
           "median_90": 4.49
@@ -9783,7 +10234,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 26,
           "category": "77",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 26,
           "min_30_prior": 13.99,
           "median_90": 18.91
@@ -9795,7 +10246,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 26,
           "category": "76",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 26,
           "min_30_prior": 16.99,
           "median_90": 23.0
@@ -9807,7 +10258,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 26,
           "category": "75",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 26,
           "min_30_prior": 13.59,
           "median_90": 18.4
@@ -9819,7 +10270,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 26,
           "category": "64",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 26,
           "min_30_prior": 1.99,
           "median_90": 2.69
@@ -9831,7 +10282,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 26,
           "category": "36",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 26,
           "min_30_prior": 1.99,
           "median_90": 2.69
@@ -9843,7 +10294,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 25,
           "category": "76",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 25,
           "min_30_prior": 14.99,
           "median_90": 19.94
@@ -9855,7 +10306,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 25,
           "category": "83",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 25,
           "min_30_prior": 4.99,
           "median_90": 6.64
@@ -9867,7 +10318,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 24,
           "category": "77",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 24,
           "min_30_prior": 6.79,
           "median_90": 8.99
@@ -9879,7 +10330,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 24,
           "category": "70",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 24,
           "min_30_prior": 6.69,
           "median_90": 8.79
@@ -9891,7 +10342,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 24,
           "category": "70",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 24,
           "min_30_prior": 6.69,
           "median_90": 8.79
@@ -9903,7 +10354,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 24,
           "category": "70",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 24,
           "min_30_prior": 6.69,
           "median_90": 8.79
@@ -9915,7 +10366,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 24,
           "category": "6",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 24,
           "min_30_prior": 1.29,
           "median_90": 1.7
@@ -9927,7 +10378,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 26,
           "category": "5",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 23,
           "min_30_prior": 1.69,
           "median_90": 2.19
@@ -9939,7 +10390,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 26,
           "category": "5",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 23,
           "min_30_prior": 1.69,
           "median_90": 2.19
@@ -9951,7 +10402,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 23,
           "category": "81",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 23,
           "min_30_prior": 2.59,
           "median_90": 3.37
@@ -9963,7 +10414,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 23,
           "category": "36",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 23,
           "min_30_prior": 1.39,
           "median_90": 1.8
@@ -9975,7 +10426,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 23,
           "category": "36",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 23,
           "min_30_prior": 1.99,
           "median_90": 2.59
@@ -9987,7 +10438,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 23,
           "category": "36",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 23,
           "min_30_prior": 1.99,
           "median_90": 2.59
@@ -9999,7 +10450,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 22,
           "category": "77",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 22,
           "min_30_prior": 6.99,
           "median_90": 8.99
@@ -10011,7 +10462,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 22,
           "category": "43",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 22,
           "min_30_prior": 8.99,
           "median_90": 11.55
@@ -10023,7 +10474,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 22,
           "category": "36",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 22,
           "min_30_prior": 1.49,
           "median_90": 1.92
@@ -10035,7 +10486,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 22,
           "category": "28",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 22,
           "min_30_prior": 3.29,
           "median_90": 4.24
@@ -10047,7 +10498,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 22,
           "category": "47",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 22,
           "min_30_prior": 1.99,
           "median_90": 2.55
@@ -10059,7 +10510,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 22,
           "category": "82",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 22,
           "min_30_prior": 3.99,
           "median_90": 5.11
@@ -10071,7 +10522,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 22,
           "category": "62",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 22,
           "min_30_prior": 6.49,
           "median_90": 8.35
@@ -10083,7 +10534,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 22,
           "category": "81",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 22,
           "min_30_prior": 3.49,
           "median_90": 4.49
@@ -10095,7 +10546,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 22,
           "category": "43",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 22,
           "min_30_prior": 10.79,
           "median_90": 13.8
@@ -10107,7 +10558,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 22,
           "category": "36",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 22,
           "min_30_prior": 1.99,
           "median_90": 2.55
@@ -10119,7 +10570,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 22,
           "category": "76",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 22,
           "min_30_prior": 3.99,
           "median_90": 5.11
@@ -10131,7 +10582,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 22,
           "category": "75",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 22,
           "min_30_prior": 7.99,
           "median_90": 10.22
@@ -10143,7 +10594,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 22,
           "category": "75",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 22,
           "min_30_prior": 7.99,
           "median_90": 10.22
@@ -10155,7 +10606,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 22,
           "category": "81",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 22,
           "min_30_prior": 3.49,
           "median_90": 4.49
@@ -10167,7 +10618,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 22,
           "category": "83",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 22,
           "min_30_prior": 7.49,
           "median_90": 9.56
@@ -10179,7 +10630,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 22,
           "category": "82",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 22,
           "min_30_prior": 3.99,
           "median_90": 5.11
@@ -10191,7 +10642,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 22,
           "category": "82",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 22,
           "min_30_prior": 3.99,
           "median_90": 5.11
@@ -10203,7 +10654,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 22,
           "category": "82",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 22,
           "min_30_prior": 3.99,
           "median_90": 5.11
@@ -10215,7 +10666,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 22,
           "category": "82",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 22,
           "min_30_prior": 3.99,
           "median_90": 5.11
@@ -10227,7 +10678,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 22,
           "category": "82",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 22,
           "min_30_prior": 3.99,
           "median_90": 5.11
@@ -10239,7 +10690,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 22,
           "category": "82",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 22,
           "min_30_prior": 3.99,
           "median_90": 5.11
@@ -10251,7 +10702,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 22,
           "category": "82",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 22,
           "min_30_prior": 3.99,
           "median_90": 5.11
@@ -10263,7 +10714,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 22,
           "category": "82",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 22,
           "min_30_prior": 3.99,
           "median_90": 5.11
@@ -10275,7 +10726,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 22,
           "category": "82",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 22,
           "min_30_prior": 3.99,
           "median_90": 5.11
@@ -10287,7 +10738,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 22,
           "category": "82",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 22,
           "min_30_prior": 3.99,
           "median_90": 5.11
@@ -10299,34 +10750,10 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 22,
           "category": "82",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 22,
           "min_30_prior": 3.99,
           "median_90": 5.11
-        },
-        {
-          "name": "ГРАХ С МОРКОВИ BONDUELLE 425 МЛ",
-          "price": 2.15,
-          "retail": 2.77,
-          "claimed_pct": 22,
-          "category": "47",
-          "verdict": "green",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 22,
-          "min_30_prior": 2.15,
-          "median_90": 2.77
-        },
-        {
-          "name": "ФАСУЛ BONDUELLE VAPEUR ЕДЪР ЗРЯЛ 425 МЛ",
-          "price": 1.99,
-          "retail": 2.55,
-          "claimed_pct": 22,
-          "category": "46",
-          "verdict": "green",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 22,
-          "min_30_prior": 1.99,
-          "median_90": 2.55
         },
         {
           "name": "ФИЛЕ ПИЛЕ ROSO ОХЛ. ТАРЕЛКА ПИЛКО",
@@ -10335,7 +10762,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 21,
           "category": "16",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 21,
           "min_30_prior": 8.99,
           "median_90": 11.39
@@ -10347,7 +10774,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 21,
           "category": "77",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 21,
           "min_30_prior": 5.89,
           "median_90": 7.46
@@ -10359,7 +10786,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 21,
           "category": "46",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 21,
           "min_30_prior": 1.15,
           "median_90": 1.46
@@ -10371,7 +10798,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 21,
           "category": "49",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 21,
           "min_30_prior": 2.99,
           "median_90": 3.77
@@ -10383,7 +10810,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 21,
           "category": "49",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 21,
           "min_30_prior": 2.99,
           "median_90": 3.77
@@ -10395,7 +10822,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 21,
           "category": "36",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 21,
           "min_30_prior": 1.19,
           "median_90": 1.5
@@ -10407,7 +10834,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 21,
           "category": "5",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 21,
           "min_30_prior": 3.25,
           "median_90": 4.09
@@ -10419,7 +10846,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 21,
           "category": "71",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 21,
           "min_30_prior": 16.99,
           "median_90": 21.49
@@ -10431,7 +10858,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 20,
           "category": "69",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 20,
           "min_30_prior": 3.14,
           "median_90": 3.93
@@ -10443,7 +10870,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 20,
           "category": "11",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 20,
           "min_30_prior": 5.69,
           "median_90": 7.15
@@ -10455,7 +10882,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 20,
           "category": "70",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 20,
           "min_30_prior": 7.55,
           "median_90": 9.45
@@ -10467,7 +10894,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 20,
           "category": "46",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 20,
           "min_30_prior": 1.35,
           "median_90": 1.69
@@ -10479,7 +10906,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 20,
           "category": "46",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 20,
           "min_30_prior": 1.35,
           "median_90": 1.69
@@ -10491,7 +10918,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 20,
           "category": "41",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 20,
           "min_30_prior": 2.79,
           "median_90": 3.5
@@ -10503,7 +10930,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 29,
           "category": "84",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 20,
           "min_30_prior": 0.35,
           "median_90": 0.44
@@ -10515,7 +10942,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 20,
           "category": "69",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 20,
           "min_30_prior": 3.75,
           "median_90": 4.69
@@ -10527,7 +10954,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 20,
           "category": "10",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 20,
           "min_30_prior": 7.99,
           "median_90": 9.99
@@ -10539,7 +10966,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 21,
           "category": "8",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 19,
           "min_30_prior": 4.99,
           "median_90": 6.13
@@ -10551,7 +10978,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 19,
           "category": "48",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 19,
           "min_30_prior": 1.99,
           "median_90": 2.45
@@ -10563,22 +10990,10 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 18,
           "category": "48",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 18,
           "min_30_prior": 0.69,
           "median_90": 0.84
-        },
-        {
-          "name": "ВИНО ЧЕРВЕНО БЛЕК С 750 МЛ САНТА САРА БГ",
-          "price": 7.59,
-          "retail": 10.99,
-          "claimed_pct": 31,
-          "category": "76",
-          "verdict": "green",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 18,
-          "min_30_prior": 7.59,
-          "median_90": 9.29
         },
         {
           "name": "МАСЛИН. МАСЛО ЕКСТРА ВЪРДЖ. MEDITERRANEO 1 Л COPPINI IMPORT",
@@ -10587,34 +11002,10 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 18,
           "category": "43",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 18,
           "min_30_prior": 8.99,
           "median_90": 10.99
-        },
-        {
-          "name": "ВИНО СОВ. БЛАН ЧИФЛИК ЛИВАДИ ОРГАНИК 750 МЛ",
-          "price": 8.49,
-          "retail": 12.27,
-          "claimed_pct": 31,
-          "category": "75",
-          "verdict": "green",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 18,
-          "min_30_prior": 8.49,
-          "median_90": 10.38
-        },
-        {
-          "name": "ВИНО ЧИФЛИК ЛИВАДИ ЧЕРВЕНО ОРГАНИК 750 МЛ",
-          "price": 8.49,
-          "retail": 12.27,
-          "claimed_pct": 31,
-          "category": "76",
-          "verdict": "green",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 18,
-          "min_30_prior": 8.49,
-          "median_90": 10.38
         },
         {
           "name": "ЯБЪЛКИ ЗЛАТНИ КЛАС I ПР-Д ИТАЛИЯ КГ ДАР",
@@ -10623,7 +11014,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 18,
           "category": "53",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 18,
           "min_30_prior": 1.79,
           "median_90": 2.19
@@ -10635,7 +11026,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 22,
           "category": "5",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 17,
           "min_30_prior": 1.69,
           "median_90": 2.04
@@ -10647,7 +11038,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 28,
           "category": "71",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 17,
           "min_30_prior": 14.99,
           "median_90": 17.99
@@ -10659,7 +11050,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 17,
           "category": "49",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 17,
           "min_30_prior": 5.19,
           "median_90": 6.29
@@ -10671,7 +11062,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 17,
           "category": "49",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 17,
           "min_30_prior": 5.19,
           "median_90": 6.29
@@ -10683,7 +11074,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 16,
           "category": "74",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 16,
           "min_30_prior": 1.47,
           "median_90": 1.75
@@ -10695,7 +11086,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 16,
           "category": "70",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 16,
           "min_30_prior": 5.99,
           "median_90": 7.1
@@ -10707,7 +11098,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 30,
           "category": "70",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 16,
           "min_30_prior": 6.69,
           "median_90": 7.99
@@ -10719,7 +11110,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 29,
           "category": "70",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 16,
           "min_30_prior": 7.99,
           "median_90": 9.55
@@ -10731,22 +11122,10 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 16,
           "category": "6",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 16,
           "min_30_prior": 1.54,
           "median_90": 1.83
-        },
-        {
-          "name": "КОРИ ЗА БАНИЦА КАНАП ПЪЛНОЗ. РЪЧНО ТОЧЕНИ 400 ГР ОХЛ.",
-          "price": 2.59,
-          "retail": 3.47,
-          "claimed_pct": 25,
-          "category": "5",
-          "verdict": "green",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 16,
-          "min_30_prior": 2.59,
-          "median_90": 3.09
         },
         {
           "name": "ВИНО ЕНОТЕКА СОВИНЬОН БЛАН 750 МЛ",
@@ -10755,7 +11134,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 16,
           "category": "75",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 16,
           "min_30_prior": 14.59,
           "median_90": 17.38
@@ -10767,7 +11146,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 16,
           "category": "81",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 16,
           "min_30_prior": 5.99,
           "median_90": 7.15
@@ -10779,7 +11158,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 16,
           "category": "81",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 16,
           "min_30_prior": 5.99,
           "median_90": 7.15
@@ -10791,7 +11170,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 16,
           "category": "76",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 16,
           "min_30_prior": 21.59,
           "median_90": 25.56
@@ -10803,7 +11182,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 26,
           "category": "46",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 15,
           "min_30_prior": 1.35,
           "median_90": 1.59
@@ -10815,7 +11194,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 15,
           "category": "77",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 15,
           "min_30_prior": 8.99,
           "median_90": 10.59
@@ -10827,7 +11206,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 15,
           "category": "65",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 15,
           "min_30_prior": 7.99,
           "median_90": 9.45
@@ -10839,7 +11218,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 15,
           "category": "75",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 15,
           "min_30_prior": 6.99,
           "median_90": 8.25
@@ -10851,7 +11230,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 15,
           "category": "85",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 15,
           "min_30_prior": 3.12,
           "median_90": 3.68
@@ -10863,7 +11242,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 15,
           "category": "85",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 15,
           "min_30_prior": 3.12,
           "median_90": 3.68
@@ -10875,7 +11254,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 15,
           "category": "70",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 15,
           "min_30_prior": 3.64,
           "median_90": 4.29
@@ -10887,7 +11266,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 15,
           "category": "75",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 15,
           "min_30_prior": 6.99,
           "median_90": 8.25
@@ -10899,7 +11278,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 15,
           "category": "76",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 15,
           "min_30_prior": 6.99,
           "median_90": 8.25
@@ -10911,7 +11290,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 30,
           "category": "70",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 14,
           "min_30_prior": 5.18,
           "median_90": 5.99
@@ -10923,7 +11302,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 14,
           "category": "41",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 14,
           "min_30_prior": 0.95,
           "median_90": 1.1
@@ -10935,7 +11314,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 14,
           "category": "43",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 14,
           "min_30_prior": 12.99,
           "median_90": 15.18
@@ -10947,7 +11326,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 14,
           "category": "47",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 14,
           "min_30_prior": 1.09,
           "median_90": 1.27
@@ -10959,7 +11338,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 14,
           "category": "47",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 14,
           "min_30_prior": 1.75,
           "median_90": 2.04
@@ -10971,7 +11350,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 14,
           "category": "30",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 14,
           "min_30_prior": 11.49,
           "median_90": 13.29
@@ -10983,7 +11362,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 19,
           "category": "81",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 13,
           "min_30_prior": 3.89,
           "median_90": 4.49
@@ -10995,7 +11374,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 13,
           "category": "70",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 13,
           "min_30_prior": 8.99,
           "median_90": 10.37
@@ -11007,7 +11386,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 13,
           "category": "37",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 13,
           "min_30_prior": 1.99,
           "median_90": 2.29
@@ -11019,7 +11398,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 13,
           "category": "36",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 13,
           "min_30_prior": 3.29,
           "median_90": 3.79
@@ -11031,7 +11410,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 19,
           "category": "81",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 13,
           "min_30_prior": 3.89,
           "median_90": 4.49
@@ -11043,7 +11422,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 19,
           "category": "81",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 13,
           "min_30_prior": 3.89,
           "median_90": 4.49
@@ -11055,7 +11434,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 13,
           "category": "36",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 13,
           "min_30_prior": 1.99,
           "median_90": 2.3
@@ -11067,7 +11446,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 13,
           "category": "64",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 13,
           "min_30_prior": 1.32,
           "median_90": 1.51
@@ -11079,7 +11458,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 13,
           "category": "70",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 13,
           "min_30_prior": 7.99,
           "median_90": 9.2
@@ -11091,7 +11470,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 13,
           "category": "36",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 13,
           "min_30_prior": 1.99,
           "median_90": 2.29
@@ -11103,7 +11482,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 13,
           "category": "36",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 13,
           "min_30_prior": 1.99,
           "median_90": 2.29
@@ -11115,7 +11494,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 13,
           "category": "64",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 13,
           "min_30_prior": 1.32,
           "median_90": 1.51
@@ -11127,7 +11506,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 13,
           "category": "64",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 13,
           "min_30_prior": 1.32,
           "median_90": 1.51
@@ -11139,7 +11518,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 13,
           "category": "76",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 13,
           "min_30_prior": 8.59,
           "median_90": 9.89
@@ -11151,7 +11530,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 19,
           "category": "81",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 13,
           "min_30_prior": 3.89,
           "median_90": 4.49
@@ -11163,7 +11542,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 19,
           "category": "81",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 13,
           "min_30_prior": 3.89,
           "median_90": 4.49
@@ -11175,7 +11554,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 19,
           "category": "81",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 13,
           "min_30_prior": 3.89,
           "median_90": 4.49
@@ -11187,22 +11566,22 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 19,
           "category": "81",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 13,
           "min_30_prior": 3.89,
           "median_90": 4.49
         },
         {
-          "name": "МЛЯКО КИСЕЛО ЙОАННА 3.6% 400 Г ДАР",
-          "price": 0.64,
-          "retail": 0.73,
-          "claimed_pct": 12,
-          "category": "7",
+          "name": "ГРАХ С МОРКОВИ BONDUELLE 425 МЛ",
+          "price": 2.15,
+          "retail": 2.77,
+          "claimed_pct": 22,
+          "category": "47",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 13,
-          "min_30_prior": 0.64,
-          "median_90": 0.735
+          "min_30_prior": 2.15,
+          "median_90": 2.46
         },
         {
           "name": "ВИНО МЕРЛО И МАЛБЕК 750 МЛ КОНТЕМПЛЕЙШЪН",
@@ -11211,7 +11590,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 12,
           "category": "76",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 12,
           "min_30_prior": 8.99,
           "median_90": 10.22
@@ -11223,7 +11602,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 22,
           "category": "6",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 12,
           "min_30_prior": 1.55,
           "median_90": 1.77
@@ -11235,7 +11614,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 42,
           "category": "75",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 12,
           "min_30_prior": 1.49,
           "median_90": 1.69
@@ -11247,7 +11626,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 12,
           "category": "70",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 12,
           "min_30_prior": 3.99,
           "median_90": 4.55
@@ -11259,10 +11638,22 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 12,
           "category": "75",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 12,
           "min_30_prior": 8.99,
           "median_90": 10.22
+        },
+        {
+          "name": "СКУМРИЯ ЧИСТЕНА ПР-Д НОРВЕГИЯ РАЗМР. КГ МОРСКИ ДАР",
+          "price": 7.49,
+          "retail": 8.99,
+          "claimed_pct": 17,
+          "category": "30",
+          "verdict": "green",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 12,
+          "min_30_prior": 8.99,
+          "median_90": 8.49
         },
         {
           "name": "ПЮРЕ BEBELAN МЛЕЧНА КАША ЯБЪЛКИ КАЙСИЙ ОВЕСЕНИ ЯДКИ 190 ГР",
@@ -11271,7 +11662,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 12,
           "category": "64",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 12,
           "min_30_prior": 1.24,
           "median_90": 1.41
@@ -11283,7 +11674,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 12,
           "category": "64",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 12,
           "min_30_prior": 1.24,
           "median_90": 1.41
@@ -11295,7 +11686,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 12,
           "category": "64",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 12,
           "min_30_prior": 1.24,
           "median_90": 1.41
@@ -11307,7 +11698,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 12,
           "category": "64",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 12,
           "min_30_prior": 1.6,
           "median_90": 1.82
@@ -11319,7 +11710,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 12,
           "category": "64",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 12,
           "min_30_prior": 1.6,
           "median_90": 1.82
@@ -11331,7 +11722,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 12,
           "category": "48",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 12,
           "min_30_prior": 1.25,
           "median_90": 1.42
@@ -11343,7 +11734,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 12,
           "category": "64",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 12,
           "min_30_prior": 1.24,
           "median_90": 1.41
@@ -11355,7 +11746,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 12,
           "category": "76",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 12,
           "min_30_prior": 14.99,
           "median_90": 16.99
@@ -11367,7 +11758,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 12,
           "category": "75",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 12,
           "min_30_prior": 12.59,
           "median_90": 14.31
@@ -11379,7 +11770,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 12,
           "category": "64",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 12,
           "min_30_prior": 1.6,
           "median_90": 1.82
@@ -11391,7 +11782,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 12,
           "category": "63",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 12,
           "min_30_prior": 2.19,
           "median_90": 2.48
@@ -11403,7 +11794,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 12,
           "category": "64",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 12,
           "min_30_prior": 1.24,
           "median_90": 1.41
@@ -11415,7 +11806,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 25,
           "category": "72",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 12,
           "min_30_prior": 2.34,
           "median_90": 2.65
@@ -11427,7 +11818,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 25,
           "category": "72",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 12,
           "min_30_prior": 2.34,
           "median_90": 2.65
@@ -11439,7 +11830,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 12,
           "category": "76",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 12,
           "min_30_prior": 12.59,
           "median_90": 14.31
@@ -11451,7 +11842,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 12,
           "category": "76",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 12,
           "min_30_prior": 22.59,
           "median_90": 25.56
@@ -11463,10 +11854,22 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 12,
           "category": "75",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 12,
           "min_30_prior": 8.99,
           "median_90": 10.22
+        },
+        {
+          "name": "МЛЯКО КИСЕЛО ЙОАННА 3.6% 400 Г ДАР",
+          "price": 0.64,
+          "retail": 0.73,
+          "claimed_pct": 12,
+          "category": "7",
+          "verdict": "green",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 12,
+          "min_30_prior": 0.64,
+          "median_90": 0.73
         },
         {
           "name": "ЛЮТЕНИЦА СОФРА МАКЕДОНСКА БЕЗ ЗАХАР 550 Г БУРКАН",
@@ -11475,7 +11878,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 21,
           "category": "49",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 12,
           "min_30_prior": 2.99,
           "median_90": 3.39
@@ -11487,10 +11890,22 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 12,
           "category": "75",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 12,
           "min_30_prior": 9.69,
           "median_90": 10.99
+        },
+        {
+          "name": "ФАСУЛ BONDUELLE VAPEUR ЕДЪР ЗРЯЛ 425 МЛ",
+          "price": 1.99,
+          "retail": 2.55,
+          "claimed_pct": 22,
+          "category": "46",
+          "verdict": "green",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 12,
+          "min_30_prior": 1.99,
+          "median_90": 2.27
         },
         {
           "name": "ЧАЙ БИОПРОГРАМА МЕНТА 20 БР Х 1.5 Г КУТИЯ",
@@ -11499,7 +11914,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "72",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 11,
           "min_30_prior": 0.99,
           "median_90": 1.11
@@ -11511,7 +11926,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 20,
           "category": "7",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 11,
           "min_30_prior": 0.82,
           "median_90": 0.92
@@ -11523,7 +11938,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "66",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 11,
           "min_30_prior": 0.75,
           "median_90": 0.84
@@ -11535,7 +11950,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "66",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 11,
           "min_30_prior": 0.84,
           "median_90": 0.94
@@ -11547,7 +11962,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "49",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 11,
           "min_30_prior": 3.39,
           "median_90": 3.83
@@ -11559,7 +11974,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "69",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 11,
           "min_30_prior": 2.03,
           "median_90": 2.28
@@ -11571,7 +11986,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "63",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 11,
           "min_30_prior": 2.45,
           "median_90": 2.76
@@ -11583,7 +11998,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "63",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 11,
           "min_30_prior": 2.45,
           "median_90": 2.76
@@ -11595,7 +12010,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "63",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 11,
           "min_30_prior": 2.45,
           "median_90": 2.76
@@ -11607,7 +12022,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "63",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 11,
           "min_30_prior": 2.49,
           "median_90": 2.81
@@ -11619,7 +12034,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "36",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 11,
           "min_30_prior": 2.39,
           "median_90": 2.7
@@ -11631,7 +12046,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "47",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 11,
           "min_30_prior": 1.0,
           "median_90": 1.12
@@ -11643,7 +12058,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "63",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 11,
           "min_30_prior": 2.45,
           "median_90": 2.76
@@ -11655,7 +12070,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "63",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 11,
           "min_30_prior": 2.45,
           "median_90": 2.76
@@ -11667,7 +12082,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "63",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 11,
           "min_30_prior": 2.45,
           "median_90": 2.76
@@ -11679,7 +12094,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "28",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 11,
           "min_30_prior": 15.49,
           "median_90": 17.38
@@ -11691,7 +12106,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "77",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 11,
           "min_30_prior": 6.19,
           "median_90": 6.99
@@ -11703,7 +12118,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "72",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 11,
           "min_30_prior": 1.19,
           "median_90": 1.33
@@ -11715,7 +12130,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "72",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 11,
           "min_30_prior": 0.75,
           "median_90": 0.84
@@ -11727,7 +12142,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "11",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 11,
           "min_30_prior": 6.82,
           "median_90": 7.66
@@ -11739,7 +12154,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "48",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 11,
           "min_30_prior": 1.09,
           "median_90": 1.22
@@ -11751,7 +12166,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "48",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 11,
           "min_30_prior": 1.13,
           "median_90": 1.27
@@ -11763,7 +12178,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 14,
           "category": "46",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 11,
           "min_30_prior": 0.55,
           "median_90": 0.62
@@ -11775,7 +12190,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 14,
           "category": "46",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 11,
           "min_30_prior": 0.55,
           "median_90": 0.62
@@ -11787,7 +12202,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "48",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 11,
           "min_30_prior": 0.86,
           "median_90": 0.97
@@ -11799,7 +12214,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "48",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 11,
           "min_30_prior": 0.86,
           "median_90": 0.97
@@ -11811,7 +12226,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "63",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 11,
           "min_30_prior": 2.45,
           "median_90": 2.76
@@ -11823,7 +12238,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 20,
           "category": "76",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 11,
           "min_30_prior": 6.39,
           "median_90": 7.19
@@ -11835,7 +12250,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 20,
           "category": "75",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 11,
           "min_30_prior": 6.39,
           "median_90": 7.19
@@ -11847,7 +12262,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "76",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 11,
           "min_30_prior": 7.99,
           "median_90": 8.99
@@ -11859,7 +12274,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "76",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 11,
           "min_30_prior": 13.19,
           "median_90": 14.82
@@ -11871,7 +12286,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "76",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 11,
           "min_30_prior": 10.89,
           "median_90": 12.27
@@ -11883,7 +12298,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 22,
           "category": "71",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 11,
           "min_30_prior": 23.99,
           "median_90": 26.99
@@ -11895,7 +12310,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "47",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 11,
           "min_30_prior": 1.06,
           "median_90": 1.19
@@ -11907,7 +12322,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "48",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 11,
           "min_30_prior": 0.85,
           "median_90": 0.96
@@ -11919,7 +12334,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "63",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 11,
           "min_30_prior": 2.45,
           "median_90": 2.76
@@ -11931,7 +12346,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "63",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 11,
           "min_30_prior": 2.45,
           "median_90": 2.76
@@ -11943,7 +12358,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "67",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 11,
           "min_30_prior": 0.31,
           "median_90": 0.35
@@ -11955,7 +12370,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "69",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 11,
           "min_30_prior": 2.45,
           "median_90": 2.75
@@ -11967,7 +12382,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "69",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 11,
           "min_30_prior": 2.45,
           "median_90": 2.75
@@ -11979,7 +12394,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "69",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 11,
           "min_30_prior": 2.45,
           "median_90": 2.75
@@ -11991,7 +12406,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "7",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 11,
           "min_30_prior": 0.49,
           "median_90": 0.55
@@ -12003,7 +12418,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "75",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 11,
           "min_30_prior": 8.49,
           "median_90": 9.49
@@ -12015,7 +12430,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "75",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 11,
           "min_30_prior": 8.49,
           "median_90": 9.49
@@ -12027,7 +12442,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "75",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 11,
           "min_30_prior": 11.99,
           "median_90": 13.49
@@ -12039,7 +12454,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 28,
           "category": "70",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 10,
           "min_30_prior": 5.95,
           "median_90": 6.59
@@ -12051,7 +12466,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 10,
           "category": "72",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 10,
           "min_30_prior": 0.95,
           "median_90": 1.06
@@ -12063,7 +12478,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 10,
           "category": "36",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 10,
           "min_30_prior": 1.65,
           "median_90": 1.84
@@ -12075,7 +12490,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 10,
           "category": "48",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 10,
           "min_30_prior": 0.69,
           "median_90": 0.77
@@ -12087,7 +12502,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 10,
           "category": "66",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 10,
           "min_30_prior": 0.77,
           "median_90": 0.86
@@ -12099,7 +12514,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 28,
           "category": "70",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 10,
           "min_30_prior": 5.95,
           "median_90": 6.59
@@ -12111,7 +12526,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 10,
           "category": "77",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 10,
           "min_30_prior": 8.89,
           "median_90": 9.89
@@ -12123,7 +12538,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 10,
           "category": "75",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 10,
           "min_30_prior": 4.39,
           "median_90": 4.89
@@ -12135,7 +12550,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 10,
           "category": "70",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 10,
           "min_30_prior": 8.28,
           "median_90": 9.2
@@ -12147,7 +12562,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 10,
           "category": "72",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 10,
           "min_30_prior": 0.95,
           "median_90": 1.06
@@ -12159,7 +12574,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 10,
           "category": "72",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 10,
           "min_30_prior": 0.96,
           "median_90": 1.07
@@ -12171,7 +12586,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 10,
           "category": "72",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 10,
           "min_30_prior": 2.69,
           "median_90": 2.99
@@ -12183,7 +12598,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 10,
           "category": "72",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 10,
           "min_30_prior": 2.69,
           "median_90": 2.99
@@ -12195,7 +12610,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 10,
           "category": "70",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 10,
           "min_30_prior": 9.69,
           "median_90": 10.79
@@ -12207,7 +12622,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 10,
           "category": "36",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 10,
           "min_30_prior": 0.99,
           "median_90": 1.1
@@ -12219,7 +12634,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "48",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 10,
           "min_30_prior": 1.29,
           "median_90": 1.43
@@ -12231,7 +12646,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 10,
           "category": "77",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 10,
           "min_30_prior": 8.99,
           "median_90": 9.99
@@ -12243,7 +12658,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 10,
           "category": "77",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 10,
           "min_30_prior": 67.99,
           "median_90": 75.89
@@ -12255,7 +12670,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 10,
           "category": "77",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 10,
           "min_30_prior": 76.99,
           "median_90": 85.89
@@ -12267,7 +12682,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 10,
           "category": "75",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 10,
           "min_30_prior": 10.29,
           "median_90": 11.49
@@ -12279,7 +12694,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 10,
           "category": "76",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 10,
           "min_30_prior": 10.29,
           "median_90": 11.49
@@ -12291,7 +12706,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 10,
           "category": "76",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 10,
           "min_30_prior": 13.49,
           "median_90": 14.99
@@ -12303,7 +12718,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 9,
           "category": "76",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 10,
           "min_30_prior": 17.99,
           "median_90": 19.99
@@ -12315,7 +12730,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 10,
           "category": "84",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 10,
           "min_30_prior": 0.44,
           "median_90": 0.49
@@ -12327,22 +12742,10 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 10,
           "category": "84",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 10,
           "min_30_prior": 0.44,
           "median_90": 0.49
-        },
-        {
-          "name": "** ВИНО МАЛИНОВО G. FILIPOFF 750 МЛ ЗАГРЕЙ",
-          "price": 7.59,
-          "retail": 10.22,
-          "claimed_pct": 26,
-          "category": "76",
-          "verdict": "green",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 8,
-          "min_30_prior": 7.59,
-          "median_90": 8.29
         },
         {
           "name": "КЪРПИ ВЛАЖНИ АНТИБАКТ. HANKIES XL 4X15 БР",
@@ -12351,7 +12754,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 7,
           "category": "84",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 7,
           "min_30_prior": 2.05,
           "median_90": 2.21
@@ -12363,7 +12766,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 7,
           "category": "84",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 7,
           "min_30_prior": 2.05,
           "median_90": 2.21
@@ -12375,7 +12778,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 35,
           "category": "1",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 35,
           "min_30_prior": 0.99,
           "median_90": 1.53,
@@ -12388,7 +12791,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 23,
           "category": "40",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 23,
           "min_30_prior": 0.79,
           "median_90": 1.02,
@@ -12401,7 +12804,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 21,
           "category": "9",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 21,
           "min_30_prior": 6.29,
           "median_90": 7.92,
@@ -12414,7 +12817,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 20,
           "category": "9",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 20,
           "min_30_prior": 5.31,
           "median_90": 6.64,
@@ -12427,7 +12830,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 20,
           "category": "9",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 20,
           "min_30_prior": 9.49,
           "median_90": 11.9,
@@ -12440,7 +12843,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 19,
           "category": "9",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 15,
           "min_30_prior": 7.09,
           "median_90": 8.36,
@@ -12453,7 +12856,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 15,
           "category": "8",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 11,
           "min_30_prior": 7.99,
           "median_90": 8.99,
@@ -12466,7 +12869,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 13,
           "category": "9",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 9,
           "min_30_prior": 4.68,
           "median_90": 5.13,
@@ -12479,7 +12882,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "9",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 7,
           "min_30_prior": 6.74,
           "median_90": 7.28,
@@ -12492,7 +12895,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 48,
           "category": "68",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 48,
           "min_30_prior": 0.49,
           "median_90": 0.95
@@ -12504,7 +12907,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 48,
           "category": "68",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 48,
           "min_30_prior": 0.49,
           "median_90": 0.95
@@ -12516,7 +12919,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 43,
           "category": "21",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 43,
           "min_30_prior": 4.99,
           "median_90": 8.79
@@ -12528,7 +12931,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 41,
           "category": "70",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 41,
           "min_30_prior": 3.99,
           "median_90": 6.79
@@ -12540,7 +12943,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 41,
           "category": "70",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 41,
           "min_30_prior": 3.99,
           "median_90": 6.79
@@ -12552,7 +12955,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 39,
           "category": "21",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 39,
           "min_30_prior": 4.99,
           "median_90": 8.18
@@ -12564,7 +12967,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 39,
           "category": "21",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 39,
           "min_30_prior": 4.99,
           "median_90": 8.18
@@ -12576,7 +12979,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 39,
           "category": "21",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 39,
           "min_30_prior": 4.99,
           "median_90": 8.18
@@ -12588,7 +12991,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 39,
           "category": "21",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 39,
           "min_30_prior": 4.99,
           "median_90": 8.18
@@ -12600,7 +13003,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 38,
           "category": "21",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 38,
           "min_30_prior": 4.99,
           "median_90": 8.09
@@ -12612,7 +13015,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 43,
           "category": "21",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 36,
           "min_30_prior": 4.99,
           "median_90": 7.79
@@ -12624,7 +13027,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 36,
           "category": "21",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 36,
           "min_30_prior": 4.99,
           "median_90": 7.79
@@ -12636,7 +13039,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 31,
           "category": "82",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 31,
           "min_30_prior": 2.99,
           "median_90": 4.32
@@ -12648,7 +13051,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 31,
           "category": "82",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 31,
           "min_30_prior": 2.99,
           "median_90": 4.32
@@ -12660,7 +13063,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 31,
           "category": "81",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 31,
           "min_30_prior": 2.09,
           "median_90": 3.01
@@ -12672,7 +13075,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 31,
           "category": "81",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 31,
           "min_30_prior": 2.09,
           "median_90": 3.01
@@ -12684,7 +13087,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 31,
           "category": "82",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 31,
           "min_30_prior": 2.99,
           "median_90": 4.32
@@ -12696,7 +13099,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 31,
           "category": "82",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 31,
           "min_30_prior": 2.99,
           "median_90": 4.32
@@ -12708,7 +13111,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 31,
           "category": "82",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 31,
           "min_30_prior": 2.99,
           "median_90": 4.32
@@ -12720,7 +13123,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 30,
           "category": "70",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 30,
           "min_30_prior": 7.89,
           "median_90": 11.24
@@ -12732,7 +13135,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 50,
           "category": "47",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 28,
           "min_30_prior": 0.83,
           "median_90": 1.15
@@ -12744,7 +13147,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 27,
           "category": "71",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 27,
           "min_30_prior": 25.99,
           "median_90": 35.49
@@ -12756,7 +13159,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 26,
           "category": "14",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 26,
           "min_30_prior": 1.45,
           "median_90": 1.95
@@ -12768,7 +13171,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 25,
           "category": "71",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 25,
           "min_30_prior": 23.49,
           "median_90": 31.49
@@ -12780,7 +13183,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 26,
           "category": "52",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 24,
           "min_30_prior": 1.29,
           "median_90": 1.7
@@ -12792,7 +13195,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 23,
           "category": "75",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 23,
           "min_30_prior": 3.59,
           "median_90": 4.65
@@ -12804,7 +13207,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 22,
           "category": "6",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 22,
           "min_30_prior": 1.39,
           "median_90": 1.78
@@ -12816,7 +13219,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 22,
           "category": "43",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 22,
           "min_30_prior": 11.99,
           "median_90": 15.39
@@ -12828,7 +13231,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 44,
           "category": "68",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 22,
           "min_30_prior": 1.79,
           "median_90": 2.29
@@ -12840,7 +13243,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 44,
           "category": "68",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 22,
           "min_30_prior": 1.79,
           "median_90": 2.29
@@ -12852,7 +13255,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 21,
           "category": "7",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 21,
           "min_30_prior": 1.04,
           "median_90": 1.32
@@ -12864,7 +13267,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 20,
           "category": "70",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 20,
           "min_30_prior": 8.39,
           "median_90": 10.49
@@ -12876,7 +13279,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 20,
           "category": "70",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 20,
           "min_30_prior": 8.39,
           "median_90": 10.49
@@ -12888,7 +13291,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 20,
           "category": "49",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 20,
           "min_30_prior": 4.89,
           "median_90": 6.13
@@ -12900,7 +13303,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 20,
           "category": "6",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 20,
           "min_30_prior": 1.99,
           "median_90": 2.49
@@ -12912,7 +13315,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 20,
           "category": "14",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 20,
           "min_30_prior": 1.75,
           "median_90": 2.19
@@ -12924,7 +13327,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 20,
           "category": "10",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 20,
           "min_30_prior": 6.79,
           "median_90": 8.49
@@ -12936,7 +13339,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 20,
           "category": "10",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 18,
           "min_30_prior": 10.49,
           "median_90": 12.78
@@ -12948,7 +13351,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 17,
           "category": "80",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 17,
           "min_30_prior": 1.69,
           "median_90": 2.04
@@ -12960,7 +13363,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 24,
           "category": "71",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 17,
           "min_30_prior": 18.99,
           "median_90": 22.99
@@ -12972,7 +13375,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 24,
           "category": "12",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 16,
           "min_30_prior": 5.99,
           "median_90": 7.09
@@ -12984,7 +13387,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 16,
           "category": "75",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 16,
           "min_30_prior": 5.99,
           "median_90": 7.09
@@ -12996,7 +13399,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 16,
           "category": "76",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 16,
           "min_30_prior": 5.99,
           "median_90": 7.09
@@ -13008,7 +13411,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 16,
           "category": "27",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 16,
           "min_30_prior": 2.99,
           "median_90": 3.57
@@ -13020,7 +13423,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 24,
           "category": "12",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 16,
           "min_30_prior": 5.99,
           "median_90": 7.09
@@ -13032,7 +13435,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 16,
           "category": "75",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 16,
           "min_30_prior": 5.99,
           "median_90": 7.09
@@ -13044,7 +13447,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 15,
           "category": "77",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 15,
           "min_30_prior": 6.09,
           "median_90": 7.19
@@ -13056,7 +13459,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 15,
           "category": "75",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 15,
           "min_30_prior": 10.49,
           "median_90": 12.27
@@ -13068,7 +13471,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 15,
           "category": "76",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 15,
           "min_30_prior": 10.49,
           "median_90": 12.27
@@ -13080,7 +13483,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 15,
           "category": "70",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 15,
           "min_30_prior": 5.99,
           "median_90": 7.05
@@ -13092,7 +13495,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 15,
           "category": "76",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 15,
           "min_30_prior": 9.99,
           "median_90": 11.75
@@ -13104,7 +13507,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 15,
           "category": "75",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 15,
           "min_30_prior": 9.99,
           "median_90": 11.75
@@ -13116,7 +13519,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 15,
           "category": "76",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 15,
           "min_30_prior": 9.99,
           "median_90": 11.75
@@ -13128,7 +13531,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 15,
           "category": "76",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 15,
           "min_30_prior": 10.49,
           "median_90": 12.27
@@ -13140,7 +13543,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 13,
           "category": "77",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 13,
           "min_30_prior": 8.49,
           "median_90": 9.71
@@ -13152,7 +13555,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 13,
           "category": "70",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 13,
           "min_30_prior": 6.89,
           "median_90": 7.89
@@ -13164,7 +13567,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 13,
           "category": "76",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 13,
           "min_30_prior": 11.59,
           "median_90": 13.29
@@ -13176,7 +13579,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 13,
           "category": "70",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 13,
           "min_30_prior": 6.89,
           "median_90": 7.89
@@ -13188,7 +13591,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 13,
           "category": "47",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 13,
           "min_30_prior": 1.15,
           "median_90": 1.32
@@ -13200,7 +13603,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 12,
           "category": "64",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 12,
           "min_30_prior": 1.68,
           "median_90": 1.92
@@ -13212,7 +13615,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 12,
           "category": "64",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 12,
           "min_30_prior": 1.61,
           "median_90": 1.84
@@ -13224,7 +13627,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 12,
           "category": "64",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 12,
           "min_30_prior": 1.61,
           "median_90": 1.84
@@ -13236,7 +13639,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 12,
           "category": "64",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 12,
           "min_30_prior": 1.68,
           "median_90": 1.92
@@ -13248,22 +13651,10 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 12,
           "category": "64",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 12,
           "min_30_prior": 1.68,
           "median_90": 1.92
-        },
-        {
-          "name": "КАФЕ DALLMAYR SELECTION 1 КГ ЗЪРНА *",
-          "price": 21.99,
-          "retail": 27.95,
-          "claimed_pct": 21,
-          "category": "71",
-          "verdict": "yellow",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 12,
-          "min_30_prior": 21.99,
-          "median_90": 24.97
         },
         {
           "name": "НАДЕНИЦА РОДОПСКА 360 Г ВАКУУМ ДЕЛИКАТЕС 2",
@@ -13272,7 +13663,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 12,
           "category": "27",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 12,
           "min_30_prior": 2.99,
           "median_90": 3.39
@@ -13284,7 +13675,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 12,
           "category": "75",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 12,
           "min_30_prior": 7.49,
           "median_90": 8.49
@@ -13296,7 +13687,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 12,
           "category": "75",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 12,
           "min_30_prior": 7.49,
           "median_90": 8.49
@@ -13308,7 +13699,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 12,
           "category": "75",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 12,
           "min_30_prior": 7.49,
           "median_90": 8.49
@@ -13320,7 +13711,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "67",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 11,
           "min_30_prior": 0.91,
           "median_90": 1.02
@@ -13332,7 +13723,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "67",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 11,
           "min_30_prior": 0.91,
           "median_90": 1.02
@@ -13344,7 +13735,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "67",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 11,
           "min_30_prior": 0.91,
           "median_90": 1.02
@@ -13356,7 +13747,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "75",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 11,
           "min_30_prior": 5.74,
           "median_90": 6.45
@@ -13368,7 +13759,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "62",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 11,
           "min_30_prior": 8.15,
           "median_90": 9.15
@@ -13380,7 +13771,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "76",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 11,
           "min_30_prior": 5.74,
           "median_90": 6.45
@@ -13392,7 +13783,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "76",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 11,
           "min_30_prior": 4.15,
           "median_90": 4.65
@@ -13404,7 +13795,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "76",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 11,
           "min_30_prior": 4.15,
           "median_90": 4.65
@@ -13416,7 +13807,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "75",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 11,
           "min_30_prior": 5.74,
           "median_90": 6.45
@@ -13428,7 +13819,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "71",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 11,
           "min_30_prior": 32.59,
           "median_90": 36.71
@@ -13440,7 +13831,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "7",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 11,
           "min_30_prior": 0.73,
           "median_90": 0.82
@@ -13452,7 +13843,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "76",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 11,
           "min_30_prior": 5.74,
           "median_90": 6.45
@@ -13464,7 +13855,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "48",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 11,
           "min_30_prior": 1.09,
           "median_90": 1.22
@@ -13476,7 +13867,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "69",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 11,
           "min_30_prior": 3.69,
           "median_90": 4.14
@@ -13488,7 +13879,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "48",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 11,
           "min_30_prior": 1.25,
           "median_90": 1.4
@@ -13500,7 +13891,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "75",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 11,
           "min_30_prior": 14.99,
           "median_90": 16.87
@@ -13512,7 +13903,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 10,
           "category": "75",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 10,
           "min_30_prior": 6.99,
           "median_90": 7.79
@@ -13524,7 +13915,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 10,
           "category": "75",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 10,
           "min_30_prior": 6.99,
           "median_90": 7.79
@@ -13536,7 +13927,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 10,
           "category": "76",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 10,
           "min_30_prior": 6.99,
           "median_90": 7.79
@@ -13548,7 +13939,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 10,
           "category": "66",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 10,
           "min_30_prior": 1.43,
           "median_90": 1.59
@@ -13560,7 +13951,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 10,
           "category": "70",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 10,
           "min_30_prior": 3.68,
           "median_90": 4.09
@@ -13572,7 +13963,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 10,
           "category": "72",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 10,
           "min_30_prior": 4.99,
           "median_90": 5.57
@@ -13584,7 +13975,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 10,
           "category": "69",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 10,
           "min_30_prior": 2.74,
           "median_90": 3.05
@@ -13596,7 +13987,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 10,
           "category": "65",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 10,
           "min_30_prior": 19.32,
           "median_90": 21.47
@@ -13608,7 +13999,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 12,
           "category": "27",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 10,
           "min_30_prior": 6.89,
           "median_90": 7.66
@@ -13620,7 +14011,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 10,
           "category": "65",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 10,
           "min_30_prior": 10.55,
           "median_90": 11.75
@@ -13632,7 +14023,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 10,
           "category": "70",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 10,
           "min_30_prior": 5.25,
           "median_90": 5.85
@@ -13644,7 +14035,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 10,
           "category": "72",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 10,
           "min_30_prior": 4.59,
           "median_90": 5.11
@@ -13656,7 +14047,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 10,
           "category": "77",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 10,
           "min_30_prior": 23.99,
           "median_90": 26.69
@@ -13668,7 +14059,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 10,
           "category": "70",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 10,
           "min_30_prior": 10.55,
           "median_90": 11.75
@@ -13680,7 +14071,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 10,
           "category": "70",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 10,
           "min_30_prior": 9.65,
           "median_90": 10.73
@@ -13692,7 +14083,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 10,
           "category": "48",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 10,
           "min_30_prior": 1.94,
           "median_90": 2.16
@@ -13704,7 +14095,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 10,
           "category": "69",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 10,
           "min_30_prior": 3.95,
           "median_90": 4.41
@@ -13716,7 +14107,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 10,
           "category": "67",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 10,
           "min_30_prior": 0.69,
           "median_90": 0.77
@@ -13728,7 +14119,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 10,
           "category": "67",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 10,
           "min_30_prior": 0.69,
           "median_90": 0.77
@@ -13740,7 +14131,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 10,
           "category": "67",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 10,
           "min_30_prior": 0.69,
           "median_90": 0.77
@@ -13752,7 +14143,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 10,
           "category": "67",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 10,
           "min_30_prior": 0.69,
           "median_90": 0.77
@@ -13764,7 +14155,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 10,
           "category": "48",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 10,
           "min_30_prior": 1.95,
           "median_90": 2.17
@@ -13776,7 +14167,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 10,
           "category": "75",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 10,
           "min_30_prior": 6.99,
           "median_90": 7.79
@@ -13788,7 +14179,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 10,
           "category": "76",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 10,
           "min_30_prior": 6.99,
           "median_90": 7.79
@@ -13800,7 +14191,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 10,
           "category": "69",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 10,
           "min_30_prior": 3.49,
           "median_90": 3.88
@@ -13812,7 +14203,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 10,
           "category": "65",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 10,
           "min_30_prior": 23.39,
           "median_90": 25.99
@@ -13824,7 +14215,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 10,
           "category": "65",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 10,
           "min_30_prior": 17.99,
           "median_90": 19.99
@@ -13836,7 +14227,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 21,
           "category": "75",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 8,
           "min_30_prior": 5.49,
           "median_90": 5.99
@@ -13848,7 +14239,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 21,
           "category": "76",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 8,
           "min_30_prior": 5.49,
           "median_90": 5.99
@@ -13860,7 +14251,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 21,
           "category": "76",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 8,
           "min_30_prior": 5.49,
           "median_90": 5.99
@@ -13872,7 +14263,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 21,
           "category": "75",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 8,
           "min_30_prior": 5.49,
           "median_90": 5.99
@@ -13884,22 +14275,10 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 16,
           "category": "7",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 8,
           "min_30_prior": 0.78,
           "median_90": 0.85
-        },
-        {
-          "name": "РАКИЯ БОЛГАРЕ ГРОЗДОВА ОТЛЕЖАЛА 700 МЛ",
-          "price": 5.99,
-          "retail": 6.95,
-          "claimed_pct": 14,
-          "category": "77",
-          "verdict": "yellow",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 7,
-          "min_30_prior": 5.99,
-          "median_90": 6.47
         },
         {
           "name": "МАСЛИНИ ЗЕЛЕНИ НА ГРИЛ С ПИКАНТЕН ДРЕСИНГ КГ, ГЪРЦИЯ",
@@ -13908,7 +14287,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 20,
           "category": "62",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 7,
           "min_30_prior": 5.69,
           "median_90": 6.09
@@ -13920,7 +14299,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "65",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 7,
           "min_30_prior": 8.49,
           "median_90": 9.12
@@ -13932,7 +14311,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 7,
           "category": "80",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 7,
           "min_30_prior": 0.95,
           "median_90": 1.02
@@ -13944,7 +14323,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 20,
           "category": "62",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 7,
           "min_30_prior": 5.69,
           "median_90": 6.09
@@ -13956,7 +14335,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 15,
           "category": "84",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 6,
           "min_30_prior": 2.19,
           "median_90": 2.33
@@ -13968,7 +14347,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 16,
           "category": "62",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 6,
           "min_30_prior": 5.39,
           "median_90": 5.75
@@ -13980,7 +14359,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 6,
           "category": "81",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 6,
           "min_30_prior": 2.29,
           "median_90": 2.43
@@ -13992,7 +14371,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 15,
           "category": "84",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 6,
           "min_30_prior": 2.19,
           "median_90": 2.33
@@ -14004,7 +14383,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 10,
           "category": "84",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 6,
           "min_30_prior": 1.66,
           "median_90": 1.76
@@ -14016,7 +14395,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 10,
           "category": "84",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 6,
           "min_30_prior": 1.66,
           "median_90": 1.76
@@ -14028,7 +14407,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 15,
           "category": "76",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 5,
           "min_30_prior": 10.49,
           "median_90": 10.99
@@ -14040,7 +14419,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 15,
           "category": "13",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 5,
           "min_30_prior": 3.29,
           "median_90": 3.45
@@ -14052,7 +14431,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 22,
           "category": "81",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 4,
           "min_30_prior": 4.39,
           "median_90": 4.59
@@ -14064,7 +14443,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 25,
           "category": "69",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 4,
           "min_30_prior": 2.29,
           "median_90": 2.39
@@ -14076,7 +14455,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 25,
           "category": "69",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 4,
           "min_30_prior": 2.29,
           "median_90": 2.39
@@ -14088,7 +14467,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 22,
           "category": "81",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 4,
           "min_30_prior": 4.39,
           "median_90": 4.59
@@ -14100,7 +14479,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 22,
           "category": "81",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 4,
           "min_30_prior": 4.39,
           "median_90": 4.59
@@ -14112,7 +14491,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 24,
           "category": "81",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 4,
           "min_30_prior": 2.49,
           "median_90": 2.59
@@ -14124,7 +14503,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 13,
           "category": "64",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 3,
           "min_30_prior": 1.15,
           "median_90": 1.19
@@ -14136,7 +14515,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 23,
           "category": "81",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 3,
           "min_30_prior": 3.29,
           "median_90": 3.39
@@ -14148,7 +14527,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 10,
           "category": "67",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 2,
           "min_30_prior": 0.45,
           "median_90": 0.46
@@ -14160,7 +14539,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 10,
           "category": "67",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 2,
           "min_30_prior": 0.45,
           "median_90": 0.46
@@ -14172,7 +14551,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 20,
           "category": "36",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 20,
           "min_30_prior": 0.99,
           "median_90": 1.38,
@@ -14185,7 +14564,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 20,
           "category": "36",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 20,
           "min_30_prior": 0.99,
           "median_90": 1.38,
@@ -14198,7 +14577,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 13,
           "category": "9",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 13,
           "min_30_prior": 5.99,
           "median_90": 7.99,
@@ -14211,7 +14590,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "9",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 3,
           "min_30_prior": 3.55,
           "median_90": 4.09,
@@ -14224,7 +14603,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 10,
           "category": "9",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 0,
           "min_30_prior": 8.95,
           "median_90": 8.97,
@@ -14237,7 +14616,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 10,
           "category": "9",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 0,
           "min_30_prior": 8.39,
           "median_90": 8.42,
@@ -14250,7 +14629,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 47,
           "category": "69",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 47,
           "min_30_prior": 0.79,
           "median_90": 1.69
@@ -14262,7 +14641,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 22,
           "category": "69",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 22,
           "min_30_prior": 0.76,
           "median_90": 1.27
@@ -14274,7 +14653,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 21,
           "category": "69",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 21,
           "min_30_prior": 2.29,
           "median_90": 2.92
@@ -14286,7 +14665,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 21,
           "category": "7",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 21,
           "min_30_prior": 0.69,
           "median_90": 0.91
@@ -14298,22 +14677,10 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 21,
           "category": "36",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 21,
           "min_30_prior": 1.49,
           "median_90": 2.15
-        },
-        {
-          "name": "МЛЯКО КИСЕЛО OLYMPUS 3.6% 400 ГР",
-          "price": 0.74,
-          "retail": 0.92,
-          "claimed_pct": 20,
-          "category": "7",
-          "verdict": "red",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 20,
-          "min_30_prior": 0.73,
-          "median_90": 0.92
         },
         {
           "name": "МАКАРОНИ LA MOLISANA ПЕНЕ РИГАТЕ 500 ГР IMPORT",
@@ -14322,7 +14689,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 20,
           "category": "36",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 20,
           "min_30_prior": 0.99,
           "median_90": 1.38
@@ -14334,7 +14701,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 18,
           "category": "75",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 18,
           "min_30_prior": 7.59,
           "median_90": 9.71
@@ -14346,7 +14713,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 16,
           "category": "15",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 16,
           "min_30_prior": 5.99,
           "median_90": 7.49
@@ -14358,7 +14725,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 18,
           "category": "16",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 16,
           "min_30_prior": 5.69,
           "median_90": 7.15
@@ -14370,7 +14737,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 15,
           "category": "75",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 15,
           "min_30_prior": 6.39,
           "median_90": 8.18
@@ -14382,7 +14749,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 15,
           "category": "76",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 15,
           "min_30_prior": 6.39,
           "median_90": 8.18
@@ -14394,7 +14761,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 14,
           "category": "81",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 14,
           "min_30_prior": 2.19,
           "median_90": 3.01
@@ -14406,7 +14773,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 14,
           "category": "81",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 14,
           "min_30_prior": 2.19,
           "median_90": 3.01
@@ -14418,7 +14785,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 14,
           "category": "81",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 14,
           "min_30_prior": 2.19,
           "median_90": 3.01
@@ -14430,7 +14797,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 14,
           "category": "81",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 14,
           "min_30_prior": 2.19,
           "median_90": 3.01
@@ -14442,7 +14809,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 14,
           "category": "81",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 14,
           "min_30_prior": 2.19,
           "median_90": 3.01
@@ -14454,7 +14821,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 14,
           "category": "81",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 14,
           "min_30_prior": 2.19,
           "median_90": 3.01
@@ -14466,7 +14833,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 14,
           "category": "81",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 14,
           "min_30_prior": 2.19,
           "median_90": 3.01
@@ -14478,7 +14845,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 14,
           "category": "76",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 14,
           "min_30_prior": 9.99,
           "median_90": 12.78
@@ -14490,7 +14857,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 13,
           "category": "26",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 13,
           "min_30_prior": 5.29,
           "median_90": 7.56
@@ -14502,7 +14869,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 13,
           "category": "71",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 13,
           "min_30_prior": 13.79,
           "median_90": 19.42
@@ -14514,7 +14881,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 13,
           "category": "76",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 13,
           "min_30_prior": 11.49,
           "median_90": 13.29
@@ -14526,7 +14893,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 12,
           "category": "76",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 12,
           "min_30_prior": 3.29,
           "median_90": 4.85
@@ -14538,7 +14905,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 12,
           "category": "75",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 12,
           "min_30_prior": 3.29,
           "median_90": 4.85
@@ -14550,7 +14917,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 12,
           "category": "75",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 12,
           "min_30_prior": 3.29,
           "median_90": 4.85
@@ -14562,7 +14929,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 12,
           "category": "27",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 12,
           "min_30_prior": 3.39,
           "median_90": 4.09
@@ -14574,7 +14941,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "81",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 11,
           "min_30_prior": 2.89,
           "median_90": 4.24
@@ -14586,7 +14953,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "81",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 11,
           "min_30_prior": 2.89,
           "median_90": 4.24
@@ -14598,7 +14965,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "81",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 11,
           "min_30_prior": 2.89,
           "median_90": 4.24
@@ -14610,7 +14977,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "81",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 11,
           "min_30_prior": 2.89,
           "median_90": 4.24
@@ -14622,7 +14989,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "62",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 11,
           "min_30_prior": 5.49,
           "median_90": 7.19
@@ -14634,7 +15001,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "75",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 11,
           "min_30_prior": 3.39,
           "median_90": 4.29
@@ -14646,7 +15013,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "81",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 11,
           "min_30_prior": 2.89,
           "median_90": 4.24
@@ -14658,7 +15025,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "81",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 11,
           "min_30_prior": 2.89,
           "median_90": 4.24
@@ -14670,7 +15037,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "71",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 11,
           "min_30_prior": 10.99,
           "median_90": 16.79
@@ -14682,7 +15049,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "76",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 11,
           "min_30_prior": 3.39,
           "median_90": 4.29
@@ -14694,7 +15061,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "28",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 11,
           "min_30_prior": 2.29,
           "median_90": 2.79
@@ -14706,7 +15073,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 10,
           "category": "11",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 10,
           "min_30_prior": 5.99,
           "median_90": 8.49
@@ -14718,7 +15085,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 10,
           "category": "70",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 10,
           "min_30_prior": 6.64,
           "median_90": 9.66
@@ -14730,7 +15097,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 10,
           "category": "10",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 10,
           "min_30_prior": 9.19,
           "median_90": 12.99
@@ -14742,7 +15109,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 16,
           "category": "84",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 6,
           "min_30_prior": 1.49,
           "median_90": 1.7
@@ -14754,7 +15121,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 16,
           "category": "84",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 6,
           "min_30_prior": 1.49,
           "median_90": 1.7
@@ -14766,7 +15133,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 16,
           "category": "84",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 6,
           "min_30_prior": 1.49,
           "median_90": 1.7
@@ -14778,7 +15145,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 16,
           "category": "84",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 6,
           "min_30_prior": 1.49,
           "median_90": 1.7
@@ -14790,22 +15157,10 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 16,
           "category": "84",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 6,
           "min_30_prior": 1.49,
           "median_90": 1.7
-        },
-        {
-          "name": "КАФЕ BIALETTI PERFETTO MOKA CARAMELLO 250 Г МЛЯНО",
-          "price": 7.69,
-          "retail": 9.66,
-          "claimed_pct": 20,
-          "category": "70",
-          "verdict": "red",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 3,
-          "min_30_prior": 6.49,
-          "median_90": 7.94
         },
         {
           "name": "КАФЕ KIMBO INTENSO 250 Г МЛЯНО ВАКУУМ",
@@ -14814,7 +15169,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 15,
           "category": "70",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 2,
           "min_30_prior": 4.19,
           "median_90": 5.99
@@ -14826,7 +15181,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 22,
           "category": "71",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 2,
           "min_30_prior": 19.99,
           "median_90": 24.49
@@ -14838,7 +15193,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 13,
           "category": "70",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 1,
           "min_30_prior": 6.89,
           "median_90": 6.99
@@ -14850,7 +15205,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 13,
           "category": "12",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 1,
           "min_30_prior": 1.64,
           "median_90": 1.65
@@ -14862,7 +15217,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 26,
           "category": "5",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 1,
           "min_30_prior": 3.29,
           "median_90": 3.32
@@ -14874,7 +15229,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 11,
           "category": "69",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 1,
           "min_30_prior": 3.69,
           "median_90": 3.74
@@ -14886,7 +15241,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 16,
           "category": "77",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 0,
           "min_30_prior": 8.49,
           "median_90": 8.49
@@ -14898,7 +15253,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 12,
           "category": "84",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 0,
           "min_30_prior": 0.67,
           "median_90": 0.67
@@ -14910,7 +15265,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 31,
           "category": "70",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 0,
           "min_30_prior": 4.99,
           "median_90": 4.99
@@ -14922,97 +15277,193 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 28,
           "category": "71",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 0,
           "min_30_prior": 19.39,
           "median_90": 19.39
+        },
+        {
+          "name": "КАФЕ JACOBS МОНАРХ ИНТЕНЗ 250 Г МЛЯНО",
+          "price": 4.99,
+          "retail": 7.19,
+          "claimed_pct": 31,
+          "category": "70",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 0,
+          "min_30_prior": 4.99,
+          "median_90": 4.99
+        },
+        {
+          "name": "КЪРПИ SEPTONA ЗЕЛЕНА ЯБЪЛКА АНТИБАКТ. 15 БР",
+          "price": 0.59,
+          "retail": 0.76,
+          "claimed_pct": 22,
+          "category": "84",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 0,
+          "min_30_prior": 0.59,
+          "median_90": 0.59
+        },
+        {
+          "name": "КЪРПИ ВЛАЖНИ TRENDY 15 БР",
+          "price": 0.27,
+          "retail": 0.32,
+          "claimed_pct": 16,
+          "category": "84",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 0,
+          "min_30_prior": 0.27,
+          "median_90": 0.27
+        },
+        {
+          "name": "БИСКВИТИ РОДЕН КРАЙ ОБИКНОВЕНИ 190 ГР",
+          "price": 1.01,
+          "retail": 1.19,
+          "claimed_pct": 15,
+          "category": "66",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 0,
+          "min_30_prior": 1.01,
+          "median_90": 1.01
+        },
+        {
+          "name": "КОРИ ОДРИНСКИ 500 ГР ГАЗОВА СРЕДА",
+          "price": 2.04,
+          "retail": 2.27,
+          "claimed_pct": 10,
+          "category": "5",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 0,
+          "min_30_prior": 2.04,
+          "median_90": 2.04
+        },
+        {
+          "name": "РАКИЯ БОЛГАРЕ ГРОЗДОВА ОТЛЕЖАЛА 700 МЛ",
+          "price": 5.99,
+          "retail": 6.95,
+          "claimed_pct": 14,
+          "category": "77",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 0,
+          "min_30_prior": 5.99,
+          "median_90": 5.99
+        },
+        {
+          "name": "БИСКВИТИ ОБИКНОВЕНИ ДЕТСТВО МОЕ 200 ГР КАРМЕЛА",
+          "price": 0.82,
+          "retail": 0.92,
+          "claimed_pct": 11,
+          "category": "66",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 0,
+          "min_30_prior": 0.82,
+          "median_90": 0.82
+        },
+        {
+          "name": "ЧЕТКА ЗА ЗЪБИ AQUAFRESH DUO CLEAN AND FLEX 2БР MEDIUM",
+          "price": 2.29,
+          "retail": 2.81,
+          "claimed_pct": 19,
+          "category": "80",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 0,
+          "min_30_prior": 2.29,
+          "median_90": 2.29
         }
       ]
     },
     {
       "chain": "T Market",
-      "from_date": "2026-12-21",
+      "from_date": "2026-12-22",
       "is_stale": false,
-      "total_promos": 123,
-      "total_before_cap": 123,
+      "total_promos": 163,
+      "total_before_cap": 163,
       "items": [
         {
-          "name": "Макарони STELLA пружини аморозо 500г",
-          "price": 0.99,
-          "retail": 1.53,
-          "claimed_pct": 35,
+          "name": "Макарони ЗЛАТЕН КЛАС звездички 400г",
+          "price": 0.39,
+          "retail": 0.66,
+          "claimed_pct": 41,
           "category": "36",
           "verdict": "green",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 35,
-          "min_30_prior": 0.99,
-          "median_90": 1.53,
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 41,
+          "min_30_prior": 0.39,
+          "median_90": 0.66,
           "basket_id": "pasta"
         },
         {
-          "name": "Макарони STELLA спирали 500г",
-          "price": 0.99,
-          "retail": 1.53,
-          "claimed_pct": 35,
+          "name": "Макарони ЗЛАТЕН КЛАС моливи 400г",
+          "price": 0.39,
+          "retail": 0.66,
+          "claimed_pct": 41,
           "category": "36",
           "verdict": "green",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 35,
-          "min_30_prior": 0.99,
-          "median_90": 1.53,
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 41,
+          "min_30_prior": 0.39,
+          "median_90": 0.66,
           "basket_id": "pasta"
         },
         {
-          "name": "Спагетини STELLA пълнозърнeсти 500г",
-          "price": 0.99,
-          "retail": 1.53,
-          "claimed_pct": 35,
-          "category": "37",
-          "verdict": "green",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 35,
-          "min_30_prior": 0.99,
-          "median_90": 1.53,
-          "basket_id": "pasta"
-        },
-        {
-          "name": "Спагети STELLA No10 500г",
-          "price": 0.99,
-          "retail": 1.53,
-          "claimed_pct": 35,
-          "category": "37",
-          "verdict": "green",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 35,
-          "min_30_prior": 0.99,
-          "median_90": 1.53,
-          "basket_id": "pasta"
-        },
-        {
-          "name": "Макарони STELLA мидички 500г",
-          "price": 0.99,
-          "retail": 1.53,
-          "claimed_pct": 35,
+          "name": "Макарони ЗЛАТЕН КЛАС рогче 400г",
+          "price": 0.39,
+          "retail": 0.66,
+          "claimed_pct": 41,
           "category": "36",
           "verdict": "green",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 35,
-          "min_30_prior": 0.99,
-          "median_90": 1.53,
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 41,
+          "min_30_prior": 0.39,
+          "median_90": 0.66,
           "basket_id": "pasta"
         },
         {
-          "name": "Кисело мляко ВЕРЕЯ 3.6% ЗНП 400г",
-          "price": 0.65,
-          "retail": 0.8,
-          "claimed_pct": 19,
-          "category": "7",
+          "name": "Макарони ЗЛАТЕН КЛАС спирала 400г",
+          "price": 0.39,
+          "retail": 0.66,
+          "claimed_pct": 41,
+          "category": "36",
           "verdict": "green",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 19,
-          "min_30_prior": 0.65,
-          "median_90": 0.8,
-          "basket_id": "yogurt"
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 41,
+          "min_30_prior": 0.39,
+          "median_90": 0.66,
+          "basket_id": "pasta"
+        },
+        {
+          "name": "Минерална вода ВЕЛИНГРАД 1.5л",
+          "price": 0.39,
+          "retail": 0.59,
+          "claimed_pct": 34,
+          "category": "73",
+          "verdict": "green",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 34,
+          "min_30_prior": 0.39,
+          "median_90": 0.59,
+          "basket_id": "water"
+        },
+        {
+          "name": "Пилешко филе нас.кг",
+          "price": 4.99,
+          "retail": 6.95,
+          "claimed_pct": 28,
+          "category": "16",
+          "verdict": "green",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 28,
+          "min_30_prior": 4.99,
+          "median_90": 6.95,
+          "basket_id": "chicken"
         },
         {
           "name": "Кисело мляко ЙОАННА 3.6% 400 г",
@@ -15021,170 +15472,74 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 16,
           "category": "7",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 16,
           "min_30_prior": 0.65,
           "median_90": 0.77,
           "basket_id": "yogurt"
         },
         {
-          "name": "Прясно мляко САЯНА 3% 1л",
-          "price": 1.41,
-          "retail": 1.66,
+          "name": "Кисело мляко МАДЖАРОВ 3.6% ЗНП 400г",
+          "price": 0.78,
+          "retail": 0.92,
           "claimed_pct": 15,
-          "category": "6",
+          "category": "7",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 15,
-          "min_30_prior": 1.41,
-          "median_90": 1.66,
-          "basket_id": "milk"
+          "min_30_prior": 0.78,
+          "median_90": 0.92,
+          "basket_id": "yogurt"
         },
         {
-          "name": "Краве масло САЯНА 82%, 125гр",
-          "price": 1.6,
-          "retail": 1.88,
+          "name": "Кисело мляко ЗДРАВЕЦ 3.6% 400гр",
+          "price": 0.74,
+          "retail": 0.87,
           "claimed_pct": 15,
-          "category": "12",
+          "category": "7",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 15,
-          "min_30_prior": 1.6,
-          "median_90": 1.88,
-          "basket_id": "butter"
+          "min_30_prior": 0.87,
+          "median_90": 0.87,
+          "basket_id": "yogurt"
         },
         {
-          "name": "Кашкавал от краве мляко НА ХОРОТО, 400г",
-          "price": 3.69,
-          "retail": 4.14,
-          "claimed_pct": 11,
-          "category": "11",
+          "name": "Кисело мляко ЕЛЕНА 3.6% 400гр",
+          "price": 0.86,
+          "retail": 1.01,
+          "claimed_pct": 15,
+          "category": "7",
           "verdict": "green",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 11,
-          "min_30_prior": 3.69,
-          "median_90": 4.14,
-          "basket_id": "cheese"
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 15,
+          "min_30_prior": 1.01,
+          "median_90": 1.01,
+          "basket_id": "yogurt"
         },
         {
-          "name": "Тоал.хартия FAMILIA Magic Fl.3пл 8бр.",
+          "name": "Шампоан SCHAUMA Q10 400мл",
           "price": 1.99,
           "retail": 4.09,
           "claimed_pct": 51,
-          "category": "85",
+          "category": "82",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 51,
           "min_30_prior": 1.99,
           "median_90": 4.09
         },
         {
-          "name": "Шунка ТАНДЕМ 300гр",
-          "price": 2.3,
-          "retail": 4.6,
-          "claimed_pct": 50,
-          "category": "27",
-          "verdict": "green",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 50,
-          "min_30_prior": 2.3,
-          "median_90": 4.6
-        },
-        {
-          "name": "Шоколад LACMI млечен 90г",
-          "price": 0.79,
-          "retail": 1.67,
-          "claimed_pct": 53,
-          "category": "69",
-          "verdict": "green",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 48,
-          "min_30_prior": 0.79,
-          "median_90": 1.505
-        },
-        {
-          "name": "Домати с босилек нарязани WELL DONE 400г",
-          "price": 0.69,
-          "retail": 1.25,
-          "claimed_pct": 45,
-          "category": "48",
-          "verdict": "green",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 45,
-          "min_30_prior": 0.69,
-          "median_90": 1.25
-        },
-        {
-          "name": "Маслини черни без кост. 181-230 нас.кг",
-          "price": 4.99,
-          "retail": 8.69,
-          "claimed_pct": 43,
-          "category": "62",
-          "verdict": "green",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 43,
-          "min_30_prior": 4.99,
-          "median_90": 8.69
-        },
-        {
-          "name": "Тоал.хартия FAMILIA бяла 3пл 8бр.",
+          "name": "Шампоан SCHAUMA за мъже 400мл",
           "price": 1.99,
           "retail": 4.09,
           "claimed_pct": 51,
-          "category": "85",
+          "category": "82",
           "verdict": "green",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 43,
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 51,
           "min_30_prior": 1.99,
-          "median_90": 3.49
-        },
-        {
-          "name": "Маслини черни Мамут 101-110 нас.кг",
-          "price": 4.49,
-          "retail": 7.69,
-          "claimed_pct": 42,
-          "category": "62",
-          "verdict": "green",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 42,
-          "min_30_prior": 4.49,
-          "median_90": 7.69
-        },
-        {
-          "name": "Сапун PALMOLIVE Massage 90гр",
-          "price": 0.69,
-          "retail": 1.2,
-          "claimed_pct": 43,
-          "category": "83",
-          "verdict": "green",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 42,
-          "min_30_prior": 0.69,
-          "median_90": 1.2
-        },
-        {
-          "name": "Сапун PALMOLIVE Camomile&Vit. E 90гр",
-          "price": 0.69,
-          "retail": 1.2,
-          "claimed_pct": 43,
-          "category": "83",
-          "verdict": "green",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 42,
-          "min_30_prior": 0.69,
-          "median_90": 1.2
-        },
-        {
-          "name": "Сапун PALMOLIVE Milk&Honey 90гр",
-          "price": 0.69,
-          "retail": 1.2,
-          "claimed_pct": 43,
-          "category": "83",
-          "verdict": "green",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 42,
-          "min_30_prior": 0.69,
-          "median_90": 1.2
+          "median_90": 4.09
         },
         {
           "name": "Паста за зъби PARODONTAX Classic 75мл",
@@ -15193,34 +15548,10 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 40,
           "category": "81",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 40,
           "min_30_prior": 3.37,
           "median_90": 5.62
-        },
-        {
-          "name": "Маслини червени Услу нас.кг",
-          "price": 3.99,
-          "retail": 6.64,
-          "claimed_pct": 40,
-          "category": "62",
-          "verdict": "green",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 40,
-          "min_30_prior": 3.99,
-          "median_90": 6.64
-        },
-        {
-          "name": "Масл.масло SPERONI EV 1л",
-          "price": 7.69,
-          "retail": 12.78,
-          "claimed_pct": 40,
-          "category": "43",
-          "verdict": "green",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 40,
-          "min_30_prior": 7.69,
-          "median_90": 12.78
         },
         {
           "name": "Паста за зъби PARODONTAX UltraClean 75мл",
@@ -15229,7 +15560,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 40,
           "category": "81",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 40,
           "min_30_prior": 3.37,
           "median_90": 5.62
@@ -15241,7 +15572,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 40,
           "category": "81",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 40,
           "min_30_prior": 3.86,
           "median_90": 6.44
@@ -15253,154 +15584,142 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 40,
           "category": "81",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 40,
           "min_30_prior": 3.86,
           "median_90": 6.44
         },
         {
-          "name": "Портокали кг. ОПС Гърция",
-          "price": 0.99,
-          "retail": 1.53,
-          "claimed_pct": 35,
-          "category": "51",
-          "verdict": "green",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 35,
-          "min_30_prior": 0.99,
-          "median_90": 1.53
-        },
-        {
-          "name": "Макарони STELLA пълнозърн.фусили 500г",
-          "price": 0.99,
-          "retail": 1.53,
-          "claimed_pct": 35,
-          "category": "36",
-          "verdict": "green",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 35,
-          "min_30_prior": 0.99,
-          "median_90": 1.53
-        },
-        {
-          "name": "Преп. за съдове ЕХО Балсам Лайка 400мл",
-          "price": 1.39,
-          "retail": 2.14,
-          "claimed_pct": 35,
-          "category": "79",
-          "verdict": "green",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 35,
-          "min_30_prior": 1.39,
-          "median_90": 2.14
-        },
-        {
-          "name": "Преп. за съдове ЕХО Балсам Люляк 400мл",
-          "price": 1.39,
-          "retail": 2.14,
-          "claimed_pct": 35,
-          "category": "79",
-          "verdict": "green",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 35,
-          "min_30_prior": 1.39,
-          "median_90": 2.14
-        },
-        {
-          "name": "Салам ЧОРБАДЖ.МЕЗЕ сух шпек 300гр",
+          "name": "Колбас ТАНДЕМ камчия 300гр",
           "price": 1.99,
-          "retail": 2.91,
-          "claimed_pct": 32,
-          "category": "28",
-          "verdict": "green",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 32,
-          "min_30_prior": 1.99,
-          "median_90": 2.91
-        },
-        {
-          "name": "Кашкавал от кр. мляко РАФТИС,нас.кг",
-          "price": 7.69,
-          "retail": 11.04,
-          "claimed_pct": 30,
-          "category": "10",
-          "verdict": "green",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 30,
-          "min_30_prior": 7.69,
-          "median_90": 11.04
-        },
-        {
-          "name": "Вода ГОРНА БАНЯ минерална 1.5л",
-          "price": 0.45,
-          "retail": 0.64,
-          "claimed_pct": 30,
-          "category": "73",
-          "verdict": "green",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 30,
-          "min_30_prior": 0.45,
-          "median_90": 0.64
-        },
-        {
-          "name": "Кренвирш KEN 680гр",
-          "price": 3.59,
-          "retail": 5.11,
-          "claimed_pct": 30,
+          "retail": 3.06,
+          "claimed_pct": 35,
           "category": "27",
           "verdict": "green",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 30,
-          "min_30_prior": 3.59,
-          "median_90": 5.11
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 35,
+          "min_30_prior": 2.3,
+          "median_90": 3.06
         },
         {
-          "name": "Кренвирши KEN нас.кг",
-          "price": 5.19,
-          "retail": 7.36,
-          "claimed_pct": 29,
+          "name": "Колбас ТАНДЕМ телешки 300гр",
+          "price": 1.99,
+          "retail": 3.06,
+          "claimed_pct": 35,
+          "category": "27",
+          "verdict": "green",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 35,
+          "min_30_prior": 2.3,
+          "median_90": 3.06
+        },
+        {
+          "name": "Колбас ТАНДЕМ хамбургски 300гр",
+          "price": 1.99,
+          "retail": 3.06,
+          "claimed_pct": 35,
+          "category": "27",
+          "verdict": "green",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 35,
+          "min_30_prior": 2.3,
+          "median_90": 3.06
+        },
+        {
+          "name": "Кренвирши ЛЕКИ нас.кг",
+          "price": 5.49,
+          "retail": 8.44,
+          "claimed_pct": 35,
           "category": "26",
           "verdict": "green",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 29,
-          "min_30_prior": 5.19,
-          "median_90": 7.36
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 35,
+          "min_30_prior": 5.99,
+          "median_90": 8.44
         },
         {
-          "name": "Лимони, Турция кг.(Клас I)",
-          "price": 0.99,
-          "retail": 2.79,
-          "claimed_pct": 65,
-          "category": "50",
+          "name": "Шоколад MILKA Bubbly млечен 90 гр",
+          "price": 1.29,
+          "retail": 1.99,
+          "claimed_pct": 35,
+          "category": "69",
           "verdict": "green",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 29,
-          "min_30_prior": 0.99,
-          "median_90": 1.39
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 35,
+          "min_30_prior": 1.29,
+          "median_90": 1.99
         },
         {
-          "name": "Ябълки червени Ред Чиф Полша кг.(Клас I)",
-          "price": 1.49,
-          "retail": 2.04,
+          "name": "Шоколад MILKA млечен 90г",
+          "price": 1.29,
+          "retail": 1.99,
+          "claimed_pct": 35,
+          "category": "69",
+          "verdict": "green",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 35,
+          "min_30_prior": 1.29,
+          "median_90": 1.99
+        },
+        {
+          "name": "Масл.масло CLEMENTE Enea EV 1л",
+          "price": 6.99,
+          "retail": 10.73,
+          "claimed_pct": 35,
+          "category": "43",
+          "verdict": "green",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 35,
+          "min_30_prior": 10.73,
+          "median_90": 10.73
+        },
+        {
+          "name": "Кренвирш ЛЕКИ пак.кг",
+          "price": 5.49,
+          "retail": 8.45,
+          "claimed_pct": 35,
+          "category": "27",
+          "verdict": "green",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 35,
+          "min_30_prior": 5.99,
+          "median_90": 8.45
+        },
+        {
+          "name": "Лютеница BULCONS Първомай домашна 510гр",
+          "price": 2.49,
+          "retail": 3.78,
+          "claimed_pct": 34,
+          "category": "49",
+          "verdict": "green",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 34,
+          "min_30_prior": 2.84,
+          "median_90": 3.78
+        },
+        {
+          "name": "Точени кори ФАМИЛИЯ 500гр",
+          "price": 1.65,
+          "retail": 2.31,
+          "claimed_pct": 29,
+          "category": "5",
+          "verdict": "green",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 29,
+          "min_30_prior": 1.89,
+          "median_90": 2.31
+        },
+        {
+          "name": "Лютеница ВЕЛИКА едросмляна 515гр",
+          "price": 4.29,
+          "retail": 5.91,
           "claimed_pct": 27,
-          "category": "53",
+          "category": "49",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 27,
-          "min_30_prior": 1.49,
-          "median_90": 2.04
-        },
-        {
-          "name": "Бисквити РОДЕН КРАЙ 250 гр",
-          "price": 1.31,
-          "retail": 1.75,
-          "claimed_pct": 25,
-          "category": "66",
-          "verdict": "green",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 25,
-          "min_30_prior": 1.31,
-          "median_90": 1.75
+          "min_30_prior": 4.43,
+          "median_90": 5.91
         },
         {
           "name": "Паста за зъби COLGATE  Whitening 75мл",
@@ -15409,7 +15728,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 25,
           "category": "81",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 25,
           "min_30_prior": 1.21,
           "median_90": 1.61
@@ -15421,7 +15740,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 25,
           "category": "76",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 25,
           "min_30_prior": 2.99,
           "median_90": 4.01
@@ -15433,7 +15752,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 25,
           "category": "81",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 25,
           "min_30_prior": 1.21,
           "median_90": 1.61
@@ -15445,7 +15764,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 25,
           "category": "81",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 25,
           "min_30_prior": 1.21,
           "median_90": 1.61
@@ -15457,7 +15776,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 25,
           "category": "85",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 25,
           "min_30_prior": 3.55,
           "median_90": 4.73
@@ -15469,34 +15788,10 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 25,
           "category": "85",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 25,
           "min_30_prior": 3.55,
           "median_90": 4.73
-        },
-        {
-          "name": "*Кашкавал РАФТИС вак.кг",
-          "price": 7.69,
-          "retail": 10.12,
-          "claimed_pct": 24,
-          "category": "11",
-          "verdict": "green",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 24,
-          "min_30_prior": 7.69,
-          "median_90": 10.12
-        },
-        {
-          "name": "Кроасан с масло ТТ бр",
-          "price": 0.39,
-          "retail": 0.51,
-          "claimed_pct": 24,
-          "category": "67",
-          "verdict": "green",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 24,
-          "min_30_prior": 0.39,
-          "median_90": 0.51
         },
         {
           "name": "Вино ТЪРГОВИЩЕ мускат 750мл",
@@ -15505,7 +15800,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 24,
           "category": "75",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 24,
           "min_30_prior": 2.99,
           "median_90": 3.95
@@ -15517,7 +15812,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 24,
           "category": "75",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 24,
           "min_30_prior": 2.99,
           "median_90": 3.95
@@ -15529,22 +15824,34 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 24,
           "category": "75",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 24,
           "min_30_prior": 2.99,
           "median_90": 3.95
         },
         {
-          "name": "Брашно СОФИЯ МЕЛ eкстра 1 кг",
-          "price": 0.89,
-          "retail": 1.15,
+          "name": "Краве сирене МАДЖАРОВ ЗНП 700 г",
+          "price": 6.39,
+          "retail": 8.28,
           "claimed_pct": 23,
-          "category": "41",
+          "category": "9",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 23,
-          "min_30_prior": 0.89,
-          "median_90": 1.15
+          "min_30_prior": 6.39,
+          "median_90": 8.28
+        },
+        {
+          "name": "Бира ПИРИНСКО PET 2л",
+          "price": 1.29,
+          "retail": 1.65,
+          "claimed_pct": 22,
+          "category": "74",
+          "verdict": "green",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 22,
+          "min_30_prior": 1.29,
+          "median_90": 1.65
         },
         {
           "name": "Вино ТЪРГОВИЩЕ траминер 12% 750мл",
@@ -15553,22 +15860,58 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 22,
           "category": "75",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 22,
           "min_30_prior": 3.49,
           "median_90": 4.49
         },
         {
-          "name": "Бира ШУМЕНСКО РЕТ 2л",
-          "price": 1.42,
-          "retail": 1.77,
-          "claimed_pct": 20,
-          "category": "74",
+          "name": "Ракия ПЕЩЕРСКА гроздова 40% 700мл",
+          "price": 6.15,
+          "retail": 7.74,
+          "claimed_pct": 21,
+          "category": "77",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 21,
+          "min_30_prior": 6.19,
+          "median_90": 7.74
+        },
+        {
+          "name": "Кафе JACOBS Monarch 250гр",
+          "price": 4.89,
+          "retail": 6.12,
+          "claimed_pct": 20,
+          "category": "70",
+          "verdict": "green",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 20,
-          "min_30_prior": 1.42,
-          "median_90": 1.77
+          "min_30_prior": 6.12,
+          "median_90": 6.12
+        },
+        {
+          "name": "Вино QUANTUM Пино н.&Мерло 750мл",
+          "price": 4.49,
+          "retail": 5.64,
+          "claimed_pct": 20,
+          "category": "76",
+          "verdict": "green",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 20,
+          "min_30_prior": 5.64,
+          "median_90": 5.64
+        },
+        {
+          "name": "Кафе JACOBS Monarch Intense 250гр",
+          "price": 4.89,
+          "retail": 6.12,
+          "claimed_pct": 20,
+          "category": "70",
+          "verdict": "green",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 20,
+          "min_30_prior": 6.12,
+          "median_90": 6.12
         },
         {
           "name": "Ракия ПЕЩЕРСКА отлежала 40% 700 мл",
@@ -15577,22 +15920,166 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 20,
           "category": "77",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 20,
           "min_30_prior": 7.14,
           "median_90": 8.92
         },
         {
-          "name": "Ракия ПЕЩЕРСКА гроздова 40% 700мл",
-          "price": 6.19,
-          "retail": 7.74,
+          "name": "Вино QUANTUM Совиньон Блан 750мл",
+          "price": 4.49,
+          "retail": 5.64,
           "claimed_pct": 20,
-          "category": "77",
+          "category": "75",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 20,
-          "min_30_prior": 6.19,
-          "median_90": 7.74
+          "min_30_prior": 5.64,
+          "median_90": 5.64
+        },
+        {
+          "name": "Вино QUANTUM Траминер 750мл",
+          "price": 4.49,
+          "retail": 5.64,
+          "claimed_pct": 20,
+          "category": "75",
+          "verdict": "green",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 20,
+          "min_30_prior": 5.64,
+          "median_90": 5.64
+        },
+        {
+          "name": "Вино QUANTUM Сира&Каберне 750мл",
+          "price": 4.49,
+          "retail": 5.64,
+          "claimed_pct": 20,
+          "category": "76",
+          "verdict": "green",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 20,
+          "min_30_prior": 5.64,
+          "median_90": 5.64
+        },
+        {
+          "name": "Пюре GERBER Junior РизотоПуйкаЗеле 250гр",
+          "price": 2.16,
+          "retail": 2.7,
+          "claimed_pct": 20,
+          "category": "64",
+          "verdict": "green",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 20,
+          "min_30_prior": 2.16,
+          "median_90": 2.7
+        },
+        {
+          "name": "Пюре GERBER РибаКартофТквчкБроколи 190г",
+          "price": 1.82,
+          "retail": 2.28,
+          "claimed_pct": 20,
+          "category": "64",
+          "verdict": "green",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 20,
+          "min_30_prior": 1.82,
+          "median_90": 2.28
+        },
+        {
+          "name": "Пюре GERBER Супа с карфиол и заешко 190г",
+          "price": 1.82,
+          "retail": 2.28,
+          "claimed_pct": 20,
+          "category": "64",
+          "verdict": "green",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 20,
+          "min_30_prior": 1.82,
+          "median_90": 2.28
+        },
+        {
+          "name": "Пюре GERBER Пиле със Зеленчуци 190г",
+          "price": 1.82,
+          "retail": 2.28,
+          "claimed_pct": 20,
+          "category": "64",
+          "verdict": "green",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 20,
+          "min_30_prior": 1.82,
+          "median_90": 2.28
+        },
+        {
+          "name": "Пюре GERBER Пролетна супа с пуйка 190г",
+          "price": 1.82,
+          "retail": 2.28,
+          "claimed_pct": 20,
+          "category": "64",
+          "verdict": "green",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 20,
+          "min_30_prior": 1.82,
+          "median_90": 2.28
+        },
+        {
+          "name": "Пюре GERBER Свинско/Зеленчуци/Сливи 190г",
+          "price": 1.82,
+          "retail": 2.28,
+          "claimed_pct": 20,
+          "category": "64",
+          "verdict": "green",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 20,
+          "min_30_prior": 1.82,
+          "median_90": 2.28
+        },
+        {
+          "name": "Пюре GERBER Junior Фрикасе с Пиле 250гр",
+          "price": 2.16,
+          "retail": 2.7,
+          "claimed_pct": 20,
+          "category": "64",
+          "verdict": "green",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 20,
+          "min_30_prior": 2.16,
+          "median_90": 2.7
+        },
+        {
+          "name": "Пюре GERBER зел/тел/макарони 190г",
+          "price": 1.82,
+          "retail": 2.28,
+          "claimed_pct": 20,
+          "category": "64",
+          "verdict": "green",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 20,
+          "min_30_prior": 1.82,
+          "median_90": 2.28
+        },
+        {
+          "name": "Вино QUANTUM Шардоне 750мл",
+          "price": 4.49,
+          "retail": 5.64,
+          "claimed_pct": 20,
+          "category": "75",
+          "verdict": "green",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 20,
+          "min_30_prior": 5.64,
+          "median_90": 5.64
+        },
+        {
+          "name": "Пюре GERBER Йогурт плодове 190г",
+          "price": 1.82,
+          "retail": 2.28,
+          "claimed_pct": 20,
+          "category": "64",
+          "verdict": "green",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 20,
+          "min_30_prior": 1.82,
+          "median_90": 2.28
         },
         {
           "name": "Кисело мляко ЙОАННА 2% 400 г",
@@ -15601,22 +16088,22 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 19,
           "category": "7",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 19,
           "min_30_prior": 0.59,
           "median_90": 0.73
         },
         {
-          "name": "Наденица ДЕЛИК. ЖИТНИЦА Макед.нас.вак.кг",
-          "price": 5.99,
-          "retail": 9.2,
-          "claimed_pct": 35,
-          "category": "27",
+          "name": "Ракия СУНГУРЛАРСКА г. отлежала 40% 700мл",
+          "price": 7.99,
+          "retail": 9.91,
+          "claimed_pct": 19,
+          "category": "77",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 19,
-          "min_30_prior": 5.99,
-          "median_90": 7.36
+          "min_30_prior": 7.99,
+          "median_90": 9.91
         },
         {
           "name": "Ракия ТРОЯН кайсиева 38% 700мл",
@@ -15625,123 +16112,145 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 19,
           "category": "77",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 19,
           "min_30_prior": 8.49,
           "median_90": 10.42
         },
         {
-          "name": "Бира ASTIKA PET 3.3% 2л",
-          "price": 1.39,
-          "retail": 1.68,
+          "name": "Кисело мляко БОЖЕНЦИ 2.2% 400гр",
+          "price": 0.69,
+          "retail": 0.83,
           "claimed_pct": 17,
-          "category": "74",
+          "category": "7",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 17,
-          "min_30_prior": 1.39,
-          "median_90": 1.68
+          "min_30_prior": 0.69,
+          "median_90": 0.83
         },
         {
-          "name": "Олио ДОБРУДЖА слънчогледово, 1л",
-          "price": 1.59,
-          "retail": 1.89,
+          "name": "Наденица БОНИ луканкова удивителна 330гр",
+          "price": 2.99,
+          "retail": 3.57,
           "claimed_pct": 16,
-          "category": "42",
+          "category": "27",
           "verdict": "green",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 16,
-          "min_30_prior": 1.59,
-          "median_90": 1.89
+          "min_30_prior": 3.57,
+          "median_90": 3.57
         },
         {
-          "name": "Ракия ТРОЯН сливова отл. 40% 700мл",
-          "price": 8.19,
-          "retail": 9.55,
-          "claimed_pct": 14,
-          "category": "77",
-          "verdict": "green",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 14,
-          "min_30_prior": 8.19,
-          "median_90": 9.55
-        },
-        {
-          "name": "Прясно мляко MIZO 3.5% 1л",
-          "price": 1.29,
-          "retail": 1.47,
-          "claimed_pct": 12,
-          "category": "6",
-          "verdict": "green",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 12,
-          "min_30_prior": 1.29,
-          "median_90": 1.47
-        },
-        {
-          "name": "Ябълки Златни кг. Полша (Клас I )",
-          "price": 1.09,
-          "retail": 2.04,
-          "claimed_pct": 47,
-          "category": "53",
-          "verdict": "yellow",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 16,
-          "min_30_prior": 1.09,
-          "median_90": 1.29,
-          "basket_id": "apple"
-        },
-        {
-          "name": "Макарони EXTRA LINE 400г",
-          "price": 0.55,
-          "retail": 0.64,
-          "claimed_pct": 14,
-          "category": "36",
-          "verdict": "yellow",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 14,
-          "min_30_prior": 0.55,
-          "median_90": 0.64,
-          "basket_id": "pasta"
-        },
-        {
-          "name": "Макарони EXTRA LINE спирали 400г",
-          "price": 0.55,
-          "retail": 0.64,
-          "claimed_pct": 14,
-          "category": "36",
-          "verdict": "yellow",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 14,
-          "min_30_prior": 0.55,
-          "median_90": 0.64,
-          "basket_id": "pasta"
-        },
-        {
-          "name": "Краве сирене ДУНАВИЯ в саламура 400гр",
-          "price": 3.99,
-          "retail": 4.6,
-          "claimed_pct": 13,
-          "category": "9",
-          "verdict": "yellow",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 13,
-          "min_30_prior": 3.99,
-          "median_90": 4.6,
-          "basket_id": "feta"
-        },
-        {
-          "name": "Кисело мляко САЯНА 3.6% 400гр",
-          "price": 0.75,
-          "retail": 0.88,
+          "name": "Кисело мляко ЕЛЕНА 2% 400гр",
+          "price": 0.78,
+          "retail": 0.92,
           "claimed_pct": 15,
           "category": "7",
+          "verdict": "green",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 15,
+          "min_30_prior": 0.92,
+          "median_90": 0.92
+        },
+        {
+          "name": "Извара МАДЖАРОВ нас.кг",
+          "price": 3.52,
+          "retail": 4.14,
+          "claimed_pct": 15,
+          "category": "13",
+          "verdict": "green",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 15,
+          "min_30_prior": 3.52,
+          "median_90": 4.14
+        },
+        {
+          "name": "Маслиново масло DI PALIO Pomace стъкло1л",
+          "price": 8.99,
+          "retail": 10.58,
+          "claimed_pct": 15,
+          "category": "43",
+          "verdict": "green",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 15,
+          "min_30_prior": 10.58,
+          "median_90": 10.58
+        },
+        {
+          "name": "Кафе SANTOS rush зърна 1 кг",
+          "price": 11.99,
+          "retail": 14.16,
+          "claimed_pct": 15,
+          "category": "71",
+          "verdict": "green",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 15,
+          "min_30_prior": 12.04,
+          "median_90": 14.16
+        },
+        {
+          "name": "Пробиотично кис.мляко BiFiPro 2.9% 400гр",
+          "price": 0.89,
+          "retail": 1.05,
+          "claimed_pct": 15,
+          "category": "7",
+          "verdict": "green",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 15,
+          "min_30_prior": 0.89,
+          "median_90": 1.05
+        },
+        {
+          "name": "Кис.мляко МАДЖАРОВ 3.6% без лактоза 400г",
+          "price": 1.01,
+          "retail": 1.19,
+          "claimed_pct": 15,
+          "category": "7",
+          "verdict": "green",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 15,
+          "min_30_prior": 1.01,
+          "median_90": 1.19
+        },
+        {
+          "name": "Кашкавал от краве мляко ГАЙДА 400гр",
+          "price": 4.99,
+          "retail": 7.14,
+          "claimed_pct": 30,
+          "category": "11",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 10,
-          "min_30_prior": 0.75,
-          "median_90": 0.83,
-          "basket_id": "yogurt"
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 28,
+          "min_30_prior": 5.71,
+          "median_90": 6.89,
+          "basket_id": "cheese"
+        },
+        {
+          "name": "Брашно МЕЛКО тип 500 1кг",
+          "price": 0.79,
+          "retail": 0.97,
+          "claimed_pct": 19,
+          "category": "40",
+          "verdict": "yellow",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 19,
+          "min_30_prior": 0.97,
+          "median_90": 0.97,
+          "basket_id": "flour"
+        },
+        {
+          "name": "Слънчогледово олио Клас 1л",
+          "price": 1.69,
+          "retail": 2.04,
+          "claimed_pct": 17,
+          "category": "42",
+          "verdict": "yellow",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 17,
+          "min_30_prior": 1.69,
+          "median_90": 2.04,
+          "basket_id": "oil"
         },
         {
           "name": "Паста за зъби SENSODYNE Rep&Prot Wh 75мл",
@@ -15750,58 +16259,22 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 40,
           "category": "81",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 40,
           "min_30_prior": 4.51,
           "median_90": 7.51
         },
         {
-          "name": "Шампоан SYOSS Anti Dandruff 440мл",
-          "price": 3.85,
-          "retail": 6.13,
-          "claimed_pct": 37,
-          "category": "82",
+          "name": "Кр.масло DEUTSCHE MARKENBUTTER кр.,250гр",
+          "price": 2.69,
+          "retail": 3.68,
+          "claimed_pct": 27,
+          "category": "12",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 37,
-          "min_30_prior": 3.85,
-          "median_90": 6.13
-        },
-        {
-          "name": "Шампоан SYOSS Intense Plex 440мл",
-          "price": 3.85,
-          "retail": 6.13,
-          "claimed_pct": 37,
-          "category": "82",
-          "verdict": "yellow",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 37,
-          "min_30_prior": 3.85,
-          "median_90": 6.13
-        },
-        {
-          "name": "Точени кори BELLA 400гр",
-          "price": 1.49,
-          "retail": 2.16,
-          "claimed_pct": 31,
-          "category": "5",
-          "verdict": "yellow",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 31,
-          "min_30_prior": 1.49,
-          "median_90": 2.16
-        },
-        {
-          "name": "Вода БАНКЯ минерална 1.5л",
-          "price": 0.49,
-          "retail": 0.66,
-          "claimed_pct": 26,
-          "category": "73",
-          "verdict": "yellow",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 26,
-          "min_30_prior": 0.49,
-          "median_90": 0.66
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 27,
+          "min_30_prior": 3.68,
+          "median_90": 3.68
         },
         {
           "name": "Четка за зъби COLGATE Extra Clean 2бр",
@@ -15810,118 +16283,214 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 25,
           "category": "80",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 25,
           "min_30_prior": 1.37,
           "median_90": 1.82
         },
         {
-          "name": "Вино ANGEL'S Шардоне 750 мл",
-          "price": 5.99,
-          "retail": 7.14,
-          "claimed_pct": 16,
-          "category": "75",
+          "name": "Паста за зъби ASTERA Total Charcoal 110г",
+          "price": 1.05,
+          "retail": 1.36,
+          "claimed_pct": 23,
+          "category": "81",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 16,
-          "min_30_prior": 5.99,
-          "median_90": 7.14
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 19,
+          "min_30_prior": 1.3,
+          "median_90": 1.3
         },
         {
-          "name": "Вино ANGEL'S Совиньон блан 750мл",
-          "price": 5.99,
-          "retail": 7.14,
-          "claimed_pct": 16,
-          "category": "75",
+          "name": "Паста за зъби ASTERA Vitamin 3 110г",
+          "price": 1.05,
+          "retail": 1.36,
+          "claimed_pct": 23,
+          "category": "81",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 16,
-          "min_30_prior": 5.99,
-          "median_90": 7.14
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 19,
+          "min_30_prior": 1.3,
+          "median_90": 1.3
         },
         {
-          "name": "Шампоан SYOSS Keratin 440мл",
-          "price": 3.85,
-          "retail": 6.13,
-          "claimed_pct": 37,
-          "category": "82",
+          "name": "Препарат за съдове PUR Aloe Vera 750мл",
+          "price": 1.99,
+          "retail": 2.43,
+          "claimed_pct": 18,
+          "category": "79",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 16,
-          "min_30_prior": 3.85,
-          "median_90": 4.6
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 18,
+          "min_30_prior": 1.99,
+          "median_90": 2.43
         },
         {
-          "name": "Кисело мляко САЯНА 2% 400гр",
-          "price": 0.66,
-          "retail": 0.78,
+          "name": "Препарат за съдове PUR Lemon 750мл",
+          "price": 1.99,
+          "retail": 2.43,
+          "claimed_pct": 18,
+          "category": "79",
+          "verdict": "yellow",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 18,
+          "min_30_prior": 1.99,
+          "median_90": 2.43
+        },
+        {
+          "name": "Чай БИОПРОГРАМА зелен 20x1.5гр",
+          "price": 0.85,
+          "retail": 1.0,
           "claimed_pct": 15,
+          "category": "72",
+          "verdict": "yellow",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 15,
+          "min_30_prior": 1.0,
+          "median_90": 1.0
+        },
+        {
+          "name": "Чай БИОПРОГРАМА шипка и каркаде, 44гр",
+          "price": 1.08,
+          "retail": 1.27,
+          "claimed_pct": 15,
+          "category": "72",
+          "verdict": "yellow",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 15,
+          "min_30_prior": 1.27,
+          "median_90": 1.27
+        },
+        {
+          "name": "Чай БИОПРОГРАМА Премиум Кехлибар 20x1.7г",
+          "price": 2.17,
+          "retail": 2.55,
+          "claimed_pct": 15,
+          "category": "72",
+          "verdict": "yellow",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 15,
+          "min_30_prior": 2.55,
+          "median_90": 2.55
+        },
+        {
+          "name": "Чай БИОПРОГРАМА Премиум Изгрев 20x1.7г",
+          "price": 2.17,
+          "retail": 2.55,
+          "claimed_pct": 15,
+          "category": "72",
+          "verdict": "yellow",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 15,
+          "min_30_prior": 2.55,
+          "median_90": 2.55
+        },
+        {
+          "name": "Чай БИОПРОГРАМА Премиум гор.плодове20x2г",
+          "price": 2.17,
+          "retail": 2.55,
+          "claimed_pct": 15,
+          "category": "72",
+          "verdict": "yellow",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 15,
+          "min_30_prior": 2.55,
+          "median_90": 2.55
+        },
+        {
+          "name": "Чай БИОПРОГРАМА Премиум Добър ден20x1.7г",
+          "price": 2.17,
+          "retail": 2.55,
+          "claimed_pct": 15,
+          "category": "72",
+          "verdict": "yellow",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 15,
+          "min_30_prior": 2.55,
+          "median_90": 2.55
+        },
+        {
+          "name": "Чай БИОПРОГРАМА лайка 20x1гр",
+          "price": 1.04,
+          "retail": 1.22,
+          "claimed_pct": 15,
+          "category": "72",
+          "verdict": "yellow",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 15,
+          "min_30_prior": 1.22,
+          "median_90": 1.22
+        },
+        {
+          "name": "Чай БИОПРОГРАМА добро утро 20x1.5гр",
+          "price": 0.81,
+          "retail": 0.95,
+          "claimed_pct": 15,
+          "category": "72",
+          "verdict": "yellow",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 15,
+          "min_30_prior": 0.95,
+          "median_90": 0.95
+        },
+        {
+          "name": "Чай БИОПРОГРАМА алпинист 20x1.5гр",
+          "price": 0.81,
+          "retail": 0.95,
+          "claimed_pct": 15,
+          "category": "72",
+          "verdict": "yellow",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 15,
+          "min_30_prior": 0.95,
+          "median_90": 0.95
+        },
+        {
+          "name": "Чай БИОПРОГРАМА студ и зима 20x1.5гр",
+          "price": 0.95,
+          "retail": 1.12,
+          "claimed_pct": 15,
+          "category": "72",
+          "verdict": "yellow",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 15,
+          "min_30_prior": 1.12,
+          "median_90": 1.12
+        },
+        {
+          "name": "Чай БИОПРОГРАМА малина,шипка 40гр",
+          "price": 1.26,
+          "retail": 1.48,
+          "claimed_pct": 15,
+          "category": "72",
+          "verdict": "yellow",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 15,
+          "min_30_prior": 1.48,
+          "median_90": 1.48
+        },
+        {
+          "name": "Пиле ROSO охладено тарелка кг",
+          "price": 5.99,
+          "retail": 6.64,
+          "claimed_pct": 10,
+          "category": "15",
+          "verdict": "yellow",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 10,
+          "min_30_prior": 6.64,
+          "median_90": 6.64
+        },
+        {
+          "name": "Кисело мляко ВЕРЕЯ Чудно 2.5% 400гр",
+          "price": 0.75,
+          "retail": 0.8,
+          "claimed_pct": 6,
           "category": "7",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 15,
-          "min_30_prior": 0.66,
-          "median_90": 0.78
-        },
-        {
-          "name": "Наденица ЛЕКИ лионска вак. 400гр",
-          "price": 2.99,
-          "retail": 4.04,
-          "claimed_pct": 26,
-          "category": "27",
-          "verdict": "yellow",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 7,
-          "min_30_prior": 2.99,
-          "median_90": 3.21
-        },
-        {
-          "name": "Св. врат с кост нас.кг пр.България",
-          "price": 5.99,
-          "retail": 6.61,
-          "claimed_pct": 9,
-          "category": "21",
-          "verdict": "yellow",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 7,
-          "min_30_prior": 5.99,
-          "median_90": 6.44
-        },
-        {
-          "name": "Кашкавал от кр.мляко ХАДЖИЙСКИ 300г",
-          "price": 3.99,
-          "retail": 4.6,
-          "claimed_pct": 13,
-          "category": "11",
-          "verdict": "yellow",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 7,
-          "min_30_prior": 3.99,
-          "median_90": 4.29
-        },
-        {
-          "name": "Бисквити РОДЕН КРАЙ обикновени 190г",
-          "price": 0.89,
-          "retail": 1.18,
-          "claimed_pct": 25,
-          "category": "66",
-          "verdict": "yellow",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 5,
-          "min_30_prior": 0.89,
-          "median_90": 0.94
-        },
-        {
-          "name": "Св.врат с кост Биляна мес наряз.МАП",
-          "price": 5.99,
-          "retail": 6.28,
-          "claimed_pct": 5,
-          "category": "21",
-          "verdict": "yellow",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 5,
-          "min_30_prior": 5.99,
-          "median_90": 6.28
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 6,
+          "min_30_prior": 0.8,
+          "median_90": 0.8
         },
         {
           "name": "Четка за зъби COLGATE 360 black 2бр",
@@ -15930,22 +16499,10 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 25,
           "category": "80",
           "verdict": "yellow",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 4,
           "min_30_prior": 3.35,
           "median_90": 3.49
-        },
-        {
-          "name": "Шоколад MERCI млечен 100 гр",
-          "price": 2.39,
-          "retail": 2.74,
-          "claimed_pct": 13,
-          "category": "69",
-          "verdict": "yellow",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 2,
-          "min_30_prior": 2.39,
-          "median_90": 2.45
         },
         {
           "name": "Паста за зъби SENSODYNE Clinic Rep 75мл",
@@ -15954,7 +16511,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 40,
           "category": "81",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 3.07,
           "median_90": 3.07
         },
@@ -15965,7 +16522,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 40,
           "category": "81",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 4.51,
           "median_90": 4.51
         },
@@ -15976,85 +16533,100 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 18,
           "category": "68",
           "verdict": "gray",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "min_30_prior": 1.99,
           "median_90": 1.99
         },
         {
-          "name": "Кашкавал от краве мляко САЯНА БДС 400гр",
-          "price": 5.67,
-          "retail": 6.67,
-          "claimed_pct": 15,
-          "category": "11",
+          "name": "Ябълки Шарени кг. Полша ОПС",
+          "price": 0.99,
+          "retail": 1.53,
+          "claimed_pct": 35,
+          "category": "53",
           "verdict": "red",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 12,
-          "min_30_prior": 4.89,
-          "median_90": 6.44,
-          "basket_id": "cheese"
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 35,
+          "min_30_prior": 0.95,
+          "median_90": 1.53,
+          "basket_id": "apple"
         },
         {
-          "name": "Кашкавал от краве мляко САЯНА 400гр",
-          "price": 5.15,
-          "retail": 6.06,
-          "claimed_pct": 15,
-          "category": "11",
+          "name": "Картофи Мити, кг. ОПС",
+          "price": 0.75,
+          "retail": 1.02,
+          "claimed_pct": 26,
+          "category": "61",
           "verdict": "red",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 10,
-          "min_30_prior": 4.99,
-          "median_90": 5.75,
-          "basket_id": "cheese"
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 26,
+          "min_30_prior": 0.69,
+          "median_90": 1.02,
+          "basket_id": "potato"
         },
         {
-          "name": "Кисело мляко OLYMPUS 3.6% 400г",
-          "price": 0.79,
-          "retail": 0.87,
-          "claimed_pct": 9,
-          "category": "7",
+          "name": "Макарони STELLA пружини аморозо 500г",
+          "price": 1.29,
+          "retail": 1.53,
+          "claimed_pct": 16,
+          "category": "36",
           "verdict": "red",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 0,
-          "min_30_prior": 0.79,
-          "median_90": 0.79,
-          "basket_id": "yogurt"
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 16,
+          "min_30_prior": 0.99,
+          "median_90": 1.53,
+          "basket_id": "pasta"
         },
         {
-          "name": "Захар Инком - 1 кг.",
-          "price": 0.85,
-          "retail": 1.19,
-          "claimed_pct": 29,
-          "category": "38",
+          "name": "Макарони STELLA спирали 500г",
+          "price": 1.29,
+          "retail": 1.53,
+          "claimed_pct": 16,
+          "category": "36",
           "verdict": "red",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 0,
-          "min_30_prior": 0.79,
-          "median_90": 0.85,
-          "basket_id": "sugar"
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 16,
+          "min_30_prior": 0.99,
+          "median_90": 1.53,
+          "basket_id": "pasta"
         },
         {
-          "name": "Баничка със сирене ТТ бр",
-          "price": 0.55,
-          "retail": 1.0,
-          "claimed_pct": 45,
-          "category": "68",
+          "name": "Спагетини STELLA пълнозърнeсти 500г",
+          "price": 1.29,
+          "retail": 1.53,
+          "claimed_pct": 16,
+          "category": "37",
           "verdict": "red",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 45,
-          "min_30_prior": 0.5,
-          "median_90": 1.0
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 16,
+          "min_30_prior": 0.99,
+          "median_90": 1.53,
+          "basket_id": "pasta"
         },
         {
-          "name": "Баничка спанак и сирене ТТ бр",
-          "price": 0.55,
-          "retail": 1.0,
-          "claimed_pct": 45,
-          "category": "68",
+          "name": "Спагети STELLA No10 500г",
+          "price": 1.29,
+          "retail": 1.53,
+          "claimed_pct": 16,
+          "category": "37",
           "verdict": "red",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 45,
-          "min_30_prior": 0.5,
-          "median_90": 1.0
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 16,
+          "min_30_prior": 0.99,
+          "median_90": 1.53,
+          "basket_id": "pasta"
+        },
+        {
+          "name": "Макарони STELLA мидички 500г",
+          "price": 1.29,
+          "retail": 1.53,
+          "claimed_pct": 16,
+          "category": "36",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 16,
+          "min_30_prior": 0.99,
+          "median_90": 1.53,
+          "basket_id": "pasta"
         },
         {
           "name": "Паста SENSODYNE ADVANCE CLEAN 75мл",
@@ -16063,7 +16635,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 40,
           "category": "81",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 40,
           "min_30_prior": 3.29,
           "median_90": 5.62
@@ -16075,70 +16647,550 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 40,
           "category": "81",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 40,
           "min_30_prior": 3.29,
           "median_90": 5.62
         },
         {
-          "name": "Грах зелен EXTRA LINE 400гр",
-          "price": 0.99,
-          "retail": 1.3,
-          "claimed_pct": 24,
-          "category": "47",
-          "verdict": "red",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 24,
-          "min_30_prior": 0.98,
-          "median_90": 1.3
-        },
-        {
-          "name": "Кафе на зърна JACOBS Monarch 1 кг",
-          "price": 17.89,
-          "retail": 22.86,
-          "claimed_pct": 22,
-          "category": "71",
-          "verdict": "red",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 22,
-          "min_30_prior": 11.43,
-          "median_90": 22.86
-        },
-        {
-          "name": "Кисело мляко САЯНА 2% ЗНП 400гр",
-          "price": 0.74,
-          "retail": 0.87,
-          "claimed_pct": 15,
-          "category": "7",
-          "verdict": "red",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 15,
-          "min_30_prior": 0.55,
-          "median_90": 0.87
-        },
-        {
-          "name": "Бяло саламурено сирене САЯНА, домашно,кг",
-          "price": 8.94,
-          "retail": 10.52,
-          "claimed_pct": 15,
+          "name": "Бяло саламурено сирене БУЛГАРЧЕ,кг",
+          "price": 5.99,
+          "retail": 8.98,
+          "claimed_pct": 33,
           "category": "8",
           "verdict": "red",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 15,
-          "min_30_prior": 8.42,
-          "median_90": 10.52
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 28,
+          "min_30_prior": 5.59,
+          "median_90": 8.28
         },
         {
-          "name": "Краве сирене САЯНА ЗНП кутия 800гр",
-          "price": 7.43,
-          "retail": 8.74,
+          "name": "Св.врат без кост нас.кг пр.Испания",
+          "price": 5.99,
+          "retail": 8.18,
+          "claimed_pct": 27,
+          "category": "21",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 27,
+          "min_30_prior": 4.99,
+          "median_90": 8.18
+        },
+        {
+          "name": "Св. врат без кост пр. Испания вак. кг",
+          "price": 5.99,
+          "retail": 8.18,
+          "claimed_pct": 27,
+          "category": "21",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 27,
+          "min_30_prior": 4.99,
+          "median_90": 8.18
+        },
+        {
+          "name": "Салам БОНИ шпек за сандвичи вак. 330г",
+          "price": 3.59,
+          "retail": 4.6,
+          "claimed_pct": 22,
+          "category": "28",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 22,
+          "min_30_prior": 3.45,
+          "median_90": 4.6
+        },
+        {
+          "name": "Колбас KEN Телешки в ест. черво нас.кг",
+          "price": 8.58,
+          "retail": 10.73,
+          "claimed_pct": 20,
+          "category": "27",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 20,
+          "min_30_prior": 8.05,
+          "median_90": 10.73
+        },
+        {
+          "name": "Кренвирши KEN нас.кг",
+          "price": 5.88,
+          "retail": 7.36,
+          "claimed_pct": 20,
+          "category": "26",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 20,
+          "min_30_prior": 5.19,
+          "median_90": 7.36
+        },
+        {
+          "name": "Кренвирш KEN 320гр",
+          "price": 2.45,
+          "retail": 3.06,
+          "claimed_pct": 20,
+          "category": "27",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 20,
+          "min_30_prior": 2.3,
+          "median_90": 3.06
+        },
+        {
+          "name": "Наденица БОНИ луканкова удивителн нас.кг",
+          "price": 7.49,
+          "retail": 9.35,
+          "claimed_pct": 20,
+          "category": "27",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 20,
+          "min_30_prior": 7.01,
+          "median_90": 9.35
+        },
+        {
+          "name": "Наденица KEN лионска вак.,390 гр",
+          "price": 3.09,
+          "retail": 3.86,
+          "claimed_pct": 20,
+          "category": "27",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 20,
+          "min_30_prior": 2.9,
+          "median_90": 3.86
+        },
+        {
+          "name": "Наденица КEN Македонска вак,390 гр",
+          "price": 3.09,
+          "retail": 3.86,
+          "claimed_pct": 20,
+          "category": "27",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 20,
+          "min_30_prior": 2.9,
+          "median_90": 3.86
+        },
+        {
+          "name": "Наденица KEN македонска нас.кг",
+          "price": 6.54,
+          "retail": 8.18,
+          "claimed_pct": 20,
+          "category": "27",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 20,
+          "min_30_prior": 6.14,
+          "median_90": 8.18
+        },
+        {
+          "name": "Кроасан 7DAYS max крем брюле 92гр",
+          "price": 0.65,
+          "retail": 0.81,
+          "claimed_pct": 20,
+          "category": "67",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 20,
+          "min_30_prior": 0.59,
+          "median_90": 0.81
+        },
+        {
+          "name": "Кроасан 7DAYS max Лешник 92гр",
+          "price": 0.65,
+          "retail": 0.81,
+          "claimed_pct": 20,
+          "category": "67",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 20,
+          "min_30_prior": 0.59,
+          "median_90": 0.81
+        },
+        {
+          "name": "Кроасан 7DAYS Double ванилия&ягода 92гр",
+          "price": 0.65,
+          "retail": 0.81,
+          "claimed_pct": 20,
+          "category": "67",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 20,
+          "min_30_prior": 0.59,
+          "median_90": 0.81
+        },
+        {
+          "name": "Маслини черни Турски Услу 301-360 нас.кг",
+          "price": 5.05,
+          "retail": 6.31,
+          "claimed_pct": 20,
+          "category": "62",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 20,
+          "min_30_prior": 3.99,
+          "median_90": 6.31
+        },
+        {
+          "name": "Маслини черни Мамут 101-110 нас.кг",
+          "price": 6.15,
+          "retail": 7.69,
+          "claimed_pct": 20,
+          "category": "62",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 20,
+          "min_30_prior": 4.49,
+          "median_90": 7.69
+        },
+        {
+          "name": "Маслини Каламон 181-230 нас.кг",
+          "price": 7.19,
+          "retail": 8.99,
+          "claimed_pct": 20,
+          "category": "62",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 20,
+          "min_30_prior": 5.49,
+          "median_90": 8.99
+        },
+        {
+          "name": "Маслини зелени гриловани с билки нас.кг",
+          "price": 6.13,
+          "retail": 7.66,
+          "claimed_pct": 20,
+          "category": "62",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 20,
+          "min_30_prior": 5.59,
+          "median_90": 7.66
+        },
+        {
+          "name": "Бира БУРГАСКО pet 4.2% 2л",
+          "price": 1.46,
+          "retail": 1.82,
+          "claimed_pct": 20,
+          "category": "74",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 20,
+          "min_30_prior": 1.19,
+          "median_90": 1.82
+        },
+        {
+          "name": "Тоал.хартия EMEKA Paradise 3пл 8бр",
+          "price": 3.49,
+          "retail": 4.37,
+          "claimed_pct": 20,
+          "category": "85",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 20,
+          "min_30_prior": 3.06,
+          "median_90": 4.37
+        },
+        {
+          "name": "Колбас KEN ХАМБУРГСКИ нас.кг",
+          "price": 6.76,
+          "retail": 8.46,
+          "claimed_pct": 20,
+          "category": "27",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 20,
+          "min_30_prior": 6.35,
+          "median_90": 8.46
+        },
+        {
+          "name": "Наденица KEN лионска нас.кг",
+          "price": 6.54,
+          "retail": 8.18,
+          "claimed_pct": 20,
+          "category": "27",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 20,
+          "min_30_prior": 6.29,
+          "median_90": 8.18
+        },
+        {
+          "name": "Шунка KEN 300 гр.",
+          "price": 2.86,
+          "retail": 3.57,
+          "claimed_pct": 20,
+          "category": "27",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 20,
+          "min_30_prior": 2.68,
+          "median_90": 3.57
+        },
+        {
+          "name": "Шунка КЕН жарена вита нас.кг",
+          "price": 8.99,
+          "retail": 11.24,
+          "claimed_pct": 20,
+          "category": "27",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 20,
+          "min_30_prior": 8.43,
+          "median_90": 11.24
+        },
+        {
+          "name": "Кроасан 7DAYS Double какао&ванилия 92гр",
+          "price": 0.65,
+          "retail": 0.81,
+          "claimed_pct": 20,
+          "category": "67",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 20,
+          "min_30_prior": 0.59,
+          "median_90": 0.81
+        },
+        {
+          "name": "Маслини черни Супер Супер Мамут 71-90 кг",
+          "price": 6.13,
+          "retail": 7.66,
+          "claimed_pct": 20,
+          "category": "62",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 20,
+          "min_30_prior": 4.79,
+          "median_90": 7.66
+        },
+        {
+          "name": "Маслини червени Услу нас.кг",
+          "price": 5.31,
+          "retail": 6.64,
+          "claimed_pct": 20,
+          "category": "62",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 20,
+          "min_30_prior": 3.99,
+          "median_90": 6.64
+        },
+        {
+          "name": "Кренвирш KEN 680гр",
+          "price": 4.09,
+          "retail": 5.11,
+          "claimed_pct": 20,
+          "category": "27",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 20,
+          "min_30_prior": 3.59,
+          "median_90": 5.11
+        },
+        {
+          "name": "Македонска наденица KEN пак.кг",
+          "price": 6.54,
+          "retail": 8.18,
+          "claimed_pct": 20,
+          "category": "27",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 20,
+          "min_30_prior": 6.14,
+          "median_90": 8.18
+        },
+        {
+          "name": "Лионска наденица KEN пак.кг",
+          "price": 6.54,
+          "retail": 8.18,
+          "claimed_pct": 20,
+          "category": "27",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 20,
+          "min_30_prior": 6.29,
+          "median_90": 8.18
+        },
+        {
+          "name": "Маслини черни Колосал 121-140 нас.кг",
+          "price": 4.55,
+          "retail": 5.69,
+          "claimed_pct": 20,
+          "category": "62",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 20,
+          "min_30_prior": 3.79,
+          "median_90": 5.69
+        },
+        {
+          "name": "Брашно СОФИЯ МЕЛ т.500 1 кг",
+          "price": 0.89,
+          "retail": 1.04,
+          "claimed_pct": 14,
+          "category": "40",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 19,
+          "min_30_prior": 0.85,
+          "median_90": 1.1
+        },
+        {
+          "name": "Салам KOSTELEC Ловджийски 500гр",
+          "price": 6.79,
+          "retail": 8.18,
+          "claimed_pct": 17,
+          "category": "28",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 17,
+          "min_30_prior": 6.14,
+          "median_90": 8.18
+        },
+        {
+          "name": "Макарони STELLA пълнозърн.фусили 500г",
+          "price": 1.29,
+          "retail": 1.53,
+          "claimed_pct": 16,
+          "category": "36",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 16,
+          "min_30_prior": 0.99,
+          "median_90": 1.53
+        },
+        {
+          "name": "Кашкавал от кр.мляко МАДЖАРОВ БДС 380г",
+          "price": 5.47,
+          "retail": 6.44,
+          "claimed_pct": 15,
+          "category": "11",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 15,
+          "min_30_prior": 5.15,
+          "median_90": 6.44
+        },
+        {
+          "name": "Краве сирене МАДЖАРОВ ЗНП 400г",
+          "price": 4.69,
+          "retail": 5.52,
           "claimed_pct": 15,
           "category": "9",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 15,
-          "min_30_prior": 6.99,
-          "median_90": 8.74
+          "min_30_prior": 4.42,
+          "median_90": 5.52
+        },
+        {
+          "name": "Краве сирене МАДЖАРОВ натрошено 900 гр",
+          "price": 6.65,
+          "retail": 7.82,
+          "claimed_pct": 15,
+          "category": "9",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 15,
+          "min_30_prior": 6.26,
+          "median_90": 7.82
+        },
+        {
+          "name": "Кашкавал МАДЖАРОВ Бонония пушен, 380г",
+          "price": 5.86,
+          "retail": 6.89,
+          "claimed_pct": 15,
+          "category": "11",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 15,
+          "min_30_prior": 5.51,
+          "median_90": 6.89
+        },
+        {
+          "name": "Ръчен кашкавал ЗДРАВЕЦ 520г",
+          "price": 6.26,
+          "retail": 7.36,
+          "claimed_pct": 15,
+          "category": "11",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 15,
+          "min_30_prior": 5.89,
+          "median_90": 7.36
+        },
+        {
+          "name": "Кашкавал ЗЛАТНА СЕЛЕКЦИЯ Маджаров 380гр",
+          "price": 6.06,
+          "retail": 7.13,
+          "claimed_pct": 15,
+          "category": "11",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 15,
+          "min_30_prior": 5.7,
+          "median_90": 7.13
+        },
+        {
+          "name": "*Краве сирене ЕЛЕНА вак, кг",
+          "price": 9.65,
+          "retail": 11.35,
+          "claimed_pct": 15,
+          "category": "9",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 15,
+          "min_30_prior": 6.69,
+          "median_90": 11.35
+        },
+        {
+          "name": "Краве сирене МАДЖАРОВ ЗНП кут. 500гр",
+          "price": 6.26,
+          "retail": 7.36,
+          "claimed_pct": 15,
+          "category": "9",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 15,
+          "min_30_prior": 5.89,
+          "median_90": 7.36
+        },
+        {
+          "name": "Салам МАДЖАРОВ Бургас, 260гр",
+          "price": 4.24,
+          "retail": 4.99,
+          "claimed_pct": 15,
+          "category": "28",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 15,
+          "min_30_prior": 3.74,
+          "median_90": 4.99
+        },
+        {
+          "name": "Св.плешка без кост нас.кг пр. Полша",
+          "price": 3.39,
+          "retail": 7.51,
+          "claimed_pct": 55,
+          "category": "18",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 15,
+          "min_30_prior": 2.99,
+          "median_90": 3.99
+        },
+        {
+          "name": "Св. плешка без кост пр. Испания вак.кг",
+          "price": 3.39,
+          "retail": 6.42,
+          "claimed_pct": 47,
+          "category": "18",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 15,
+          "min_30_prior": 2.99,
+          "median_90": 3.99
         },
         {
           "name": "Хляб ЗЛАТНА ДОБРУДЖА ръжен тостер 500г",
@@ -16147,82 +17199,94 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 15,
           "category": "3",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 15,
           "min_30_prior": 1.19,
           "median_90": 1.44
         },
         {
-          "name": "Кроасан MILKA шоколад 50г",
-          "price": 0.79,
-          "retail": 1.02,
-          "claimed_pct": 23,
-          "category": "67",
+          "name": "Кафе BIANCHI Fam.D'oro Intense 1 кг",
+          "price": 12.39,
+          "retail": 14.65,
+          "claimed_pct": 15,
+          "category": "71",
           "verdict": "red",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 11,
-          "min_30_prior": 0.77,
-          "median_90": 0.89
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 15,
+          "min_30_prior": 11.72,
+          "median_90": 14.65
         },
         {
-          "name": "Кроасан MILKA ванилия 50г",
-          "price": 0.79,
-          "retail": 1.02,
-          "claimed_pct": 23,
-          "category": "67",
+          "name": "Кашкавал МАДЖАРОВ без лактоза 380г",
+          "price": 5.86,
+          "retail": 6.89,
+          "claimed_pct": 15,
+          "category": "11",
           "verdict": "red",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 11,
-          "min_30_prior": 0.77,
-          "median_90": 0.89
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 15,
+          "min_30_prior": 5.51,
+          "median_90": 6.89
         },
         {
-          "name": "Краве сирене САЯНА 400гр",
-          "price": 3.63,
-          "retail": 4.27,
+          "name": "Краве сирене МАДЖАРОВ без лактоза 400г",
+          "price": 5.08,
+          "retail": 5.98,
           "claimed_pct": 15,
           "category": "9",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 15,
+          "min_30_prior": 4.78,
+          "median_90": 5.98
+        },
+        {
+          "name": "Краве сирене ЕЛИТ домашно кутия 800 г",
+          "price": 5.99,
+          "retail": 6.99,
+          "claimed_pct": 14,
+          "category": "9",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 14,
+          "min_30_prior": 5.59,
+          "median_90": 6.99
+        },
+        {
+          "name": "Краве сирене ЕЛБИ 400г",
+          "price": 5.15,
+          "retail": 5.7,
+          "claimed_pct": 10,
+          "category": "9",
+          "verdict": "red",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 10,
-          "min_30_prior": 2.99,
-          "median_90": 4.04
+          "min_30_prior": 4.56,
+          "median_90": 5.7
         },
         {
-          "name": "Бяло саламурено сирене САЯНА, кг",
-          "price": 7.39,
-          "retail": 8.69,
-          "claimed_pct": 15,
-          "category": "8",
+          "name": "Прясно мляко MIZO 3.5% 1л",
+          "price": 1.35,
+          "retail": 1.47,
+          "claimed_pct": 8,
+          "category": "6",
           "verdict": "red",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 9,
-          "min_30_prior": 6.39,
-          "median_90": 8.09
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 8,
+          "min_30_prior": 1.29,
+          "median_90": 1.47
         },
         {
-          "name": "*Краве сирене САЯНА вак,кг",
-          "price": 7.39,
-          "retail": 8.69,
-          "claimed_pct": 15,
-          "category": "9",
+          "name": "Кашкавал от краве мляко МЕРОНЕ 200гр",
+          "price": 2.95,
+          "retail": 3.31,
+          "claimed_pct": 11,
+          "category": "11",
           "verdict": "red",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 9,
-          "min_30_prior": 6.39,
-          "median_90": 8.09
-        },
-        {
-          "name": "Бисквити РОДЕН КРАЙ обикновени 120г",
-          "price": 0.65,
-          "retail": 0.86,
-          "claimed_pct": 24,
-          "category": "66",
-          "verdict": "red",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 6,
-          "min_30_prior": 0.43,
-          "median_90": 0.69
+          "observed_on": "2026-12-22",
+          "omnibus_pct": 8,
+          "min_30_prior": 2.65,
+          "median_90": 3.21
         },
         {
           "name": "Четка за зъби COLGATE Zig-Zag Мedium 1бр",
@@ -16231,118 +17295,22 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 25,
           "category": "80",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 2,
           "min_30_prior": 1.56,
           "median_90": 1.59
         },
         {
-          "name": "Краве сирене САЯНА ЗНП 700гр",
-          "price": 6.61,
-          "retail": 7.78,
-          "claimed_pct": 15,
-          "category": "9",
-          "verdict": "red",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 1,
-          "min_30_prior": 6.22,
-          "median_90": 6.65
-        },
-        {
-          "name": "Лютеница СЕЛЦЕ едро смляна 570гр",
-          "price": 2.59,
-          "retail": 3.01,
-          "claimed_pct": 14,
-          "category": "49",
-          "verdict": "red",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 0,
-          "min_30_prior": 2.59,
-          "median_90": 2.59
-        },
-        {
-          "name": "Тоалетна хартия MALIVA Romance 8бр 3пл",
-          "price": 3.05,
-          "retail": 3.81,
-          "claimed_pct": 20,
-          "category": "85",
-          "verdict": "red",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 0,
-          "min_30_prior": 3.05,
-          "median_90": 3.05
-        },
-        {
-          "name": "Кисело мляко ЕЛБИ 2% БДС 400гр",
+          "name": "Моркови, кг. ОПС",
           "price": 0.79,
-          "retail": 0.86,
-          "claimed_pct": 8,
-          "category": "7",
+          "retail": 1.29,
+          "claimed_pct": 39,
+          "category": "56",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 0,
-          "min_30_prior": 0.79,
+          "min_30_prior": 0.69,
           "median_90": 0.79
-        },
-        {
-          "name": "Кренвирши БИСТРИЦА вак.кг",
-          "price": 3.49,
-          "retail": 4.13,
-          "claimed_pct": 15,
-          "category": "27",
-          "verdict": "red",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 0,
-          "min_30_prior": 3.1,
-          "median_90": 3.49
-        },
-        {
-          "name": "Грах Chef is… D'AUCY млад 400г",
-          "price": 1.29,
-          "retail": 1.53,
-          "claimed_pct": 16,
-          "category": "47",
-          "verdict": "red",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 0,
-          "min_30_prior": 1.29,
-          "median_90": 1.29
-        },
-        {
-          "name": "Шампоан WASH&GO п/в пърхут 360мл",
-          "price": 3.29,
-          "retail": 4.25,
-          "claimed_pct": 23,
-          "category": "82",
-          "verdict": "red",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 0,
-          "min_30_prior": 3.29,
-          "median_90": 3.29
-        },
-        {
-          "name": "Шампоан WASH&GO Lavender 360мл",
-          "price": 3.29,
-          "retail": 4.25,
-          "claimed_pct": 23,
-          "category": "82",
-          "verdict": "red",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 0,
-          "min_30_prior": 3.29,
-          "median_90": 3.29
-        },
-        {
-          "name": "Шампоан WASH&GO Herbal 360мл",
-          "price": 3.29,
-          "retail": 4.25,
-          "claimed_pct": 23,
-          "category": "82",
-          "verdict": "red",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 0,
-          "min_30_prior": 3.29,
-          "median_90": 3.29
         },
         {
           "name": "Паста за зъби COLGATE Adv. Charcoal 75мл",
@@ -16351,7 +17319,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 25,
           "category": "81",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 0,
           "min_30_prior": 2.18,
           "median_90": 2.18
@@ -16363,7 +17331,7 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 25,
           "category": "81",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 0,
           "min_30_prior": 2.84,
           "median_90": 2.84
@@ -16375,58 +17343,22 @@ window.SAVECHECK_BROCHURES = {
           "claimed_pct": 25,
           "category": "81",
           "verdict": "red",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-22",
           "omnibus_pct": 0,
           "min_30_prior": 2.18,
           "median_90": 2.18
         },
         {
-          "name": "Тоал.хартия MILDE Cool Blue 3пл 8бр",
-          "price": 3.79,
-          "retail": 4.88,
-          "claimed_pct": 22,
-          "category": "85",
+          "name": "Банани, Еквадор, кг.(Клас I)",
+          "price": 1.39,
+          "retail": 1.96,
+          "claimed_pct": 29,
+          "category": "52",
           "verdict": "red",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 0,
-          "min_30_prior": 3.79,
-          "median_90": 3.79
-        },
-        {
-          "name": "Тоал.хартия MILDE Purple Relax 3пл 8бр",
-          "price": 3.79,
-          "retail": 4.88,
-          "claimed_pct": 22,
-          "category": "85",
-          "verdict": "red",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 0,
-          "min_30_prior": 3.79,
-          "median_90": 3.79
-        },
-        {
-          "name": "Шампоан WASH&GO Nettle 360мл",
-          "price": 3.29,
-          "retail": 4.25,
-          "claimed_pct": 23,
-          "category": "82",
-          "verdict": "red",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": 0,
-          "min_30_prior": 3.29,
-          "median_90": 3.29
-        },
-        {
-          "name": "Картофи, България, кг ОПС",
-          "price": 0.59,
-          "retail": 0.78,
-          "claimed_pct": 24,
-          "category": "61",
-          "verdict": "red",
-          "observed_on": "2026-12-21",
-          "omnibus_pct": -7,
-          "min_30_prior": 0.49,
-          "median_90": 0.55
+          "observed_on": "2026-12-22",
+          "omnibus_pct": -8,
+          "min_30_prior": 1.29,
+          "median_90": 1.29
         }
       ]
     }
