@@ -101,6 +101,16 @@ GitHub Pages ──► Cloudflare edge (proxy) ──► Live сайт с securi
 - **Verdict-first подредба** — 🟢 real → 🟡 cosmetic → ⚪ unverified → 🔴 fake. Scannable — всички реални deals групирани заедно вместо разбъркани със fake-ове по savings
 - **Битката на титаните** — класация коя верига лъже най-често (втори таб). Всяка промоция се брои веднъж, по първия ѝ ден (`pricing/scorecard.py`). Верига с под 20 проверими промоции не се класира: показва се „няма достатъчно данни"
 
+### 💳 Моите карти (прототип)
+
+- Карти за лоялност: сканиране с камера, от снимка или ръчен номер (EAN-13/8, UPC-A, Code 128, Code 39, ITF, Codabar, QR)
+- Баркод на голям бял фон за касата, екранът не заспива, работи и офлайн
+- Споделяне на една или всички карти с линк (`#card=...`) или QR. Картата е във fragment-а на адреса и не стига до сървър. Получателят потвърждава, преди да се запази
+- От карта на Lidl, Kaufland, Billa, Fantastico или T Market се отваря списъкът с реалните ѝ промоции
+- Данните са само в `localStorage` (`savecheck_cards_v1`), без сървър и профил
+- Код: `docs/js/cards.js`, `docs/cards.css`, библиотеки в `docs/js/vendor/` (JsBarcode MIT, qrcode-generator MIT, ZXing Apache-2.0). Тест: `node --test tests/cards.test.js`
+- **Преди пускане:** в Cloudflare `Permissions-Policy` да стане `camera=(self)`, иначе живото сканиране е блокирано („От снимка“ работи). Преводите са само BG и EN, другите езици падат на EN
+
 ### 📱 PWA — installable app
 
 - **Manifest** (`docs/manifest.webmanifest`) — standalone display, portrait, брендирани икони (192/512/180 px), theme color

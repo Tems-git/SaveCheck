@@ -25,7 +25,7 @@
  * did not do despite a comment here claiming it did.
  * ─────────────────────────────────────────────────────────────────
  */
-const CACHE_VERSION = 'v5';
+const CACHE_VERSION = 'v6';
 const CACHE_NAME = `savecheck-${CACHE_VERSION}`;
 
 // How long to wait for fresh data before falling back to the cached copy.
@@ -42,6 +42,13 @@ const SHELL_URLS = [
   './img/icon-192.png',
   './img/icon-512.png',
   './img/icon-180.png',
+  // "Моите карти" has to work at the till with no signal, so its libraries
+  // are precached even though the page itself loads them lazily.
+  './cards.css',
+  './js/cards.js',
+  './js/vendor/jsbarcode-3.12.3.min.js',
+  './js/vendor/qrcode-generator-2.0.4.js',
+  './js/vendor/zxing-0.23.0.min.js',
 ];
 
 const DATA_PATTERNS = [

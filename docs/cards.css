@@ -1,0 +1,48 @@
+/* "Моите карти": styles for js/cards.js. Uses the tokens from index.html. */
+.lc-head { display:flex; align-items:center; justify-content:space-between; gap:12px; margin-bottom:12px; }
+.lc-head h2, .lc-body h2, .lc-empty h2 { font-size:20px; font-weight:800; letter-spacing:-.02em; margin:0; }
+.lc-grid { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-bottom:12px; }
+.lc-tile { min-height:104px; border:0; border-radius:16px; padding:13px; cursor:pointer; text-align:left; font-family:inherit;
+  display:flex; flex-direction:column; justify-content:space-between; box-shadow:var(--shadow-card); min-width:0; }
+.lc-tile b { font-size:16px; line-height:1.2; overflow-wrap:anywhere; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+.lc-tile span { font-size:13px; }
+.lc-tile:focus-visible, .lc-btn:focus-visible, .lc-chip:focus-visible { outline:2px solid var(--green); outline-offset:2px; }
+.lc-btn { display:inline-flex; align-items:center; justify-content:center; min-height:44px; padding:0 16px; border-radius:12px; cursor:pointer;
+  border:1px solid var(--line); background:var(--card); color:var(--ink); font-family:inherit; font-size:14px; font-weight:700; }
+.lc-btn.primary { background:#0E7A43; border-color:#0E7A43; color:#fff; }
+.lc-btn.danger { color:var(--red); }
+.lc-btn.wide { width:100%; margin-top:10px; }
+.lc-btn input { position:absolute; width:1px; height:1px; opacity:0; pointer-events:none; }
+.lc-row { display:flex; gap:8px; margin-top:12px; }
+.lc-row .lc-btn { flex:1; padding:0 8px; position:relative; }
+.lc-small { font-size:12px; line-height:1.45; color:var(--muted); margin:10px 0 0; }
+.lc-empty { text-align:center; padding:36px 16px; }
+.lc-empty p { color:var(--muted); font-size:14px; line-height:1.5; margin:8px 0 18px; }
+.lc-empty .lc-small { font-size:12px; margin:18px 0 0; }
+.lc-body { padding:18px 18px calc(22px + env(safe-area-inset-bottom,0px)); }
+.lc-body h2 { padding-right:44px; min-height:32px; overflow-wrap:anywhere; }
+.lc-body p { font-size:14px; line-height:1.5; }
+.lc-body .lc-small { font-size:12px; }
+.lc-chips { display:flex; flex-wrap:wrap; gap:6px; margin-top:12px; }
+.lc-chip { min-height:40px; padding:0 14px; border-radius:999px; border:1px solid var(--line); background:var(--card); color:var(--ink);
+  font-family:inherit; font-size:13px; font-weight:600; cursor:pointer; }
+.lc-chip.on { background:var(--green-bg); border-color:var(--green); color:var(--green); }
+.lc-field { display:block; margin-top:12px; font-size:12px; font-weight:600; color:var(--muted); }
+/* 16px stops iOS from zooming in on focus. */
+.lc-field input, .lc-field select { display:block; width:100%; min-height:44px; margin-top:4px; padding:0 12px; border:1px solid var(--line);
+  border-radius:12px; background:var(--cream); color:var(--ink); font-family:inherit; font-size:16px; }
+#lc-scan .scan-wrap { margin-top:12px; }
+#lc-note { font-size:13px; font-weight:600; color:var(--red); margin-top:10px; overflow-wrap:anywhere; }
+#lc-note:empty { display:none; }
+#lc-note.neutral { color:var(--muted); }
+/* Always black on white: scanners cannot read an inverted code. */
+.lc-code { background:#fff; color:#0F1A14; border-radius:12px; padding:12px 4px; margin-top:12px; text-align:center; font-size:13px; }
+.lc-code svg { display:block; width:100%; height:80px; }
+.lc-code.big { padding:20px 4px; }
+.lc-code.big svg { height:130px; }
+.lc-code.qr svg { width:min(100%,260px); height:auto; margin:0 auto; }
+.lc-num { text-align:center; font-size:18px; font-weight:700; letter-spacing:.06em; margin-top:10px; overflow-wrap:anywhere; }
+.lc-warn { background:var(--green-bg); border-radius:12px; padding:12px; }
+.lc-list { list-style:none; padding:0; margin:0; }
+.lc-list li { padding:10px 0; border-top:1px solid var(--line); font-size:14px; }
+.lc-list span { color:var(--muted); font-size:13px; }
