@@ -16,7 +16,8 @@
         ▼
 scripts/gen_demo_data.py  ──►  docs/products.js             (product-first snapshot)
                           ──►  docs/products-history.js     (90-дневна история per оферта)
-                          ──►  docs/data.js                 (22-категорийна легенда, legacy — flagged for removal)
+                          ──►  docs/titans.js               (класация на веригите, под 1 KB)
+                          ──►  docs/data.js                 (22-категорийни серии, legacy — само за анализ, приложението не го зарежда)
 scripts/gen_brochures.py  ──►  docs/brochures.js            (седмични промоции с fallback)
         │
         ▼  (GitHub Actions, два пъти на ден — 10:00 и 18:00 UTC)
@@ -218,7 +219,8 @@ Threshold-ите са в `gen_demo_data.py` на module top level за лесн�
 
 - **`products.js`** — compact current-snapshot: name, chain, price, retail, is_promo, state, omnibus_pct, KZP category, BASKET category tags (0..N). ~1.8 MB.
 - **`products-history.js`** — full 90-day price history per оферта, в компактен `[day_offset, price, is_promo]` формат. Loaded lazy при първо отваряне на детайл-модал. ~6 MB uncompressed / 0.87 MB gzip.
-- **`data.js`** — legacy 22-категорийна витрина, реконструирана от product-first index-a. Захранва Битката на титаните и остатъчна легенда. **Планирано за removal** — Titans ще мигрира към products.js meta, което ще позволи drop-ване на 880 KB payload + един по-малко файл в cron pipeline-a.
+- **`data.js`** — legacy 22-категорийна витрина, реконструирана от product-first index-a. Приложението вече не го зарежда; чете го само `scripts/analyze_category_basket.py`.
+- **`titans.js`** — класацията на веригите (Битката на титаните, топ 3 и броячът на Начало). Под 1 KB, зарежда се при отваряне.
 
 `gen_brochures.py` използва същия `load_all_products` + `compute_snapshot` pipeline, филтрира по `is_promo=True` at REF, сортира по: **(1)** verdict — 🟢 green → 🟡 yellow → ⚪ gray → 🔴 red, **(2)** basket items първи в рамките на всеки verdict, **(3)** omnibus_pct desc — най-голяма реална отстъпка първа, cap 500 per chain. Verdict-first подредбата прави брошурата scannable (всички реални deals заедно, после cosmetic, gray, накрая fake) вместо разбъркана.
 
@@ -232,7 +234,8 @@ Initial page load (post-optimization):
 |-------|------|------|
 | `index.html` | ~208 KB | Single-file, all UI + logic (11 lang × 12 i18n dicts inline) |
 | `products.js` | ~1.8 MB | Product-first snapshot, eager |
-| `data.js` | ~880 KB | Legacy, still eager (to be dropped) |
+| `titans.js` | <1 KB | Chain scorecard, eager |
+| `data.js` | 0 KB | Не се зарежда (беше ~880 KB, ~41 KB gzip) |
 | `hero-banner.webp` | ~400 KB | Was 2.9 MB PNG, converted (-86%) |
 | `logos/logo.svg` | ~1 KB | Векторно. Замени 64 KB WebP растер, който още изписваше старото име |
 | `TwemojiCountryFlags.woff2` | 78 KB | Flag rendering, cached forever by SW, unicode-range scoped |
@@ -258,7 +261,7 @@ Combined win from WebP conversion + brochures lazy load: **~4 MB less** on first
 |-------|------------|
 | Frontend | Single-file HTML/CSS/JS (vanilla, no framework), ~208 KB |
 | Charts | Chart.js 4.4.1 — vendor-нат в `docs/js/`, lazy loaded при първо отваряне на модал. Беше на jsDelivr CDN, което правеше графиката единствената част от детайлния изглед, недостъпна офлайн. |
-| Data | `window.SAVECHECK_PRODUCTS` (snapshot) + `window.SAVECHECK_HISTORY` (lazy) + `window.SAVECHECK_BROCHURES` (lazy) + `window.SAVECHECK_DEMO` (legacy, to be removed) |
+| Data | `window.SAVECHECK_PRODUCTS` (snapshot) + `window.SAVECHECK_HISTORY` (lazy) + `window.SAVECHECK_BROCHURES` (lazy) + `window.SAVECHECK_TITANS` (класация) |
 | PWA | Web App Manifest + Service Worker (two-tier caching: cache-first shell, network-first data) |
 | Images | WebP (hero-banner, logo) — modern browser fallback, ~90% smaller than PNG source |
 | Fonts | Golos Text — self-hosted variable woff2, cyrillic + latin subsets (CSP `default-src 'self'` blocks Google Fonts) · Twemoji Country Flags WOFF2 (78 KB, unicode-range scoped) for flag rendering on Windows 10 |
@@ -364,7 +367,8 @@ SaveCheck/
 │   ├── index.html                # Цялото приложение (single-file, ~208 KB)
 │   ├── sw.js                     # Service Worker (SWR shell + network-first data)
 │   ├── manifest.webmanifest      # PWA manifest (install-to-home-screen)
-│   ├── data.js                   # Legacy 22-cat снимка (SAVECHECK_DEMO) — to be dropped
+│   ├── data.js                   # Legacy 22-cat снимка (SAVECHECK_DEMO), само за анализ
+│   ├── titans.js                 # Класация на веригите (SAVECHECK_TITANS)
 │   ├── products.js               # Product-first snapshot (SAVECHECK_PRODUCTS)
 │   ├── products-history.js       # 90-day history, lazy loaded (SAVECHECK_HISTORY)
 │   ├── brochures.js              # Седмични промоции, lazy loaded (SAVECHECK_BROCHURES)
@@ -412,7 +416,7 @@ SaveCheck/
 
 Проактивно flagged, не bugs:
 
-- **`data.js` все още се качва еагерно** (~880 KB). Titans view го консумира. Планираното му премахване обаче е под въпрос: категорийната кошница (по-долу) стъпва точно върху неговите 22-категорийни серии, а `products.js` не ги носи в тази форма. Решението за drop чака решението за кошницата.
+- **`data.js` още се генерира, но приложението не го зарежда.** Пълното му премахване е под въпрос: категорийната кошница (по-долу) стъпва точно върху неговите 22-категорийни серии, а `products.js` не ги носи в тази форма. Решението за drop чака решението за кошницата.
 - **Cross-chain matching — измерено и отпаднало (05.08.2026).** `scripts/analyze_cross_chain.py` върху 4310 оферти: 100% от продуктите имат `code`-базиран ключ, но **нула** съвпадения между вериги — кодовете са изцяло вътрешнофирмени, няма обща EAN основа. Съпоставяне по нормализирано име + разфасовка дава **15 групи**; хлабавото по множество от думи — 49. Всичките са маркова пакетирана стока (SYOSS, MILKA, SENSODYNE, Devin) — нищо прясно, нищо собствена марка, защото `ПЛЕШКА СВИНСКА ПР-Д АЛДАГОТ` наистина е друг продукт, а не същият под друго име. Качеството на намереното е добро (медианен разсейв 1.31x, нито една група над 2x), тоест ограничението не е в алгоритъма — няма какво да се хване, а по-хлабава нормализация само би започнала да произвежда фалшиви двойки. **Класацията на вериги по цена на кошницата от дизайна не е постижима по този път.** Не си струва преразглеждане без нов източник на данни.
 - **Категорийна кошница — възможна, но иска нормализация.** Пътят към „къде е най-евтино" минава през 22-те BASKET категории, не през конкретни продукти: сравняваме „най-евтиното прясно мляко 1л", както правят реалните ценови индекси. `scripts/analyze_category_basket.py` показва, че в сегашния вид би подвеждало. Само **6 от 22** категории имат цена във всичките пет вериги. И по-съществено — сравняват се несравними неща: масло 125 г срещу 250 г, сирене 200 г срещу 400 г, пилешко **бутче** срещу пилешко **филе**, Evian срещу Горна баня. `UNIT_INFO` приема фиксиран грамаж за категория, вместо да чете реалния от името на продукта. Преди какъвто и да е интерфейс: четене на разфасовката от името, сравнение на килограм и литър, стесняване на изразите, решение какво правим с непълните категории. Оценка 3-5 часа, предимно Python.
 - **Kaufland не се класира.** Във всички проверени дни (август–декември 2026) подава към КЗП само промо цени, затова обичайната му цена е неизвестна. Промоциите му са „непроверени", освен когато цената бие и предишните му промоции.
