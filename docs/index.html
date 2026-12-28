@@ -21,7 +21,7 @@
 <meta name="mobile-web-app-capable" content="yes" />
 <meta name="apple-mobile-web-app-status-bar-style" content="default" />
 <meta name="apple-mobile-web-app-title" content="Real365" />
-<script src="./data.js"></script>
+<script src="./titans.js"></script>
 <script src="./products.js"></script>
 <script>
   // Register service worker for offline shell + install-to-home-screen.
@@ -762,6 +762,10 @@ const productIcon = id => {
 };
 const picon = id => `<span class="picon">${productIcon(id)}</span>`;
 
+// Chain scorecard only (<1 KB). The legacy 22-category snapshot in data.js
+// (~880 KB) is no longer loaded: nothing reachable in the UI reads it. The
+// dormant views below still reference DEMO/products and get empty lists.
+const TITANS = window.SAVECHECK_TITANS?.titans || [];
 const DEMO = (window.SAVECHECK_DEMO || {products:[]});
 const products = DEMO.products;
 // Read persisted language choice from localStorage. Falls back to BG
@@ -2047,7 +2051,7 @@ const byTitanScore = (a, b) => (b.real_pct ?? -1) - (a.real_pct ?? -1);
 
 function renderTitans() {
   const X = BX[country.lang];
-  const data = (DEMO.titans || []).slice().sort(byTitanScore);
+  const data = TITANS.slice().sort(byTitanScore);
   const medals = ['🥇', '🥈', '🥉', '4.', '5.'];
   const cards = data.map((t, i) => {
     const realPct = t.real_pct;
@@ -2149,8 +2153,8 @@ function renderHome() {
     const retail = live ? live.retail : it.retail;
     if (retail && retail > price) { saved += (retail - price) * q; savedCount++; }
   });
-  const fakesCaught = (DEMO.titans || []).reduce((s, t) => s + (t.real_pct != null ? t.fake : 0), 0);
-  const titans = (DEMO.titans || []).slice().filter(t => t.real_pct != null).sort(byTitanScore).slice(0, 3);
+  const fakesCaught = TITANS.reduce((s, t) => s + (t.real_pct != null ? t.fake : 0), 0);
+  const titans = TITANS.slice().filter(t => t.real_pct != null).sort(byTitanScore).slice(0, 3);
   const titansHTML = titans.map((t, i) => {
     const medals = ['🥇','🥈','🥉'];
     const pct = t.real_pct;

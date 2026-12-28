@@ -15,7 +15,9 @@ Reads the daily ZIP exports from a local cache directory and produces:
     The category series is reconstructed from the product-first index by
     picking the cheapest matching product per day per chain — same behaviour
     as before, just derived from the new model.
-  * chain scorecard ("Битката на титаните") over the last 30 days.
+    No longer loaded by the UI; scripts/analyze_category_basket.py reads it.
+  * ``docs/titans.js`` — chain scorecard ("Битката на титаните") over the
+    last 30 days. Also kept in data.js.
 
     python scripts/gen_demo_data.py [--zip-dir /tmp/kzp_zips]
 
@@ -759,6 +761,16 @@ def main() -> None:
     )
     print(f"\nWrote {data_out}  ({len(legacy_products)} legacy category entries, "
           f"{data_out.stat().st_size / 1024:.1f} KB)")
+
+    # ---- titans.js (chain scorecard, the only part of data.js the UI reads) ----
+    titans_out = ROOT / "docs" / "titans.js"
+    titans_out.write_text(
+        "window.SAVECHECK_TITANS = "
+        + json.dumps({"generated_for": REF.isoformat(), "titans": titans},
+                     ensure_ascii=False, separators=(",", ":")) + ";\n",
+        encoding="utf-8",
+    )
+    print(f"Wrote {titans_out}  ({len(titans)} chains, {titans_out.stat().st_size} bytes)")
 
     # ---- products.js (product-first snapshot, new) ----
     products_payload = {

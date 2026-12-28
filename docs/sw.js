@@ -7,7 +7,7 @@
  *   cached copy is served immediately, and a background fetch refreshes
  *   it for the next visit. Instant load, at most one visit behind.
  *
- *   Data (products.js, products-history.js, brochures.js, data.js) —
+ *   Data (products.js, products-history.js, brochures.js, titans.js) —
  *   NETWORK-FIRST with a timeout and cache fallback. Freshness matters
  *   for the whole value proposition, so the network is tried first —
  *   but not indefinitely, see DATA_TIMEOUT_MS.
@@ -48,7 +48,7 @@ const DATA_PATTERNS = [
   /\/products\.js$/,
   /\/products-history\.js$/,
   /\/brochures\.js$/,
-  /\/data\.js$/,
+  /\/titans\.js$/,
 ];
 
 self.addEventListener('install', event => {
